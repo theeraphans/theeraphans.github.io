@@ -1,0 +1,505 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "beautiful",
+      "pos": "adj.",
+      "ipa": "/ˈbjuːtɪfəl/",
+      "meaning": "สวยงาม",
+      "syn": "pretty, lovely, gorgeous",
+      "ant": "ugly, unattractive",
+      "coll": "a beautiful day, a beautiful smile, beautiful scenery",
+      "examples": [
+        {
+          "en": "You look beautiful today.",
+          "th": "วันนี้คุณดูสวยมาก"
+        },
+        {
+          "en": "What a beautiful view!",
+          "th": "วิวสวยจังเลย!"
+        }
+      ],
+      "tip": "จำเป็นกลุ่มว่า beauty = ความงาม และ beautiful = สวยงาม เช่น a beautiful smile คือรอยยิ้มที่สวยงาม"
+    },
+    {
+      "word": "authentic",
+      "pos": "adj.",
+      "ipa": "/ɔːˈθentɪk/",
+      "meaning": "แท้จริง ไม่ใช่ของเลียนแบบ",
+      "syn": "genuine, real",
+      "ant": "fake, artificial",
+      "coll": "authentic experience, authentic materials",
+      "examples": [
+        {
+          "en": "Is this an authentic signature?",
+          "th": "นี่เป็นลายเซ็นจริงหรือเปล่า"
+        },
+        {
+          "en": "I prefer authentic local food.",
+          "th": "ฉันชอบอาหารท้องถิ่นแบบดั้งเดิมมากกว่า"
+        }
+      ],
+      "tip": "นึกถึงของแท้ที่ตรวจสอบได้ เช่น authentic signature คือลายเซ็นจริง",
+      "source": {
+        "label": "Cambridge IELTS 20 Academic · Introduction · p. 4",
+        "url": "https://assets.cambridge.org/97810098/14904/excerpt/9781009814904_excerpt.pdf#page=1"
+      }
+    },
+    {
+      "word": "familiarise",
+      "pos": "v.",
+      "ipa": "/fəˈmɪliəraɪz/",
+      "meaning": "ทำให้คุ้นเคย",
+      "syn": "acquaint, familiarise oneself with",
+      "ant": "ไม่ระบุ",
+      "coll": "familiarise yourself with, familiarise students with",
+      "examples": [
+        {
+          "en": "Please familiarise yourself with the new system.",
+          "th": "กรุณาทำความคุ้นเคยกับระบบใหม่"
+        },
+        {
+          "en": "This guide will familiarise you with the exam format.",
+          "th": "คู่มือนี้จะช่วยให้คุณคุ้นเคยกับรูปแบบข้อสอบ"
+        }
+      ],
+      "tip": "familiar แปลว่าคุ้นเคย เติม -ise เป็นกริยา ใช้ familiarise yourself with สิ่งที่ต้องเรียนรู้",
+      "source": {
+        "label": "Cambridge IELTS 20 Academic · Introduction · p. 4",
+        "url": "https://assets.cambridge.org/97810098/14904/excerpt/9781009814904_excerpt.pdf#page=1"
+      }
+    },
+    {
+      "word": "migrate",
+      "pos": "v.",
+      "ipa": "/maɪˈɡreɪt/",
+      "meaning": "ย้ายถิ่นฐาน",
+      "syn": "relocate, move",
+      "ant": "stay, remain",
+      "coll": "migrate abroad, migrate to another country",
+      "examples": [
+        {
+          "en": "Some families migrate to find better jobs.",
+          "th": "บางครอบครัวย้ายถิ่นฐานเพื่อหางานที่ดีกว่า"
+        },
+        {
+          "en": "Many birds migrate south in winter.",
+          "th": "นกหลายชนิดอพยพลงใต้ในฤดูหนาว"
+        }
+      ],
+      "tip": "จำภาพนกย้ายถิ่น migrate ใช้ได้ทั้งคนและสัตว์",
+      "source": {
+        "label": "Cambridge IELTS 20 Academic · Introduction · p. 4",
+        "url": "https://assets.cambridge.org/97810098/14904/excerpt/9781009814904_excerpt.pdf#page=1"
+      }
+    },
+    {
+      "word": "monologue",
+      "pos": "n.",
+      "ipa": "/ˈmɒnəlɒɡ/",
+      "meaning": "การพูดต่อเนื่องโดยคนคนเดียว",
+      "syn": "solo speech, soliloquy",
+      "ant": "dialogue, conversation",
+      "coll": "deliver a monologue, a dramatic monologue",
+      "examples": [
+        {
+          "en": "The actor gave a short monologue.",
+          "th": "นักแสดงพูดบทคนเดียวสั้น ๆ"
+        },
+        {
+          "en": "Could you make it a conversation rather than a monologue?",
+          "th": "ช่วยทำให้เป็นบทสนทนาแทนการพูดอยู่คนเดียวได้ไหม"
+        }
+      ],
+      "tip": "mono- หมายถึงหนึ่งคน ส่วน dialogue เป็นการโต้ตอบกัน",
+      "source": {
+        "label": "Cambridge IELTS 20 Academic · Introduction · p. 5",
+        "url": "https://assets.cambridge.org/97810098/14904/excerpt/9781009814904_excerpt.pdf#page=2"
+      }
+    },
+    {
+      "word": "logical",
+      "pos": "adj.",
+      "ipa": "/ˈlɒdʒɪkəl/",
+      "meaning": "มีเหตุผล เป็นไปตามตรรกะ",
+      "syn": "rational, reasonable",
+      "ant": "illogical, irrational",
+      "coll": "logical argument, logical conclusion",
+      "examples": [
+        {
+          "en": "That sounds like a logical explanation.",
+          "th": "ฟังดูเป็นคำอธิบายที่มีเหตุผล"
+        },
+        {
+          "en": "What is the next logical step?",
+          "th": "ขั้นตอนถัดไปที่สมเหตุสมผลคืออะไร"
+        }
+      ],
+      "tip": "logic คือตรรกะ logical จึงแปลว่ามีเหตุผลรองรับ",
+      "source": {
+        "label": "Cambridge IELTS 20 Academic · Introduction · p. 5",
+        "url": "https://assets.cambridge.org/97810098/14904/excerpt/9781009814904_excerpt.pdf#page=2"
+      }
+    },
+    {
+      "word": "argument",
+      "pos": "n.",
+      "ipa": "/ˈɑːɡjumənt/",
+      "meaning": "ข้อโต้แย้งหรือเหตุผลสนับสนุนความเห็น",
+      "syn": "reasoning, case",
+      "ant": "ไม่ระบุ",
+      "coll": "a convincing argument, support an argument",
+      "examples": [
+        {
+          "en": "Your argument is clear, but it needs more evidence.",
+          "th": "เหตุผลของคุณชัดเจน แต่ยังต้องมีหลักฐานเพิ่ม"
+        },
+        {
+          "en": "Can you explain the main argument of this article?",
+          "th": "ช่วยอธิบายข้อโต้แย้งหลักของบทความนี้ได้ไหม"
+        }
+      ],
+      "tip": "ในงานวิชาการ argument คือชุดเหตุผลที่ใช้สนับสนุนความเห็น ไม่จำเป็นต้องเป็นการทะเลาะ",
+      "source": {
+        "label": "Cambridge IELTS 20 Academic · Introduction · p. 5",
+        "url": "https://assets.cambridge.org/97810098/14904/excerpt/9781009814904_excerpt.pdf#page=2"
+      }
+    },
+    {
+      "word": "justify",
+      "pos": "v.",
+      "ipa": "/ˈdʒʌstɪfaɪ/",
+      "meaning": "ให้เหตุผลสนับสนุน",
+      "syn": "defend, substantiate",
+      "ant": "ไม่ระบุ",
+      "coll": "justify a decision, justify an opinion",
+      "examples": [
+        {
+          "en": "How can we justify the extra cost?",
+          "th": "เราจะอธิบายเหตุผลรองรับค่าใช้จ่ายที่เพิ่มขึ้นได้อย่างไร"
+        },
+        {
+          "en": "You need to justify your opinion with examples.",
+          "th": "คุณต้องยกตัวอย่างเพื่อสนับสนุนความเห็นของคุณ"
+        }
+      ],
+      "tip": "เชื่อมกับ just ที่แปลว่ายุติธรรม justify คืออธิบายว่าเหตุใดสิ่งนั้นจึงสมเหตุสมผล",
+      "source": {
+        "label": "Cambridge IELTS 20 Academic · Introduction · p. 6",
+        "url": "https://assets.cambridge.org/97810098/14904/excerpt/9781009814904_excerpt.pdf#page=3"
+      }
+    },
+    {
+      "word": "contrast",
+      "pos": "v.",
+      "ipa": "/kənˈtrɑːst/",
+      "meaning": "เปรียบเทียบให้เห็นความแตกต่าง",
+      "syn": "differentiate, distinguish",
+      "ant": "compare for similarities",
+      "coll": "contrast two views, contrast with",
+      "examples": [
+        {
+          "en": "Let's contrast the two proposals before we decide.",
+          "th": "ลองเปรียบเทียบความแตกต่างของข้อเสนอทั้งสองก่อนตัดสินใจ"
+        },
+        {
+          "en": "The report will contrast urban life with rural life.",
+          "th": "รายงานจะเปรียบเทียบความแตกต่างระหว่างชีวิตในเมืองกับชนบท"
+        }
+      ],
+      "tip": "compare ดูความเหมือนและความต่าง ส่วน contrast เน้นความต่าง คำนี้เป็นกริยาจึงเน้นเสียงท้าย",
+      "source": {
+        "label": "Cambridge IELTS 20 Academic · Introduction · p. 6",
+        "url": "https://assets.cambridge.org/97810098/14904/excerpt/9781009814904_excerpt.pdf#page=3"
+      }
+    },
+    {
+      "word": "evidence",
+      "pos": "n.",
+      "ipa": "/ˈevɪdəns/",
+      "meaning": "หลักฐาน",
+      "syn": "proof, supporting information",
+      "ant": "ไม่ระบุ",
+      "coll": "strong evidence, provide evidence",
+      "examples": [
+        {
+          "en": "Do we have any evidence to support that claim?",
+          "th": "เรามีหลักฐานสนับสนุนคำกล่าวนั้นไหม"
+        },
+        {
+          "en": "There is little evidence that this method works.",
+          "th": "มีหลักฐานน้อยมากว่าวิธีนี้ได้ผล"
+        }
+      ],
+      "tip": "evidence เป็นนามนับไม่ได้ ใช้ a piece of evidence เมื่อต้องการบอกว่าหลักฐานหนึ่งชิ้น",
+      "source": {
+        "label": "Cambridge IELTS 20 Academic · Introduction · p. 6",
+        "url": "https://assets.cambridge.org/97810098/14904/excerpt/9781009814904_excerpt.pdf#page=3"
+      }
+    },
+    {
+      "word": "evaluate",
+      "pos": "v.",
+      "ipa": "/ɪˈvæljueɪt/",
+      "meaning": "ประเมินคุณค่าหรือประสิทธิผล",
+      "syn": "assess, appraise",
+      "ant": "ไม่ระบุ",
+      "coll": "evaluate results, evaluate the effectiveness of",
+      "examples": [
+        {
+          "en": "We need to evaluate the results before making changes.",
+          "th": "เราต้องประเมินผลก่อนปรับเปลี่ยน"
+        },
+        {
+          "en": "How do you evaluate the quality of this course?",
+          "th": "คุณประเมินคุณภาพของหลักสูตรนี้อย่างไร"
+        }
+      ],
+      "tip": "มองหาคำว่า value ใน evaluate ช่วยให้นึกถึงการประเมินคุณค่า",
+      "source": {
+        "label": "Cambridge IELTS 20 Academic · Introduction · p. 6",
+        "url": "https://assets.cambridge.org/97810098/14904/excerpt/9781009814904_excerpt.pdf#page=3"
+      }
+    },
+    {
+      "word": "abstract",
+      "pos": "adj.",
+      "ipa": "/ˈæbstrækt/",
+      "meaning": "เป็นนามธรรม",
+      "syn": "conceptual, theoretical",
+      "ant": "concrete, tangible",
+      "coll": "abstract ideas, an abstract concept",
+      "examples": [
+        {
+          "en": "Freedom is an abstract concept.",
+          "th": "เสรีภาพเป็นแนวคิดที่เป็นนามธรรม"
+        },
+        {
+          "en": "Could you give an example of that abstract idea?",
+          "th": "ช่วยยกตัวอย่างแนวคิดนามธรรมนั้นได้ไหม"
+        }
+      ],
+      "tip": "จับ abstract ไม่ได้เหมือนจับโต๊ะ เพราะเป็นความคิด เช่น เสรีภาพ",
+      "source": {
+        "label": "Cambridge IELTS 20 Academic · Introduction · p. 6",
+        "url": "https://assets.cambridge.org/97810098/14904/excerpt/9781009814904_excerpt.pdf#page=3"
+      }
+    },
+    {
+      "word": "fluency",
+      "pos": "n.",
+      "ipa": "/ˈfluːənsi/",
+      "meaning": "ความคล่องแคล่วในการใช้ภาษา",
+      "syn": "ease of expression, fluidity",
+      "ant": "hesitancy, disfluency",
+      "coll": "speaking fluency, improve fluency",
+      "examples": [
+        {
+          "en": "I want to improve my fluency in English.",
+          "th": "ฉันอยากพัฒนาความคล่องในการใช้ภาษาอังกฤษ"
+        },
+        {
+          "en": "Regular conversations can help build fluency.",
+          "th": "การสนทนาเป็นประจำช่วยเพิ่มความคล่องได้"
+        }
+      ],
+      "tip": "นึกถึงคำพูดที่ไหลลื่นเหมือนน้ำ ไม่ต้องหยุดคิดนานทุกคำ",
+      "source": {
+        "label": "Cambridge IELTS 20 Academic · Introduction · p. 6",
+        "url": "https://assets.cambridge.org/97810098/14904/excerpt/9781009814904_excerpt.pdf#page=3"
+      }
+    },
+    {
+      "word": "coherence",
+      "pos": "n.",
+      "ipa": "/kəʊˈhɪərəns/",
+      "meaning": "ความเชื่อมโยงเป็นเหตุเป็นผล",
+      "syn": "logical unity, consistency",
+      "ant": "incoherence, disjointedness",
+      "coll": "overall coherence, improve coherence",
+      "examples": [
+        {
+          "en": "Your essay needs more coherence.",
+          "th": "เรียงความของคุณต้องเชื่อมโยงความคิดให้เป็นเหตุเป็นผลมากขึ้น"
+        },
+        {
+          "en": "Reading it aloud helped me check the coherence of my explanation.",
+          "th": "การอ่านออกเสียงช่วยให้ฉันตรวจว่าคำอธิบายเชื่อมโยงกันดีไหม"
+        }
+      ],
+      "tip": "co- ให้นึกถึงการอยู่ด้วยกัน ความคิดแต่ละส่วนต้องต่อกันจนเห็นเรื่องเดียวกัน",
+      "source": {
+        "label": "Cambridge IELTS 20 Academic · Introduction · p. 6",
+        "url": "https://assets.cambridge.org/97810098/14904/excerpt/9781009814904_excerpt.pdf#page=3"
+      }
+    },
+    {
+      "word": "accuracy",
+      "pos": "n.",
+      "ipa": "/ˈækjərəsi/",
+      "meaning": "ความถูกต้องแม่นยำ",
+      "syn": "correctness, precision",
+      "ant": "inaccuracy, error",
+      "coll": "grammatical accuracy, check accuracy",
+      "examples": [
+        {
+          "en": "Please check the accuracy of these figures.",
+          "th": "กรุณาตรวจความถูกต้องของตัวเลขเหล่านี้"
+        },
+        {
+          "en": "For this task, accuracy is more important than speed.",
+          "th": "งานนี้ความถูกต้องสำคัญกว่าความเร็ว"
+        }
+      ],
+      "tip": "accurate เป็นคำคุณศัพท์ ส่วน accuracy เป็นคำนามที่หมายถึงความแม่นยำ",
+      "source": {
+        "label": "Cambridge IELTS 20 Academic · Introduction · p. 6",
+        "url": "https://assets.cambridge.org/97810098/14904/excerpt/9781009814904_excerpt.pdf#page=3"
+      }
+    },
+    {
+      "word": "competent",
+      "pos": "adj.",
+      "ipa": "/ˈkɒmpɪtənt/",
+      "meaning": "มีความสามารถเพียงพอ",
+      "syn": "capable, proficient",
+      "ant": "incompetent, incapable",
+      "coll": "a competent user, competent at a task",
+      "examples": [
+        {
+          "en": "She is a competent and reliable manager.",
+          "th": "เธอเป็นผู้จัดการที่มีความสามารถและเชื่อถือได้"
+        },
+        {
+          "en": "I feel competent enough to handle this task.",
+          "th": "ฉันรู้สึกว่ามีความสามารถพอที่จะจัดการงานนี้"
+        }
+      ],
+      "tip": "competent คือทำงานนั้นได้ดีพอตามมาตรฐาน ยังไม่จำเป็นต้องเป็นผู้เชี่ยวชาญ",
+      "source": {
+        "label": "Cambridge IELTS 20 Academic · Introduction · p. 7",
+        "url": "https://assets.cambridge.org/97810098/14904/excerpt/9781009814904_excerpt.pdf#page=4"
+      }
+    },
+    {
+      "word": "optional",
+      "pos": "adj.",
+      "ipa": "/ˈɒpʃənəl/",
+      "meaning": "เลือกทำได้ ไม่บังคับ",
+      "syn": "voluntary, elective",
+      "ant": "compulsory, mandatory",
+      "coll": "an optional course, optional extra",
+      "examples": [
+        {
+          "en": "Attendance at the workshop is optional.",
+          "th": "การเข้าร่วมเวิร์กช็อปนี้ไม่บังคับ"
+        },
+        {
+          "en": "Is this section optional or compulsory?",
+          "th": "ส่วนนี้เลือกทำได้หรือจำเป็นต้องทำ"
+        }
+      ],
+      "tip": "option คือทางเลือก optional จึงเป็นสิ่งที่เราเลือกทำหรือไม่ทำก็ได้",
+      "source": {
+        "label": "Cambridge IELTS 20 Academic · Introduction · p. 8",
+        "url": "https://assets.cambridge.org/97810098/14904/excerpt/9781009814904_excerpt.pdf#page=5"
+      }
+    },
+    {
+      "word": "alternative",
+      "pos": "adj.",
+      "ipa": "/ɔːlˈtɜːnətɪv/",
+      "meaning": "เป็นอีกทางเลือกหนึ่ง",
+      "syn": "other, substitute",
+      "ant": "ไม่ระบุ",
+      "coll": "an alternative answer, an alternative approach",
+      "examples": [
+        {
+          "en": "Can you suggest an alternative route?",
+          "th": "คุณช่วยแนะนำเส้นทางอื่นได้ไหม"
+        },
+        {
+          "en": "We need an alternative solution.",
+          "th": "เราต้องการวิธีแก้ปัญหาอีกทางหนึ่ง"
+        }
+      ],
+      "tip": "จำคู่กับ another option เช่น alternative solution คือทางแก้อีกแบบ",
+      "source": {
+        "label": "Cambridge IELTS 20 Academic · Introduction · p. 8",
+        "url": "https://assets.cambridge.org/97810098/14904/excerpt/9781009814904_excerpt.pdf#page=5"
+      }
+    },
+    {
+      "word": "exceed",
+      "pos": "v.",
+      "ipa": "/ɪkˈsiːd/",
+      "meaning": "เกินขีดจำกัดหรือจำนวนที่กำหนด",
+      "syn": "surpass, go beyond",
+      "ant": "fall below, stay within",
+      "coll": "exceed the limit, exceed expectations",
+      "examples": [
+        {
+          "en": "Please do not exceed the word limit.",
+          "th": "กรุณาอย่าเขียนเกินจำนวนคำที่กำหนด"
+        },
+        {
+          "en": "The final cost may exceed our budget.",
+          "th": "ค่าใช้จ่ายสุดท้ายอาจเกินงบของเรา"
+        }
+      ],
+      "tip": "นึกถึงเส้นขีดจำกัด ถ้า exceed คือข้ามเส้นนั้นไปแล้ว",
+      "source": {
+        "label": "Cambridge IELTS 20 Academic · Introduction · p. 8",
+        "url": "https://assets.cambridge.org/97810098/14904/excerpt/9781009814904_excerpt.pdf#page=5"
+      }
+    },
+    {
+      "word": "interpret",
+      "pos": "v.",
+      "ipa": "/ɪnˈtɜːprɪt/",
+      "meaning": "ตีความ อธิบายความหมาย",
+      "syn": "explain, make sense of",
+      "ant": "misinterpret, misunderstand",
+      "coll": "interpret data, interpret results",
+      "examples": [
+        {
+          "en": "How should we interpret these results?",
+          "th": "เราควรตีความผลเหล่านี้อย่างไร"
+        },
+        {
+          "en": "People may interpret the same message differently.",
+          "th": "คนอาจตีความข้อความเดียวกันต่างกัน"
+        }
+      ],
+      "tip": "interpreter ช่วยถ่ายทอดความหมาย ส่วน interpret คือการตีความสิ่งที่เห็นหรือได้ยิน",
+      "source": {
+        "label": "Cambridge IELTS 20 Academic · Introduction · p. 9",
+        "url": "https://assets.cambridge.org/97810098/14904/excerpt/9781009814904_excerpt.pdf#page=6"
+      }
+    },
+    {
+      "word": "determine",
+      "pos": "v.",
+      "ipa": "/dɪˈtɜːmɪn/",
+      "meaning": "พิจารณาให้แน่ชัด",
+      "syn": "establish, ascertain",
+      "ant": "ไม่ระบุ",
+      "coll": "determine whether, determine the cause",
+      "examples": [
+        {
+          "en": "We need to determine whether the plan is realistic.",
+          "th": "เราต้องพิจารณาให้แน่ชัดว่าแผนนี้ทำได้จริงหรือไม่"
+        },
+        {
+          "en": "This test will help determine the cause of the problem.",
+          "th": "การทดสอบนี้จะช่วยหาสาเหตุของปัญหาให้แน่ชัด"
+        }
+      ],
+      "tip": "จำ determine whether ว่าตรวจให้ชัดว่าใช่หรือไม่ใช่",
+      "source": {
+        "label": "Cambridge IELTS 20 Academic · Introduction · p. 9",
+        "url": "https://assets.cambridge.org/97810098/14904/excerpt/9781009814904_excerpt.pdf#page=6"
+      }
+    }
+  ]
+}
