@@ -500,6 +500,966 @@
         "label": "Cambridge IELTS 20 Academic · Introduction · p. 9",
         "url": "https://assets.cambridge.org/97810098/14904/excerpt/9781009814904_excerpt.pdf#page=6"
       }
+    },
+    {
+      "word": "remarkable",
+      "pos": "adj.",
+      "ipa": "/rɪˈmɑːkəbl/",
+      "meaning": "น่าทึ่ง โดดเด่น",
+      "syn": "extraordinary, impressive",
+      "ant": "ordinary, unremarkable",
+      "coll": "a remarkable achievement, remarkable progress",
+      "examples": [
+        {
+          "en": "You have made remarkable progress this month.",
+          "th": "เดือนนี้คุณก้าวหน้าอย่างน่าทึ่ง"
+        },
+        {
+          "en": "It is remarkable how quickly the town has changed.",
+          "th": "น่าทึ่งที่เมืองเปลี่ยนไปเร็วขนาดนี้"
+        }
+      ],
+      "tip": "remark คือพูดถึง สิ่งที่ remarkable จึงโดดเด่นจนคนต้องพูดถึง",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 1 · p. 16",
+        "pdfPage": 16
+      }
+    },
+    {
+      "word": "tough",
+      "pos": "adj.",
+      "ipa": "/tʌf/",
+      "meaning": "เหนียว แข็งแรง ทนต่อความเสียหาย",
+      "syn": "durable, strong",
+      "ant": "fragile, delicate",
+      "coll": "tough material, a tough outer layer",
+      "examples": [
+        {
+          "en": "We need a tough material for this bag.",
+          "th": "เราต้องการวัสดุที่ทนทานสำหรับกระเป๋าใบนี้"
+        },
+        {
+          "en": "This fabric is tough enough for daily use.",
+          "th": "ผ้าชนิดนี้ทนทานพอสำหรับใช้งานทุกวัน"
+        }
+      ],
+      "tip": "จำเสียง ทัฟ คู่กับของที่อึดและทน ไม่แตกหรือฉีกง่าย",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 1 · p. 16",
+        "pdfPage": 16
+      }
+    },
+    {
+      "word": "elastic",
+      "pos": "adj.",
+      "ipa": "/ɪˈlæstɪk/",
+      "meaning": "ยืดหยุ่นและคืนรูปได้",
+      "syn": "stretchy, flexible",
+      "ant": "rigid, inelastic",
+      "coll": "elastic material, an elastic band",
+      "examples": [
+        {
+          "en": "The waistband is soft and elastic.",
+          "th": "ขอบเอวนุ่มและยืดหยุ่น"
+        },
+        {
+          "en": "This elastic material returns to its original shape.",
+          "th": "วัสดุยืดหยุ่นนี้กลับคืนสู่รูปเดิมได้"
+        }
+      ],
+      "tip": "นึกถึงยางรัดที่ดึงแล้วคืนรูป นั่นคือ elastic",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 1 · p. 16",
+        "pdfPage": 16
+      }
+    },
+    {
+      "word": "buoyant",
+      "pos": "adj.",
+      "ipa": "/ˈbɔɪənt/",
+      "meaning": "ลอยน้ำได้ ไม่จมง่าย",
+      "syn": "floatable, floating",
+      "ant": "ไม่ระบุ",
+      "coll": "buoyant material, remain buoyant",
+      "examples": [
+        {
+          "en": "Cork is a naturally buoyant material.",
+          "th": "คอร์กเป็นวัสดุที่ลอยน้ำได้ตามธรรมชาติ"
+        },
+        {
+          "en": "The jacket helps you stay buoyant in the water.",
+          "th": "เสื้อตัวนี้ช่วยให้คุณลอยอยู่ในน้ำได้"
+        }
+      ],
+      "tip": "นึกถึง buoy ที่แปลว่าทุ่น buoyant จึงลอยน้ำได้เหมือนทุ่น",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 1 · p. 16",
+        "pdfPage": 16
+      }
+    },
+    {
+      "word": "thrive",
+      "pos": "v.",
+      "ipa": "/θraɪv/",
+      "meaning": "เจริญเติบโตได้ดี",
+      "syn": "flourish, prosper",
+      "ant": "decline, wither",
+      "coll": "thrive in warm conditions, thrive on challenges",
+      "examples": [
+        {
+          "en": "These plants thrive in warm weather.",
+          "th": "พืชเหล่านี้เติบโตได้ดีในอากาศอบอุ่น"
+        },
+        {
+          "en": "Some people thrive under pressure.",
+          "th": "บางคนทำได้ดีเมื่ออยู่ภายใต้ความกดดัน"
+        }
+      ],
+      "tip": "thrive มากกว่าแค่อยู่รอด เพราะหมายถึงเติบโตได้ดีด้วย",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 1 · p. 16",
+        "pdfPage": 16
+      }
+    },
+    {
+      "word": "moisture",
+      "pos": "n.",
+      "ipa": "/ˈmɔɪstʃə/",
+      "meaning": "ความชื้น น้ำที่มีอยู่เล็กน้อย",
+      "syn": "dampness, water content",
+      "ant": "dryness",
+      "coll": "retain moisture, soil moisture",
+      "examples": [
+        {
+          "en": "This cream helps your skin retain moisture.",
+          "th": "ครีมนี้ช่วยให้ผิวกักเก็บความชุ่มชื้น"
+        },
+        {
+          "en": "Check the moisture in the soil before watering.",
+          "th": "ตรวจความชื้นในดินก่อนรดน้ำ"
+        }
+      ],
+      "tip": "moist คือชื้น ส่วน moisture คือความชื้น เช่นน้ำเล็กน้อยที่อยู่ในดิน",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 1 · p. 16",
+        "pdfPage": 16
+      }
+    },
+    {
+      "word": "sustainable",
+      "pos": "adj.",
+      "ipa": "/səˈsteɪnəbl/",
+      "meaning": "ยั่งยืน ใช้ต่อได้โดยไม่ทำลายทรัพยากรระยะยาว",
+      "syn": "environmentally responsible, resource-efficient",
+      "ant": "unsustainable, wasteful",
+      "coll": "sustainable materials, sustainable development",
+      "examples": [
+        {
+          "en": "We are looking for more sustainable packaging.",
+          "th": "เรากำลังหาบรรจุภัณฑ์ที่ยั่งยืนกว่าเดิม"
+        },
+        {
+          "en": "Is this farming method sustainable in the long term?",
+          "th": "วิธีทำเกษตรแบบนี้ยั่งยืนในระยะยาวไหม"
+        }
+      ],
+      "tip": "sustain คือรักษาให้ดำเนินต่อไป sustainable จึงเน้นทำต่อได้ในระยะยาว",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 1 · p. 17",
+        "pdfPage": 17
+      }
+    },
+    {
+      "word": "biodiversity",
+      "pos": "n.",
+      "ipa": "/ˌbaɪəʊdaɪˈvɜːsəti/",
+      "meaning": "ความหลากหลายทางชีวภาพ",
+      "syn": "biological diversity, variety of life",
+      "ant": "ไม่ระบุ",
+      "coll": "protect biodiversity, loss of biodiversity",
+      "examples": [
+        {
+          "en": "Protecting forests helps preserve biodiversity.",
+          "th": "การปกป้องป่าช่วยรักษาความหลากหลายทางชีวภาพ"
+        },
+        {
+          "en": "The project aims to increase biodiversity in the area.",
+          "th": "โครงการนี้มุ่งเพิ่มความหลากหลายทางชีวภาพในพื้นที่"
+        }
+      ],
+      "tip": "bio คือชีวิต diversity คือความหลากหลาย รวมกันคือความหลากหลายของสิ่งมีชีวิต",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 1 · p. 17",
+        "pdfPage": 17
+      }
+    },
+    {
+      "word": "desertification",
+      "pos": "n.",
+      "ipa": "/dɪˌzɜːtɪfɪˈkeɪʃn/",
+      "meaning": "การเสื่อมสภาพของพื้นที่แห้งแล้งจนคล้ายทะเลทราย",
+      "syn": "land degradation in drylands",
+      "ant": "land restoration, revegetation",
+      "coll": "prevent desertification, combat desertification",
+      "examples": [
+        {
+          "en": "Planting suitable trees can help reduce desertification.",
+          "th": "การปลูกต้นไม้ที่เหมาะสมช่วยลดการแปรสภาพเป็นทะเลทรายได้"
+        },
+        {
+          "en": "The region faces a growing risk of desertification.",
+          "th": "ภูมิภาคนี้เสี่ยงต่อการแปรสภาพเป็นทะเลทรายมากขึ้น"
+        }
+      ],
+      "tip": "จำ desert ที่แปลว่าทะเลทราย แล้วนึกถึงพื้นที่ที่ค่อย ๆ แห้งแล้งเสื่อมโทรม",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 1 · p. 17",
+        "pdfPage": 17
+      }
+    },
+    {
+      "word": "monopoly",
+      "pos": "n.",
+      "ipa": "/məˈnɒpəli/",
+      "meaning": "การผูกขาดตลาด",
+      "syn": "exclusive control, sole control",
+      "ant": "competition, competitive market",
+      "coll": "hold a monopoly, break a monopoly",
+      "examples": [
+        {
+          "en": "One company has a monopoly on the local water supply.",
+          "th": "บริษัทเดียวผูกขาดการจ่ายน้ำในพื้นที่"
+        },
+        {
+          "en": "The new rules aim to break the monopoly.",
+          "th": "กฎใหม่มุ่งยุติการผูกขาด"
+        }
+      ],
+      "tip": "นึกถึงเกม Monopoly ที่แข่งกันครอบครองทรัพย์สินจนคู่แข่งสู้ไม่ได้",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 1 · p. 17",
+        "pdfPage": 17
+      }
+    },
+    {
+      "word": "vulnerable",
+      "pos": "adj.",
+      "ipa": "/ˈvʌlnərəbl/",
+      "meaning": "เปราะบาง เสี่ยงได้รับผลกระทบ",
+      "syn": "susceptible, exposed",
+      "ant": "resilient, protected",
+      "coll": "vulnerable to drought, vulnerable communities",
+      "examples": [
+        {
+          "en": "Small farms are vulnerable to sudden price changes.",
+          "th": "ฟาร์มขนาดเล็กเสี่ยงได้รับผลกระทบจากราคาที่เปลี่ยนกะทันหัน"
+        },
+        {
+          "en": "Older people can be more vulnerable during a heatwave.",
+          "th": "ผู้สูงอายุอาจเสี่ยงได้รับผลกระทบมากกว่าในช่วงคลื่นความร้อน"
+        }
+      ],
+      "tip": "จำคู่ vulnerable to ตามด้วยสิ่งที่ทำให้เสียหาย เช่น vulnerable to drought",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 1 · p. 36",
+        "pdfPage": 36
+      }
+    },
+    {
+      "word": "entrenched",
+      "pos": "adj.",
+      "ipa": "/ɪnˈtrentʃt/",
+      "meaning": "ฝังรากลึก เปลี่ยนแปลงได้ยาก",
+      "syn": "deep-rooted, ingrained",
+      "ant": "superficial, easily changed",
+      "coll": "entrenched attitudes, deeply entrenched beliefs",
+      "examples": [
+        {
+          "en": "These habits are deeply entrenched.",
+          "th": "นิสัยเหล่านี้ฝังรากลึกแล้ว"
+        },
+        {
+          "en": "It takes time to change entrenched attitudes.",
+          "th": "การเปลี่ยนทัศนคติที่ฝังรากลึกต้องใช้เวลา"
+        }
+      ],
+      "tip": "trench คือร่องลึก entrenched จึงเหมือนความคิดที่ฝังแน่นอยู่ในร่อง",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 1 · p. 36",
+        "pdfPage": 36
+      }
+    },
+    {
+      "word": "volatility",
+      "pos": "n.",
+      "ipa": "/ˌvɒləˈtɪləti/",
+      "meaning": "ความผันผวนที่รวดเร็วและคาดเดายาก",
+      "syn": "instability, fluctuation",
+      "ant": "stability, steadiness",
+      "coll": "price volatility, market volatility",
+      "examples": [
+        {
+          "en": "Price volatility makes planning difficult for farmers.",
+          "th": "ความผันผวนของราคาทำให้เกษตรกรวางแผนยาก"
+        },
+        {
+          "en": "We need a plan to cope with market volatility.",
+          "th": "เราต้องมีแผนรับมือกับความผันผวนของตลาด"
+        }
+      ],
+      "tip": "นึกถึงกราฟราคาที่ขึ้นลงแรง ไม่ใช่แค่เปลี่ยนช้า ๆ อย่างสม่ำเสมอ",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 1 · p. 36",
+        "pdfPage": 36
+      }
+    },
+    {
+      "word": "adverse",
+      "pos": "adj.",
+      "ipa": "/ˈædvɜːs/",
+      "meaning": "ไม่เอื้ออำนวย เป็นผลเสีย",
+      "syn": "unfavourable, harmful",
+      "ant": "favourable, beneficial",
+      "coll": "adverse conditions, adverse effects",
+      "examples": [
+        {
+          "en": "The event was cancelled because of adverse weather.",
+          "th": "งานถูกยกเลิกเพราะสภาพอากาศไม่เอื้ออำนวย"
+        },
+        {
+          "en": "The change could have adverse effects on small businesses.",
+          "th": "การเปลี่ยนแปลงอาจส่งผลเสียต่อธุรกิจขนาดเล็ก"
+        }
+      ],
+      "tip": "จำ adverse weather ว่าอากาศที่ขัดขวางแผนของเรา",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 1 · p. 36",
+        "pdfPage": 36
+      }
+    },
+    {
+      "word": "infrastructure",
+      "pos": "n.",
+      "ipa": "/ˈɪnfrəstrʌktʃə/",
+      "meaning": "โครงสร้างพื้นฐาน เช่น ถนนและระบบน้ำ",
+      "syn": "basic facilities, public systems",
+      "ant": "ไม่ระบุ",
+      "coll": "transport infrastructure, invest in infrastructure",
+      "examples": [
+        {
+          "en": "The town needs better transport infrastructure.",
+          "th": "เมืองนี้ต้องการโครงสร้างพื้นฐานด้านขนส่งที่ดีกว่าเดิม"
+        },
+        {
+          "en": "Investing in infrastructure can help local businesses.",
+          "th": "การลงทุนในโครงสร้างพื้นฐานช่วยธุรกิจในพื้นที่ได้"
+        }
+      ],
+      "tip": "นึกถึงสิ่งที่รองรับเมืองอยู่เบื้องหลัง เช่น ถนน น้ำ ไฟ และอินเทอร์เน็ต",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 1 · p. 36",
+        "pdfPage": 36
+      }
+    },
+    {
+      "word": "prevalent",
+      "pos": "adj.",
+      "ipa": "/ˈprevələnt/",
+      "meaning": "พบได้แพร่หลาย",
+      "syn": "widespread, common",
+      "ant": "rare, uncommon",
+      "coll": "prevalent among, a prevalent problem",
+      "examples": [
+        {
+          "en": "This problem is prevalent in rural areas.",
+          "th": "ปัญหานี้พบได้แพร่หลายในพื้นที่ชนบท"
+        },
+        {
+          "en": "Seasonal work is prevalent among local households.",
+          "th": "การทำงานตามฤดูกาลพบได้มากในครัวเรือนท้องถิ่น"
+        }
+      ],
+      "tip": "จำ prevalent ว่าพบซ้ำ ๆ ในคนหรือพื้นที่จำนวนมาก",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 1 · p. 36",
+        "pdfPage": 36
+      }
+    },
+    {
+      "word": "mitigate",
+      "pos": "v.",
+      "ipa": "/ˈmɪtɪɡeɪt/",
+      "meaning": "บรรเทาความรุนแรงหรือผลกระทบ",
+      "syn": "alleviate, lessen",
+      "ant": "aggravate, worsen",
+      "coll": "mitigate risk, mitigate the impact of",
+      "examples": [
+        {
+          "en": "Better drainage can mitigate the risk of flooding.",
+          "th": "ระบบระบายน้ำที่ดีขึ้นช่วยลดความเสี่ยงน้ำท่วมได้"
+        },
+        {
+          "en": "We need to mitigate the impact on local residents.",
+          "th": "เราต้องบรรเทาผลกระทบต่อคนในพื้นที่"
+        }
+      ],
+      "tip": "mitigate คือทำให้เบาลง ไม่จำเป็นต้องกำจัดปัญหาจนหมด",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 1 · p. 36",
+        "pdfPage": 36
+      }
+    },
+    {
+      "word": "procurement",
+      "pos": "n.",
+      "ipa": "/prəˈkjʊəmənt/",
+      "meaning": "การจัดซื้อจัดหา",
+      "syn": "purchasing, acquisition",
+      "ant": "ไม่ระบุ",
+      "coll": "public procurement, procurement process",
+      "examples": [
+        {
+          "en": "The procurement process must be transparent.",
+          "th": "กระบวนการจัดซื้อจัดหาต้องโปร่งใส"
+        },
+        {
+          "en": "She works in procurement for a food company.",
+          "th": "เธอทำงานด้านจัดซื้อให้บริษัทอาหาร"
+        }
+      ],
+      "tip": "procure คือจัดหาสิ่งที่ต้องใช้ procurement คือกระบวนการจัดซื้อจัดหานั้น",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 1 · p. 36",
+        "pdfPage": 36
+      }
+    },
+    {
+      "word": "transparency",
+      "pos": "n.",
+      "ipa": "/trænsˈpærənsi/",
+      "meaning": "ความโปร่งใส ตรวจสอบได้",
+      "syn": "openness, accountability",
+      "ant": "secrecy, opacity",
+      "coll": "greater transparency, financial transparency",
+      "examples": [
+        {
+          "en": "We need greater transparency in how the funds are used.",
+          "th": "เราต้องการความโปร่งใสมากขึ้นในการใช้เงินทุน"
+        },
+        {
+          "en": "Publishing the data would improve transparency.",
+          "th": "การเผยแพร่ข้อมูลจะช่วยเพิ่มความโปร่งใส"
+        }
+      ],
+      "tip": "transparent คือมองทะลุได้ เมื่อนำมาใช้กับองค์กรจึงหมายถึงตรวจสอบการทำงานได้",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 1 · p. 37",
+        "pdfPage": 37
+      }
+    },
+    {
+      "word": "resilient",
+      "pos": "adj.",
+      "ipa": "/rɪˈzɪliənt/",
+      "meaning": "ทนต่อปัญหาและฟื้นตัวได้ดี",
+      "syn": "robust, adaptable",
+      "ant": "fragile, vulnerable",
+      "coll": "resilient crops, resilient communities",
+      "examples": [
+        {
+          "en": "We need crops that are resilient to drought.",
+          "th": "เราต้องการพืชที่ทนต่อความแห้งแล้ง"
+        },
+        {
+          "en": "The community has become more resilient after the floods.",
+          "th": "ชุมชนรับมือและฟื้นตัวได้ดีขึ้นหลังน้ำท่วม"
+        }
+      ],
+      "tip": "นึกถึงสิ่งที่โดนกดแล้วกลับคืนได้ resilient เน้นรับแรงกระทบแล้วไปต่อไหว",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 1 · p. 37",
+        "pdfPage": 37
+      }
+    },
+    {
+      "word": "endangered",
+      "pos": "adj.",
+      "ipa": "/ɪnˈdeɪndʒəd/",
+      "meaning": "ใกล้สูญพันธุ์",
+      "syn": "threatened, at risk of extinction",
+      "ant": "ไม่ระบุ",
+      "coll": "endangered species, protect endangered animals",
+      "examples": [
+        {
+          "en": "This island is home to several endangered species.",
+          "th": "เกาะนี้เป็นถิ่นอาศัยของสัตว์ใกล้สูญพันธุ์หลายชนิด"
+        },
+        {
+          "en": "The programme helps protect endangered turtles.",
+          "th": "โครงการนี้ช่วยปกป้องเต่าที่ใกล้สูญพันธุ์"
+        }
+      ],
+      "tip": "เห็น danger ให้นึกถึงอันตรายต่อการอยู่รอดของสัตว์ทั้งชนิด",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 1 · p. 60",
+        "pdfPage": 60
+      }
+    },
+    {
+      "word": "barren",
+      "pos": "adj.",
+      "ipa": "/ˈbærən/",
+      "meaning": "แห้งแล้งหรือมีพืชขึ้นน้อย",
+      "syn": "arid, unproductive",
+      "ant": "fertile, lush",
+      "coll": "barren land, barren terrain",
+      "examples": [
+        {
+          "en": "Very few plants grow on this barren land.",
+          "th": "มีพืชน้อยมากที่ขึ้นบนพื้นที่แห้งแล้งนี้"
+        },
+        {
+          "en": "The hillside looked barren after the fire.",
+          "th": "เนินเขาดูโล่งไร้พืชหลังไฟไหม้"
+        }
+      ],
+      "tip": "นึกถึงภาพพื้นดินโล่ง ๆ ที่แทบไม่มีพืชขึ้น ตรงข้ามกับ fertile ที่อุดมสมบูรณ์",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 1 · p. 60",
+        "pdfPage": 60
+      }
+    },
+    {
+      "word": "inhospitable",
+      "pos": "adj.",
+      "ipa": "/ˌɪnhɒˈspɪtəbl/",
+      "meaning": "มีสภาพไม่เหมาะต่อการอยู่อาศัย",
+      "syn": "harsh, hostile",
+      "ant": "hospitable, welcoming",
+      "coll": "an inhospitable environment, inhospitable terrain",
+      "examples": [
+        {
+          "en": "Few animals can survive in such an inhospitable environment.",
+          "th": "สัตว์ไม่กี่ชนิดอยู่รอดในสภาพแวดล้อมที่โหดร้ายเช่นนี้ได้"
+        },
+        {
+          "en": "The high winds make the coast inhospitable in winter.",
+          "th": "ลมแรงทำให้ชายฝั่งอยู่ยากในฤดูหนาว"
+        }
+      ],
+      "tip": "hospitable คือเอื้อเฟื้อหรือต้อนรับ เติม in- จึงเป็นสภาพที่ไม่ต้อนรับชีวิต",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 1 · p. 60",
+        "pdfPage": 60
+      }
+    },
+    {
+      "word": "habitat",
+      "pos": "n.",
+      "ipa": "/ˈhæbɪtæt/",
+      "meaning": "ถิ่นอาศัยตามธรรมชาติ",
+      "syn": "natural home, living environment",
+      "ant": "ไม่ระบุ",
+      "coll": "natural habitat, habitat loss",
+      "examples": [
+        {
+          "en": "The forest is an important habitat for rare birds.",
+          "th": "ป่าแห่งนี้เป็นถิ่นอาศัยสำคัญของนกหายาก"
+        },
+        {
+          "en": "The loss of habitat is a serious threat to wildlife.",
+          "th": "การสูญเสียถิ่นอาศัยเป็นภัยร้ายแรงต่อสัตว์ป่า"
+        }
+      ],
+      "tip": "จำ habitat เป็นบ้านตามธรรมชาติของสิ่งมีชีวิต ไม่ใช่กรงที่มนุษย์สร้าง",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 1 · p. 60",
+        "pdfPage": 60
+      }
+    },
+    {
+      "word": "exploitation",
+      "pos": "n.",
+      "ipa": "/ˌeksplɔɪˈteɪʃn/",
+      "meaning": "การใช้ประโยชน์อย่างเอาเปรียบหรือเกินควร",
+      "syn": "overuse, abuse",
+      "ant": "protection, conservation",
+      "coll": "commercial exploitation, exploitation of wildlife",
+      "examples": [
+        {
+          "en": "The law aims to stop the exploitation of wild animals.",
+          "th": "กฎหมายนี้มุ่งหยุดการใช้สัตว์ป่าเพื่อประโยชน์อย่างไม่เหมาะสม"
+        },
+        {
+          "en": "Uncontrolled exploitation can damage the ecosystem.",
+          "th": "การใช้ทรัพยากรเกินควรอย่างไร้การควบคุมทำลายระบบนิเวศได้"
+        }
+      ],
+      "tip": "ในบริบทนี้ exploit ไม่ใช่แค่ใช้ แต่ใช้จนฝ่ายหนึ่งเสียประโยชน์หรือเสียหาย",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 1 · p. 60",
+        "pdfPage": 60
+      }
+    },
+    {
+      "word": "exponentially",
+      "pos": "adv.",
+      "ipa": "/ˌekspəˈnenʃəli/",
+      "meaning": "เพิ่มแบบทวีคูณ อัตราการเพิ่มยิ่งสูงขึ้น",
+      "syn": "at an accelerating rate, multiplicatively",
+      "ant": "ไม่ระบุ",
+      "coll": "grow exponentially, increase exponentially",
+      "examples": [
+        {
+          "en": "The number of users grew exponentially in the first year.",
+          "th": "จำนวนผู้ใช้เพิ่มแบบทวีคูณในปีแรก"
+        },
+        {
+          "en": "Without control, the population could increase exponentially.",
+          "th": "หากไม่มีการควบคุม ประชากรอาจเพิ่มแบบทวีคูณ"
+        }
+      ],
+      "tip": "นึกถึง 2 เป็น 4 เป็น 8 เป็น 16 เพิ่มด้วยการคูณ ไม่ใช่บวกเท่าเดิม",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 1 · p. 60",
+        "pdfPage": 60
+      }
+    },
+    {
+      "word": "pressing",
+      "pos": "adj.",
+      "ipa": "/ˈpresɪŋ/",
+      "meaning": "เร่งด่วน ต้องรีบจัดการ",
+      "syn": "urgent, immediate",
+      "ant": "non-urgent, trivial",
+      "coll": "a pressing issue, a pressing need",
+      "examples": [
+        {
+          "en": "We have a pressing need for more space.",
+          "th": "เราจำเป็นต้องมีพื้นที่เพิ่มอย่างเร่งด่วน"
+        },
+        {
+          "en": "Housing is one of the city's most pressing problems.",
+          "th": "ที่อยู่อาศัยเป็นหนึ่งในปัญหาเร่งด่วนที่สุดของเมือง"
+        }
+      ],
+      "tip": "press คือกด เรื่อง pressing เหมือนปัญหาที่กดดันจนต้องรีบจัดการ",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 1 · p. 60",
+        "pdfPage": 60
+      }
+    },
+    {
+      "word": "treacherous",
+      "pos": "adj.",
+      "ipa": "/ˈtretʃərəs/",
+      "meaning": "อันตรายและคาดเดาได้ยาก",
+      "syn": "hazardous, perilous",
+      "ant": "safe, secure",
+      "coll": "a treacherous path, treacherous conditions",
+      "examples": [
+        {
+          "en": "The mountain path becomes treacherous after rain.",
+          "th": "ทางเดินบนเขาอันตรายมากหลังฝนตก"
+        },
+        {
+          "en": "Please avoid driving in these treacherous conditions.",
+          "th": "โปรดหลีกเลี่ยงการขับรถในสภาพอันตรายเช่นนี้"
+        }
+      ],
+      "tip": "นึกถึงทางที่ดูเหมือนเดินได้แต่กลับลื่นหรือพัง เป็นอันตรายที่ไว้ใจไม่ได้",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 1 · p. 61",
+        "pdfPage": 61
+      }
+    },
+    {
+      "word": "unprecedented",
+      "pos": "adj.",
+      "ipa": "/ʌnˈpresɪdentɪd/",
+      "meaning": "ไม่เคยเกิดขึ้นมาก่อน",
+      "syn": "unparalleled, unheard-of",
+      "ant": "familiar, routine",
+      "coll": "an unprecedented event, unprecedented demand",
+      "examples": [
+        {
+          "en": "The company is facing unprecedented demand.",
+          "th": "บริษัทกำลังเผชิญความต้องการที่สูงอย่างไม่เคยมีมาก่อน"
+        },
+        {
+          "en": "This is an unprecedented challenge for our team.",
+          "th": "นี่เป็นความท้าทายที่ทีมเราไม่เคยพบมาก่อน"
+        }
+      ],
+      "tip": "precedent คือแบบอย่างในอดีต un- จึงบอกว่าไม่มีเหตุการณ์ก่อนหน้าให้เทียบ",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 1 · p. 61",
+        "pdfPage": 61
+      }
+    },
+    {
+      "word": "juvenile",
+      "pos": "adj.",
+      "ipa": "/ˈdʒuːvənaɪl/",
+      "meaning": "ยังไม่โตเต็มวัย",
+      "syn": "young, immature",
+      "ant": "adult, mature",
+      "coll": "juvenile animals, a juvenile tortoise",
+      "examples": [
+        {
+          "en": "The centre cares for juvenile birds before releasing them.",
+          "th": "ศูนย์ดูแลนกที่ยังไม่โตเต็มวัยก่อนปล่อยคืนธรรมชาติ"
+        },
+        {
+          "en": "A juvenile tortoise needs protection from predators.",
+          "th": "เต่าที่ยังไม่โตเต็มวัยต้องได้รับการปกป้องจากผู้ล่า"
+        }
+      ],
+      "tip": "นึกถึง junior ที่อายุน้อย juvenile ใช้บอกช่วงวัยที่ยังไม่เป็นตัวเต็มวัย",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 1 · p. 61",
+        "pdfPage": 61
+      }
+    },
+    {
+      "word": "hollow",
+      "pos": "adj.",
+      "ipa": "/ˈhɒləʊ/",
+      "meaning": "กลวง มีช่องว่างอยู่ภายใน",
+      "syn": "empty inside, cavity-containing",
+      "ant": "solid, filled",
+      "coll": "a hollow container, a hollow tube",
+      "examples": [
+        {
+          "en": "The tube is hollow inside.",
+          "th": "ท่อนี้กลวงอยู่ภายใน"
+        },
+        {
+          "en": "We found a hollow tree near the river.",
+          "th": "เราเจอต้นไม้ที่มีโพรงใกล้แม่น้ำ"
+        }
+      ],
+      "tip": "นึกถึงท่อที่มีเปลือกด้านนอกแต่ข้างในว่าง ต่างจาก solid ที่ตัน",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 1 · p. 80",
+        "pdfPage": 80
+      }
+    },
+    {
+      "word": "molten",
+      "pos": "adj.",
+      "ipa": "/ˈməʊltən/",
+      "meaning": "หลอมเหลวด้วยความร้อน",
+      "syn": "melted, liquefied by heat",
+      "ant": "solid, solidified",
+      "coll": "molten glass, molten metal",
+      "examples": [
+        {
+          "en": "Workers poured molten glass into the mould.",
+          "th": "คนงานเทแก้วหลอมเหลวลงในแม่พิมพ์"
+        },
+        {
+          "en": "Never touch equipment near molten metal.",
+          "th": "อย่าแตะอุปกรณ์ที่อยู่ใกล้โลหะหลอมเหลว"
+        }
+      ],
+      "tip": "molten เกี่ยวกับ melt ให้นึกถึงแก้วหรือโลหะที่ร้อนจนไหลได้",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 1 · p. 80",
+        "pdfPage": 80
+      }
+    },
+    {
+      "word": "impurities",
+      "pos": "n. pl.",
+      "ipa": "/ɪmˈpjʊərətiz/",
+      "meaning": "สิ่งเจือปน",
+      "syn": "contaminants, foreign substances",
+      "ant": "ไม่ระบุ",
+      "coll": "remove impurities, impurities in raw materials",
+      "examples": [
+        {
+          "en": "The filter removes impurities from the water.",
+          "th": "ตัวกรองกำจัดสิ่งเจือปนออกจากน้ำ"
+        },
+        {
+          "en": "These impurities can affect the colour of the glass.",
+          "th": "สิ่งเจือปนเหล่านี้อาจมีผลต่อสีของแก้ว"
+        }
+      ],
+      "tip": "pure คือบริสุทธิ์ im- ทำให้ตรงข้าม impurities จึงเป็นสิ่งที่ทำให้ไม่บริสุทธิ์",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 1 · p. 80",
+        "pdfPage": 80
+      }
+    },
+    {
+      "word": "milestone",
+      "pos": "n.",
+      "ipa": "/ˈmaɪlstəʊn/",
+      "meaning": "เหตุการณ์หรือขั้นสำคัญของความก้าวหน้า",
+      "syn": "landmark, major achievement",
+      "ant": "ไม่ระบุ",
+      "coll": "a major milestone, reach a milestone",
+      "examples": [
+        {
+          "en": "Finishing the first prototype was a major milestone.",
+          "th": "การทำต้นแบบแรกเสร็จเป็นก้าวสำคัญ"
+        },
+        {
+          "en": "This agreement marks a milestone in our partnership.",
+          "th": "ข้อตกลงนี้เป็นหมุดหมายสำคัญของความร่วมมือเรา"
+        }
+      ],
+      "tip": "เดิมคือหลักบอกระยะทางตามถนน จึงใช้กับจุดสำคัญของการเดินทางหรือความก้าวหน้า",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 1 · p. 80",
+        "pdfPage": 80
+      }
+    },
+    {
+      "word": "invaluable",
+      "pos": "adj.",
+      "ipa": "/ɪnˈvæljuəbl/",
+      "meaning": "มีคุณค่าอย่างยิ่ง",
+      "syn": "extremely useful, priceless",
+      "ant": "worthless, useless",
+      "coll": "invaluable advice, an invaluable resource",
+      "examples": [
+        {
+          "en": "Your advice has been invaluable to me.",
+          "th": "คำแนะนำของคุณมีคุณค่าต่อฉันอย่างมาก"
+        },
+        {
+          "en": "The archive is an invaluable resource for researchers.",
+          "th": "คลังเอกสารนี้เป็นทรัพยากรที่มีคุณค่าอย่างยิ่งสำหรับนักวิจัย"
+        }
+      ],
+      "tip": "ระวัง invaluable ไม่ได้แปลว่าไม่มีค่า แต่หมายถึงมีค่ามากจนประเมินไม่ได้",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 1 · p. 80",
+        "pdfPage": 80
+      }
+    },
+    {
+      "word": "repeal",
+      "pos": "n.",
+      "ipa": "/rɪˈpiːl/",
+      "meaning": "การยกเลิกกฎหมายอย่างเป็นทางการ",
+      "syn": "revocation, rescission",
+      "ant": "enactment, introduction",
+      "coll": "the repeal of a law, call for repeal",
+      "examples": [
+        {
+          "en": "The repeal of the tax helped local businesses.",
+          "th": "การยกเลิกภาษีช่วยธุรกิจในพื้นที่"
+        },
+        {
+          "en": "Many groups supported the repeal of the old law.",
+          "th": "หลายกลุ่มสนับสนุนการยกเลิกกฎหมายเก่า"
+        }
+      ],
+      "tip": "จำ repeal of a law ว่าการถอนกฎหมายนั้นออกจากการบังคับใช้",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 1 · p. 80",
+        "pdfPage": 80
+      }
+    },
+    {
+      "word": "revolutionary",
+      "pos": "adj.",
+      "ipa": "/ˌrevəˈluːʃənəri/",
+      "meaning": "เปลี่ยนแปลงครั้งใหญ่จากเดิม",
+      "syn": "groundbreaking, transformative",
+      "ant": "conventional, traditional",
+      "coll": "a revolutionary invention, revolutionary technology",
+      "examples": [
+        {
+          "en": "The team has developed a revolutionary new material.",
+          "th": "ทีมได้พัฒนาวัสดุใหม่ที่พลิกแนวทางเดิมอย่างมาก"
+        },
+        {
+          "en": "This was a revolutionary change in building design.",
+          "th": "นี่เป็นการเปลี่ยนแปลงครั้งใหญ่ในการออกแบบอาคาร"
+        }
+      ],
+      "tip": "revolution คือการปฏิวัติ revolutionary จึงเปลี่ยนวิธีเดิมอย่างมาก",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 1 · p. 80",
+        "pdfPage": 80
+      }
+    },
+    {
+      "word": "advancement",
+      "pos": "n.",
+      "ipa": "/ədˈvɑːnsmənt/",
+      "meaning": "ความก้าวหน้า การพัฒนาให้ดีขึ้น",
+      "syn": "progress, development",
+      "ant": "regression, decline",
+      "coll": "scientific advancement, technological advancement",
+      "examples": [
+        {
+          "en": "Scientific advancement has improved our quality of life.",
+          "th": "ความก้าวหน้าทางวิทยาศาสตร์ทำให้คุณภาพชีวิตเราดีขึ้น"
+        },
+        {
+          "en": "This discovery represents an important advancement.",
+          "th": "การค้นพบนี้เป็นความก้าวหน้าที่สำคัญ"
+        }
+      ],
+      "tip": "advance คือก้าวไปข้างหน้า advancement คือความก้าวหน้าที่เกิดขึ้น",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 1 · p. 81",
+        "pdfPage": 81
+      }
+    },
+    {
+      "word": "competitive",
+      "pos": "adj.",
+      "ipa": "/kəmˈpetətɪv/",
+      "meaning": "มีการแข่งขันสูง",
+      "syn": "contested, rivalrous",
+      "ant": "uncompetitive, non-competitive",
+      "coll": "a competitive market, a highly competitive industry",
+      "examples": [
+        {
+          "en": "The company operates in a highly competitive market.",
+          "th": "บริษัทดำเนินธุรกิจในตลาดที่มีการแข่งขันสูง"
+        },
+        {
+          "en": "This is a competitive industry with many suppliers.",
+          "th": "อุตสาหกรรมนี้มีการแข่งขันสูงและมีผู้ขายจำนวนมาก"
+        }
+      ],
+      "tip": "compete คือแข่งขัน competitive ในบริบทตลาดคือมีหลายฝ่ายแข่งกัน",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 1 · p. 81",
+        "pdfPage": 81
+      }
+    },
+    {
+      "word": "landfill",
+      "pos": "n.",
+      "ipa": "/ˈlændfɪl/",
+      "meaning": "สถานที่ฝังกลบขยะ",
+      "syn": "waste disposal site, rubbish dump",
+      "ant": "ไม่ระบุ",
+      "coll": "send waste to landfill, reduce landfill waste",
+      "examples": [
+        {
+          "en": "Most of this packaging will end up in landfill.",
+          "th": "บรรจุภัณฑ์ส่วนใหญ่นี้จะลงเอยที่หลุมฝังกลบ"
+        },
+        {
+          "en": "Recycling reduces the amount of waste sent to landfill.",
+          "th": "การรีไซเคิลลดปริมาณขยะที่ถูกส่งไปฝังกลบ"
+        }
+      ],
+      "tip": "land คือพื้นดิน fill คือเติม ให้นึกถึงการนำขยะไปเติมในพื้นที่ฝังกลบ",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 1 · p. 81",
+        "pdfPage": 81
+      }
     }
   ]
 }
