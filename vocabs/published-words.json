@@ -522,7 +522,10 @@
       "tip": "remark คือพูดถึง สิ่งที่ remarkable จึงโดดเด่นจนคนต้องพูดถึง",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 1 · p. 16",
-        "pdfPage": 16
+        "pdfPage": 16,
+        "skill": "Reading",
+        "test": 5,
+        "part": 1
       }
     },
     {
@@ -546,7 +549,10 @@
       "tip": "จำเสียง ทัฟ คู่กับของที่อึดและทน ไม่แตกหรือฉีกง่าย",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 1 · p. 16",
-        "pdfPage": 16
+        "pdfPage": 16,
+        "skill": "Reading",
+        "test": 5,
+        "part": 1
       }
     },
     {
@@ -570,7 +576,10 @@
       "tip": "นึกถึงยางรัดที่ดึงแล้วคืนรูป นั่นคือ elastic",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 1 · p. 16",
-        "pdfPage": 16
+        "pdfPage": 16,
+        "skill": "Reading",
+        "test": 5,
+        "part": 1
       }
     },
     {
@@ -594,7 +603,10 @@
       "tip": "นึกถึง buoy ที่แปลว่าทุ่น buoyant จึงลอยน้ำได้เหมือนทุ่น",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 1 · p. 16",
-        "pdfPage": 16
+        "pdfPage": 16,
+        "skill": "Reading",
+        "test": 5,
+        "part": 1
       }
     },
     {
@@ -618,7 +630,10 @@
       "tip": "thrive มากกว่าแค่อยู่รอด เพราะหมายถึงเติบโตได้ดีด้วย",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 1 · p. 16",
-        "pdfPage": 16
+        "pdfPage": 16,
+        "skill": "Reading",
+        "test": 5,
+        "part": 1
       }
     },
     {
@@ -642,7 +657,10 @@
       "tip": "moist คือชื้น ส่วน moisture คือความชื้น เช่นน้ำเล็กน้อยที่อยู่ในดิน",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 1 · p. 16",
-        "pdfPage": 16
+        "pdfPage": 16,
+        "skill": "Reading",
+        "test": 5,
+        "part": 1
       }
     },
     {
@@ -666,7 +684,10 @@
       "tip": "sustain คือรักษาให้ดำเนินต่อไป sustainable จึงเน้นทำต่อได้ในระยะยาว",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 1 · p. 17",
-        "pdfPage": 17
+        "pdfPage": 17,
+        "skill": "Reading",
+        "test": 5,
+        "part": 1
       }
     },
     {
@@ -690,7 +711,10 @@
       "tip": "bio คือชีวิต diversity คือความหลากหลาย รวมกันคือความหลากหลายของสิ่งมีชีวิต",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 1 · p. 17",
-        "pdfPage": 17
+        "pdfPage": 17,
+        "skill": "Reading",
+        "test": 5,
+        "part": 1
       }
     },
     {
@@ -714,7 +738,10 @@
       "tip": "จำ desert ที่แปลว่าทะเลทราย แล้วนึกถึงพื้นที่ที่ค่อย ๆ แห้งแล้งเสื่อมโทรม",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 1 · p. 17",
-        "pdfPage": 17
+        "pdfPage": 17,
+        "skill": "Reading",
+        "test": 5,
+        "part": 1
       }
     },
     {
@@ -738,7 +765,10 @@
       "tip": "นึกถึงเกม Monopoly ที่แข่งกันครอบครองทรัพย์สินจนคู่แข่งสู้ไม่ได้",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 1 · p. 17",
-        "pdfPage": 17
+        "pdfPage": 17,
+        "skill": "Reading",
+        "test": 5,
+        "part": 1
       }
     },
     {
@@ -762,7 +792,10 @@
       "tip": "จำคู่ vulnerable to ตามด้วยสิ่งที่ทำให้เสียหาย เช่น vulnerable to drought",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 1 · p. 36",
-        "pdfPage": 36
+        "pdfPage": 36,
+        "skill": "Reading",
+        "test": 6,
+        "part": 1
       }
     },
     {
@@ -786,7 +819,10 @@
       "tip": "trench คือร่องลึก entrenched จึงเหมือนความคิดที่ฝังแน่นอยู่ในร่อง",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 1 · p. 36",
-        "pdfPage": 36
+        "pdfPage": 36,
+        "skill": "Reading",
+        "test": 6,
+        "part": 1
       }
     },
     {
@@ -810,7 +846,10 @@
       "tip": "นึกถึงกราฟราคาที่ขึ้นลงแรง ไม่ใช่แค่เปลี่ยนช้า ๆ อย่างสม่ำเสมอ",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 1 · p. 36",
-        "pdfPage": 36
+        "pdfPage": 36,
+        "skill": "Reading",
+        "test": 6,
+        "part": 1
       }
     },
     {
@@ -834,7 +873,10 @@
       "tip": "จำ adverse weather ว่าอากาศที่ขัดขวางแผนของเรา",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 1 · p. 36",
-        "pdfPage": 36
+        "pdfPage": 36,
+        "skill": "Reading",
+        "test": 6,
+        "part": 1
       }
     },
     {
@@ -858,7 +900,10 @@
       "tip": "นึกถึงสิ่งที่รองรับเมืองอยู่เบื้องหลัง เช่น ถนน น้ำ ไฟ และอินเทอร์เน็ต",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 1 · p. 36",
-        "pdfPage": 36
+        "pdfPage": 36,
+        "skill": "Reading",
+        "test": 6,
+        "part": 1
       }
     },
     {
@@ -882,7 +927,10 @@
       "tip": "จำ prevalent ว่าพบซ้ำ ๆ ในคนหรือพื้นที่จำนวนมาก",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 1 · p. 36",
-        "pdfPage": 36
+        "pdfPage": 36,
+        "skill": "Reading",
+        "test": 6,
+        "part": 1
       }
     },
     {
@@ -906,7 +954,10 @@
       "tip": "mitigate คือทำให้เบาลง ไม่จำเป็นต้องกำจัดปัญหาจนหมด",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 1 · p. 36",
-        "pdfPage": 36
+        "pdfPage": 36,
+        "skill": "Reading",
+        "test": 6,
+        "part": 1
       }
     },
     {
@@ -930,7 +981,10 @@
       "tip": "procure คือจัดหาสิ่งที่ต้องใช้ procurement คือกระบวนการจัดซื้อจัดหานั้น",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 1 · p. 36",
-        "pdfPage": 36
+        "pdfPage": 36,
+        "skill": "Reading",
+        "test": 6,
+        "part": 1
       }
     },
     {
@@ -954,7 +1008,10 @@
       "tip": "transparent คือมองทะลุได้ เมื่อนำมาใช้กับองค์กรจึงหมายถึงตรวจสอบการทำงานได้",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 1 · p. 37",
-        "pdfPage": 37
+        "pdfPage": 37,
+        "skill": "Reading",
+        "test": 6,
+        "part": 1
       }
     },
     {
@@ -978,7 +1035,10 @@
       "tip": "นึกถึงสิ่งที่โดนกดแล้วกลับคืนได้ resilient เน้นรับแรงกระทบแล้วไปต่อไหว",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 1 · p. 37",
-        "pdfPage": 37
+        "pdfPage": 37,
+        "skill": "Reading",
+        "test": 6,
+        "part": 1
       }
     },
     {
@@ -1002,7 +1062,10 @@
       "tip": "เห็น danger ให้นึกถึงอันตรายต่อการอยู่รอดของสัตว์ทั้งชนิด",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 1 · p. 60",
-        "pdfPage": 60
+        "pdfPage": 60,
+        "skill": "Reading",
+        "test": 7,
+        "part": 1
       }
     },
     {
@@ -1026,7 +1089,10 @@
       "tip": "นึกถึงภาพพื้นดินโล่ง ๆ ที่แทบไม่มีพืชขึ้น ตรงข้ามกับ fertile ที่อุดมสมบูรณ์",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 1 · p. 60",
-        "pdfPage": 60
+        "pdfPage": 60,
+        "skill": "Reading",
+        "test": 7,
+        "part": 1
       }
     },
     {
@@ -1050,7 +1116,10 @@
       "tip": "hospitable คือเอื้อเฟื้อหรือต้อนรับ เติม in- จึงเป็นสภาพที่ไม่ต้อนรับชีวิต",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 1 · p. 60",
-        "pdfPage": 60
+        "pdfPage": 60,
+        "skill": "Reading",
+        "test": 7,
+        "part": 1
       }
     },
     {
@@ -1074,7 +1143,10 @@
       "tip": "จำ habitat เป็นบ้านตามธรรมชาติของสิ่งมีชีวิต ไม่ใช่กรงที่มนุษย์สร้าง",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 1 · p. 60",
-        "pdfPage": 60
+        "pdfPage": 60,
+        "skill": "Reading",
+        "test": 7,
+        "part": 1
       }
     },
     {
@@ -1098,7 +1170,10 @@
       "tip": "ในบริบทนี้ exploit ไม่ใช่แค่ใช้ แต่ใช้จนฝ่ายหนึ่งเสียประโยชน์หรือเสียหาย",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 1 · p. 60",
-        "pdfPage": 60
+        "pdfPage": 60,
+        "skill": "Reading",
+        "test": 7,
+        "part": 1
       }
     },
     {
@@ -1122,7 +1197,10 @@
       "tip": "นึกถึง 2 เป็น 4 เป็น 8 เป็น 16 เพิ่มด้วยการคูณ ไม่ใช่บวกเท่าเดิม",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 1 · p. 60",
-        "pdfPage": 60
+        "pdfPage": 60,
+        "skill": "Reading",
+        "test": 7,
+        "part": 1
       }
     },
     {
@@ -1146,7 +1224,10 @@
       "tip": "press คือกด เรื่อง pressing เหมือนปัญหาที่กดดันจนต้องรีบจัดการ",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 1 · p. 60",
-        "pdfPage": 60
+        "pdfPage": 60,
+        "skill": "Reading",
+        "test": 7,
+        "part": 1
       }
     },
     {
@@ -1170,7 +1251,10 @@
       "tip": "นึกถึงทางที่ดูเหมือนเดินได้แต่กลับลื่นหรือพัง เป็นอันตรายที่ไว้ใจไม่ได้",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 1 · p. 61",
-        "pdfPage": 61
+        "pdfPage": 61,
+        "skill": "Reading",
+        "test": 7,
+        "part": 1
       }
     },
     {
@@ -1194,7 +1278,10 @@
       "tip": "precedent คือแบบอย่างในอดีต un- จึงบอกว่าไม่มีเหตุการณ์ก่อนหน้าให้เทียบ",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 1 · p. 61",
-        "pdfPage": 61
+        "pdfPage": 61,
+        "skill": "Reading",
+        "test": 7,
+        "part": 1
       }
     },
     {
@@ -1218,7 +1305,10 @@
       "tip": "นึกถึง junior ที่อายุน้อย juvenile ใช้บอกช่วงวัยที่ยังไม่เป็นตัวเต็มวัย",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 1 · p. 61",
-        "pdfPage": 61
+        "pdfPage": 61,
+        "skill": "Reading",
+        "test": 7,
+        "part": 1
       }
     },
     {
@@ -1242,7 +1332,10 @@
       "tip": "นึกถึงท่อที่มีเปลือกด้านนอกแต่ข้างในว่าง ต่างจาก solid ที่ตัน",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 1 · p. 80",
-        "pdfPage": 80
+        "pdfPage": 80,
+        "skill": "Reading",
+        "test": 8,
+        "part": 1
       }
     },
     {
@@ -1266,7 +1359,10 @@
       "tip": "molten เกี่ยวกับ melt ให้นึกถึงแก้วหรือโลหะที่ร้อนจนไหลได้",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 1 · p. 80",
-        "pdfPage": 80
+        "pdfPage": 80,
+        "skill": "Reading",
+        "test": 8,
+        "part": 1
       }
     },
     {
@@ -1290,7 +1386,10 @@
       "tip": "pure คือบริสุทธิ์ im- ทำให้ตรงข้าม impurities จึงเป็นสิ่งที่ทำให้ไม่บริสุทธิ์",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 1 · p. 80",
-        "pdfPage": 80
+        "pdfPage": 80,
+        "skill": "Reading",
+        "test": 8,
+        "part": 1
       }
     },
     {
@@ -1314,7 +1413,10 @@
       "tip": "เดิมคือหลักบอกระยะทางตามถนน จึงใช้กับจุดสำคัญของการเดินทางหรือความก้าวหน้า",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 1 · p. 80",
-        "pdfPage": 80
+        "pdfPage": 80,
+        "skill": "Reading",
+        "test": 8,
+        "part": 1
       }
     },
     {
@@ -1338,7 +1440,10 @@
       "tip": "ระวัง invaluable ไม่ได้แปลว่าไม่มีค่า แต่หมายถึงมีค่ามากจนประเมินไม่ได้",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 1 · p. 80",
-        "pdfPage": 80
+        "pdfPage": 80,
+        "skill": "Reading",
+        "test": 8,
+        "part": 1
       }
     },
     {
@@ -1362,7 +1467,10 @@
       "tip": "จำ repeal of a law ว่าการถอนกฎหมายนั้นออกจากการบังคับใช้",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 1 · p. 80",
-        "pdfPage": 80
+        "pdfPage": 80,
+        "skill": "Reading",
+        "test": 8,
+        "part": 1
       }
     },
     {
@@ -1386,7 +1494,10 @@
       "tip": "revolution คือการปฏิวัติ revolutionary จึงเปลี่ยนวิธีเดิมอย่างมาก",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 1 · p. 80",
-        "pdfPage": 80
+        "pdfPage": 80,
+        "skill": "Reading",
+        "test": 8,
+        "part": 1
       }
     },
     {
@@ -1410,7 +1521,10 @@
       "tip": "advance คือก้าวไปข้างหน้า advancement คือความก้าวหน้าที่เกิดขึ้น",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 1 · p. 81",
-        "pdfPage": 81
+        "pdfPage": 81,
+        "skill": "Reading",
+        "test": 8,
+        "part": 1
       }
     },
     {
@@ -1434,7 +1548,10 @@
       "tip": "compete คือแข่งขัน competitive ในบริบทตลาดคือมีหลายฝ่ายแข่งกัน",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 1 · p. 81",
-        "pdfPage": 81
+        "pdfPage": 81,
+        "skill": "Reading",
+        "test": 8,
+        "part": 1
       }
     },
     {
@@ -1458,7 +1575,3682 @@
       "tip": "land คือพื้นดิน fill คือเติม ให้นึกถึงการนำขยะไปเติมในพื้นที่ฝังกลบ",
       "source": {
         "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 1 · p. 81",
-        "pdfPage": 81
+        "pdfPage": 81,
+        "skill": "Reading",
+        "test": 8,
+        "part": 1
+      }
+    },
+    {
+      "word": "instrumental",
+      "pos": "adj.",
+      "ipa": "/ˌɪnstrəˈmentl/",
+      "meaning": "ใช้เป็นเครื่องมือเพื่อให้บรรลุเป้าหมาย",
+      "syn": "practical, means-oriented",
+      "ant": "ไม่ระบุ",
+      "coll": "instrumental reasons, instrumental value",
+      "examples": [
+        {
+          "en": "Her interest is purely instrumental.",
+          "th": "ความสนใจของเธอมีไว้เพื่อบรรลุเป้าหมายเท่านั้น"
+        },
+        {
+          "en": "We discussed the instrumental value of the course.",
+          "th": "เราคุยถึงคุณค่าของหลักสูตรในฐานะเครื่องมือสู่เป้าหมาย"
+        }
+      ],
+      "tip": "instrument คือเครื่องมือ ในบริบทนี้ไม่เกี่ยวกับดนตรี",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 2 · p. 20",
+        "skill": "Reading",
+        "test": 5,
+        "part": 2,
+        "pdfPage": 20
+      }
+    },
+    {
+      "word": "triumph",
+      "pos": "n.",
+      "ipa": "/ˈtraɪʌmf/",
+      "meaning": "ชัยชนะหรือความสำเร็จที่น่ายินดี",
+      "syn": "victory, success",
+      "ant": "defeat, failure",
+      "coll": "a sense of triumph, a personal triumph",
+      "examples": [
+        {
+          "en": "Finishing the race was a personal triumph.",
+          "th": "การวิ่งจบเป็นความสำเร็จที่น่าภูมิใจของฉัน"
+        },
+        {
+          "en": "She smiled with triumph.",
+          "th": "เธอยิ้มด้วยความรู้สึกมีชัย"
+        }
+      ],
+      "tip": "จำภาพชูมือฉลองเมื่อทำสิ่งยากสำเร็จ",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 2 · p. 20",
+        "skill": "Reading",
+        "test": 5,
+        "part": 2,
+        "pdfPage": 20
+      }
+    },
+    {
+      "word": "motive",
+      "pos": "n.",
+      "ipa": "/ˈməʊtɪv/",
+      "meaning": "แรงจูงใจ เหตุผลเบื้องหลัง",
+      "syn": "reason, motivation",
+      "ant": "ไม่ระบุ",
+      "coll": "a hidden motive, the main motive",
+      "examples": [
+        {
+          "en": "What was your main motive for joining?",
+          "th": "แรงจูงใจหลักที่คุณเข้าร่วมคืออะไร"
+        },
+        {
+          "en": "I do not understand his motive.",
+          "th": "ฉันไม่เข้าใจเหตุผลเบื้องหลังของเขา"
+        }
+      ],
+      "tip": "เชื่อมกับ motivation ที่ผลักให้ลงมือทำ",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 2 · p. 20",
+        "skill": "Reading",
+        "test": 5,
+        "part": 2,
+        "pdfPage": 20
+      }
+    },
+    {
+      "word": "inferior",
+      "pos": "adj.",
+      "ipa": "/ɪnˈfɪəriə/",
+      "meaning": "ด้อยกว่า ต่ำกว่าในด้านคุณภาพ",
+      "syn": "poorer, lower-quality",
+      "ant": "superior, better",
+      "coll": "inferior to, inferior quality",
+      "examples": [
+        {
+          "en": "This copy is inferior to the original.",
+          "th": "สำเนานี้คุณภาพด้อยกว่าต้นฉบับ"
+        },
+        {
+          "en": "Cheap does not always mean inferior.",
+          "th": "ราคาถูกไม่ได้หมายความว่าด้อยกว่าเสมอ"
+        }
+      ],
+      "tip": "จำ inferior to คู่กับ superior to",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 2 · p. 20",
+        "skill": "Reading",
+        "test": 5,
+        "part": 2,
+        "pdfPage": 20
+      }
+    },
+    {
+      "word": "engrossing",
+      "pos": "adj.",
+      "ipa": "/ɪnˈɡrəʊsɪŋ/",
+      "meaning": "น่าสนใจจนจดจ่อเต็มที่",
+      "syn": "absorbing, captivating",
+      "ant": "boring, dull",
+      "coll": "an engrossing story, engrossing work",
+      "examples": [
+        {
+          "en": "That was an engrossing documentary.",
+          "th": "นั่นเป็นสารคดีที่ชวนติดตามมาก"
+        },
+        {
+          "en": "I found the discussion engrossing.",
+          "th": "ฉันพบว่าการสนทนานั้นน่าสนใจจนเพลิน"
+        }
+      ],
+      "tip": "นึกถึงดูหนังจนลืมเวลา เพราะจดจ่อเต็มที่",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 2 · p. 21",
+        "skill": "Reading",
+        "test": 5,
+        "part": 2,
+        "pdfPage": 21
+      }
+    },
+    {
+      "word": "eccentric",
+      "pos": "adj.",
+      "ipa": "/ɪkˈsentrɪk/",
+      "meaning": "แปลกจากคนทั่วไปในทางเฉพาะตัว",
+      "syn": "unconventional, quirky",
+      "ant": "conventional, ordinary",
+      "coll": "an eccentric habit, an eccentric person",
+      "examples": [
+        {
+          "en": "My uncle has some eccentric habits.",
+          "th": "ลุงของฉันมีนิสัยแปลกเฉพาะตัวบางอย่าง"
+        },
+        {
+          "en": "Her style is eccentric but charming.",
+          "th": "สไตล์ของเธอแปลกแต่มีเสน่ห์"
+        }
+      ],
+      "tip": "แปลกแบบมีเอกลักษณ์ ไม่จำเป็นต้องเป็นเรื่องเสียหาย",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 2 · p. 21",
+        "skill": "Reading",
+        "test": 5,
+        "part": 2,
+        "pdfPage": 21
+      }
+    },
+    {
+      "word": "fulfilment",
+      "pos": "n.",
+      "ipa": "/fʊlˈfɪlmənt/",
+      "meaning": "ความรู้สึกสมหวังและอิ่มเอมใจ",
+      "syn": "satisfaction, contentment",
+      "ant": "dissatisfaction, emptiness",
+      "coll": "personal fulfilment, a sense of fulfilment",
+      "examples": [
+        {
+          "en": "Teaching gives me a sense of fulfilment.",
+          "th": "การสอนทำให้ฉันรู้สึกอิ่มเอมใจ"
+        },
+        {
+          "en": "She finds fulfilment in helping others.",
+          "th": "เธอรู้สึกมีความหมายเมื่อช่วยผู้อื่น"
+        }
+      ],
+      "tip": "fulfil คือเติมเต็ม fulfilment คือความรู้สึกได้รับการเติมเต็ม",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 2 · p. 21",
+        "skill": "Reading",
+        "test": 5,
+        "part": 2,
+        "pdfPage": 21
+      }
+    },
+    {
+      "word": "institution",
+      "pos": "n.",
+      "ipa": "/ˌɪnstɪˈtjuːʃn/",
+      "meaning": "สถาบันหรือองค์กรที่จัดตั้งเพื่อเป้าหมายหนึ่ง",
+      "syn": "organisation, establishment",
+      "ant": "ไม่ระบุ",
+      "coll": "an educational institution, a public institution",
+      "examples": [
+        {
+          "en": "She works at a research institution.",
+          "th": "เธอทำงานที่สถาบันวิจัย"
+        },
+        {
+          "en": "This institution supports local students.",
+          "th": "สถาบันนี้สนับสนุนนักเรียนในพื้นที่"
+        }
+      ],
+      "tip": "นึกถึงมหาวิทยาลัยหรือองค์กรที่มีหน้าที่ชัดเจน",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 3 · p. 24",
+        "skill": "Reading",
+        "test": 5,
+        "part": 3,
+        "pdfPage": 24
+      }
+    },
+    {
+      "word": "prospective",
+      "pos": "adj.",
+      "ipa": "/prəˈspektɪv/",
+      "meaning": "ที่อาจเป็นหรือคาดว่าจะเป็นในอนาคต",
+      "syn": "potential, future",
+      "ant": "current, existing",
+      "coll": "prospective students, a prospective employer",
+      "examples": [
+        {
+          "en": "The event is for prospective students.",
+          "th": "กิจกรรมนี้จัดให้ผู้ที่สนใจจะมาเรียน"
+        },
+        {
+          "en": "I met a prospective employer yesterday.",
+          "th": "เมื่อวานฉันพบนายจ้างที่อาจรับฉันเข้าทำงาน"
+        }
+      ],
+      "tip": "prospect คือโอกาสข้างหน้า จึงยังไม่ใช่สถานะปัจจุบัน",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 3 · p. 24",
+        "skill": "Reading",
+        "test": 5,
+        "part": 3,
+        "pdfPage": 24
+      }
+    },
+    {
+      "word": "prosecution",
+      "pos": "n.",
+      "ipa": "/ˌprɒsɪˈkjuːʃn/",
+      "meaning": "การดำเนินคดีอาญา",
+      "syn": "criminal proceedings, legal action",
+      "ant": "ไม่ระบุ",
+      "coll": "face prosecution, a successful prosecution",
+      "examples": [
+        {
+          "en": "The case may lead to prosecution.",
+          "th": "คดีนี้อาจนำไปสู่การดำเนินคดีอาญา"
+        },
+        {
+          "en": "The report discusses the cost of prosecution.",
+          "th": "รายงานกล่าวถึงค่าใช้จ่ายในการดำเนินคดี"
+        }
+      ],
+      "tip": "ใช้กับกระบวนการเอาผิดทางอาญา ไม่ใช่คำตัดสินว่าผิดแล้ว",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 3 · p. 24",
+        "skill": "Reading",
+        "test": 5,
+        "part": 3,
+        "pdfPage": 24
+      }
+    },
+    {
+      "word": "ethical",
+      "pos": "adj.",
+      "ipa": "/ˈeθɪkl/",
+      "meaning": "ถูกต้องตามหลักจริยธรรม",
+      "syn": "moral, principled",
+      "ant": "unethical, immoral",
+      "coll": "ethical standards, an ethical decision",
+      "examples": [
+        {
+          "en": "We need clear ethical standards.",
+          "th": "เราต้องมีมาตรฐานจริยธรรมที่ชัดเจน"
+        },
+        {
+          "en": "Is this an ethical way to advertise?",
+          "th": "นี่เป็นวิธีโฆษณาที่ถูกหลักจริยธรรมหรือไม่"
+        }
+      ],
+      "tip": "ethics คือจริยธรรม ethical คือสอดคล้องกับหลักนั้น",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 3 · p. 24",
+        "skill": "Reading",
+        "test": 5,
+        "part": 3,
+        "pdfPage": 24
+      }
+    },
+    {
+      "word": "expertise",
+      "pos": "n.",
+      "ipa": "/ˌekspɜːˈtiːz/",
+      "meaning": "ความเชี่ยวชาญเฉพาะด้าน",
+      "syn": "specialist knowledge, proficiency",
+      "ant": "inexperience",
+      "coll": "technical expertise, expertise in planning",
+      "examples": [
+        {
+          "en": "We need your expertise on this project.",
+          "th": "เราต้องการความเชี่ยวชาญของคุณในโครงการนี้"
+        },
+        {
+          "en": "Her expertise is in environmental planning.",
+          "th": "เธอเชี่ยวชาญด้านการวางแผนสิ่งแวดล้อม"
+        }
+      ],
+      "tip": "expert คือผู้เชี่ยวชาญ expertise คือความรู้ที่ผู้เชี่ยวชาญมี",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 3 · p. 25",
+        "skill": "Reading",
+        "test": 5,
+        "part": 3,
+        "pdfPage": 25
+      }
+    },
+    {
+      "word": "scrutiny",
+      "pos": "n.",
+      "ipa": "/ˈskruːtəni/",
+      "meaning": "การตรวจสอบอย่างละเอียด",
+      "syn": "inspection, close examination",
+      "ant": "ไม่ระบุ",
+      "coll": "close scrutiny, public scrutiny",
+      "examples": [
+        {
+          "en": "The proposal needs careful scrutiny.",
+          "th": "ข้อเสนอนี้ต้องได้รับการตรวจสอบอย่างละเอียด"
+        },
+        {
+          "en": "The decision came under public scrutiny.",
+          "th": "การตัดสินใจถูกสาธารณชนตรวจสอบ"
+        }
+      ],
+      "tip": "จำ under scrutiny ว่าอยู่ใต้การจับตาตรวจสอบ",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 3 · p. 25",
+        "skill": "Reading",
+        "test": 5,
+        "part": 3,
+        "pdfPage": 25
+      }
+    },
+    {
+      "word": "reckless",
+      "pos": "adj.",
+      "ipa": "/ˈrekləs/",
+      "meaning": "ประมาท ไม่คำนึงถึงอันตราย",
+      "syn": "careless, rash",
+      "ant": "cautious, careful",
+      "coll": "reckless behaviour, a reckless decision",
+      "examples": [
+        {
+          "en": "That would be a reckless decision.",
+          "th": "นั่นจะเป็นการตัดสินใจที่ประมาท"
+        },
+        {
+          "en": "He apologised for his reckless behaviour.",
+          "th": "เขาขอโทษสำหรับพฤติกรรมที่ไม่คำนึงถึงอันตราย"
+        }
+      ],
+      "tip": "กล้าทำโดยไม่คิดความเสี่ยง ต่างจาก brave ที่กล้าอย่างมีเหตุผล",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Reading Passage 3 · p. 25",
+        "skill": "Reading",
+        "test": 5,
+        "part": 3,
+        "pdfPage": 25
+      }
+    },
+    {
+      "word": "hinterland",
+      "pos": "n.",
+      "ipa": "/ˈhɪntəlænd/",
+      "meaning": "พื้นที่ตอนในห่างจากชายฝั่งหรือเมืองหลัก",
+      "syn": "interior, backcountry",
+      "ant": "coastal region",
+      "coll": "the remote hinterland, explore the hinterland",
+      "examples": [
+        {
+          "en": "Few visitors explore the hinterland.",
+          "th": "นักท่องเที่ยวไม่กี่คนสำรวจพื้นที่ตอนใน"
+        },
+        {
+          "en": "The road connects the port to its hinterland.",
+          "th": "ถนนเชื่อมท่าเรือกับพื้นที่ตอนใน"
+        }
+      ],
+      "tip": "นึกถึงพื้นที่ด้านหลังเมืองท่าที่ลึกเข้าไปในแผ่นดิน",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 2 · p. 43",
+        "skill": "Reading",
+        "test": 6,
+        "part": 2,
+        "pdfPage": 43
+      }
+    },
+    {
+      "word": "plateau",
+      "pos": "n.",
+      "ipa": "/ˈplætəʊ/",
+      "meaning": "ที่ราบสูง",
+      "syn": "tableland, upland plain",
+      "ant": "lowland",
+      "coll": "a high plateau, reach a plateau",
+      "examples": [
+        {
+          "en": "The village stands on a plateau.",
+          "th": "หมู่บ้านตั้งอยู่บนที่ราบสูง"
+        },
+        {
+          "en": "We crossed the plateau before sunset.",
+          "th": "เราข้ามที่ราบสูงก่อนพระอาทิตย์ตก"
+        }
+      ],
+      "tip": "สูงเหมือนภูเขาแต่ด้านบนค่อนข้างราบ",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 2 · p. 43",
+        "skill": "Reading",
+        "test": 6,
+        "part": 2,
+        "pdfPage": 43
+      }
+    },
+    {
+      "word": "circuitous",
+      "pos": "adj.",
+      "ipa": "/sɜːˈkjuːɪtəs/",
+      "meaning": "อ้อม ไม่ตรงไปตรงมา",
+      "syn": "roundabout, indirect",
+      "ant": "direct, straightforward",
+      "coll": "a circuitous route, a circuitous journey",
+      "examples": [
+        {
+          "en": "We took a circuitous route home.",
+          "th": "เรากลับบ้านด้วยเส้นทางอ้อม"
+        },
+        {
+          "en": "His explanation was rather circuitous.",
+          "th": "คำอธิบายของเขาค่อนข้างวกวน"
+        }
+      ],
+      "tip": "เชื่อมกับ circuit ที่เป็นวง จึงอ้อมแทนการไปตรง ๆ",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 2 · p. 43",
+        "skill": "Reading",
+        "test": 6,
+        "part": 2,
+        "pdfPage": 43
+      }
+    },
+    {
+      "word": "ascent",
+      "pos": "n.",
+      "ipa": "/əˈsent/",
+      "meaning": "การขึ้นสู่ที่สูง",
+      "syn": "climb, upward movement",
+      "ant": "descent",
+      "coll": "a steep ascent, begin the ascent",
+      "examples": [
+        {
+          "en": "The ascent took two hours.",
+          "th": "การปีนขึ้นใช้เวลาสองชั่วโมง"
+        },
+        {
+          "en": "We began our ascent at sunrise.",
+          "th": "เราเริ่มขึ้นเขาตอนพระอาทิตย์ขึ้น"
+        }
+      ],
+      "tip": "ascent ขึ้น descent ลง จำเป็นคู่",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 2 · p. 43",
+        "skill": "Reading",
+        "test": 6,
+        "part": 2,
+        "pdfPage": 43
+      }
+    },
+    {
+      "word": "vivid",
+      "pos": "adj.",
+      "ipa": "/ˈvɪvɪd/",
+      "meaning": "ชัดเจนมีชีวิตชีวา",
+      "syn": "graphic, striking",
+      "ant": "vague, dull",
+      "coll": "a vivid description, a vivid memory",
+      "examples": [
+        {
+          "en": "I have a vivid memory of that day.",
+          "th": "ฉันจำวันนั้นได้อย่างชัดเจน"
+        },
+        {
+          "en": "She gave a vivid description of the journey.",
+          "th": "เธอบรรยายการเดินทางจนเห็นภาพ"
+        }
+      ],
+      "tip": "นึกถึงภาพสีสดที่เหมือนเกิดอยู่ตรงหน้า",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 2 · p. 43",
+        "skill": "Reading",
+        "test": 6,
+        "part": 2,
+        "pdfPage": 43
+      }
+    },
+    {
+      "word": "hindsight",
+      "pos": "n.",
+      "ipa": "/ˈhaɪndsaɪt/",
+      "meaning": "ความเข้าใจเมื่อมองย้อนกลับไป",
+      "syn": "retrospect, retrospective understanding",
+      "ant": "foresight",
+      "coll": "in hindsight, with hindsight",
+      "examples": [
+        {
+          "en": "In hindsight, we should have left earlier.",
+          "th": "เมื่อมองย้อนกลับไป เราควรออกเร็วกว่านั้น"
+        },
+        {
+          "en": "It seems obvious with hindsight.",
+          "th": "พอมองย้อนกลับไปก็ดูเป็นเรื่องชัดเจน"
+        }
+      ],
+      "tip": "hind คือด้านหลัง sight คือการมอง เห็นชัดหลังเหตุการณ์แล้ว",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 2 · p. 44",
+        "skill": "Reading",
+        "test": 6,
+        "part": 2,
+        "pdfPage": 44
+      }
+    },
+    {
+      "word": "abandoned",
+      "pos": "adj.",
+      "ipa": "/əˈbændənd/",
+      "meaning": "ถูกทิ้งร้าง",
+      "syn": "deserted, vacant",
+      "ant": "occupied, inhabited",
+      "coll": "an abandoned building, an abandoned village",
+      "examples": [
+        {
+          "en": "The factory has been abandoned for years.",
+          "th": "โรงงานถูกทิ้งร้างมาหลายปี"
+        },
+        {
+          "en": "We found an abandoned house by the road.",
+          "th": "เราเจอบ้านร้างข้างถนน"
+        }
+      ],
+      "tip": "abandon คือทิ้ง abandoned จึงอยู่ในสภาพถูกทิ้ง",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 2 · p. 44",
+        "skill": "Reading",
+        "test": 6,
+        "part": 2,
+        "pdfPage": 44
+      }
+    },
+    {
+      "word": "bilingual",
+      "pos": "adj.",
+      "ipa": "/ˌbaɪˈlɪŋɡwəl/",
+      "meaning": "ใช้สองภาษาได้",
+      "syn": "dual-language, speaking two languages",
+      "ant": "monolingual",
+      "coll": "a bilingual speaker, bilingual education",
+      "examples": [
+        {
+          "en": "She grew up in a bilingual family.",
+          "th": "เธอเติบโตในครอบครัวที่ใช้สองภาษา"
+        },
+        {
+          "en": "We need a bilingual guide.",
+          "th": "เราต้องการไกด์ที่ใช้สองภาษาได้"
+        }
+      ],
+      "tip": "bi- คือสอง lingual เกี่ยวกับภาษา",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 3 · p. 46",
+        "skill": "Reading",
+        "test": 6,
+        "part": 3,
+        "pdfPage": 46
+      }
+    },
+    {
+      "word": "cognitive",
+      "pos": "adj.",
+      "ipa": "/ˈkɒɡnətɪv/",
+      "meaning": "เกี่ยวกับการคิดและการรับรู้",
+      "syn": "mental, intellectual",
+      "ant": "ไม่ระบุ",
+      "coll": "cognitive skills, cognitive development",
+      "examples": [
+        {
+          "en": "The task tests cognitive skills.",
+          "th": "งานนี้ทดสอบทักษะการคิด"
+        },
+        {
+          "en": "The course covers cognitive development.",
+          "th": "หลักสูตรครอบคลุมพัฒนาการด้านการคิดและรับรู้"
+        }
+      ],
+      "tip": "จำกลุ่มการคิด ความจำ และการเข้าใจว่าเป็น cognitive",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 3 · p. 46",
+        "skill": "Reading",
+        "test": 6,
+        "part": 3,
+        "pdfPage": 46
+      }
+    },
+    {
+      "word": "sequential",
+      "pos": "adj.",
+      "ipa": "/sɪˈkwenʃl/",
+      "meaning": "เป็นลำดับต่อเนื่อง",
+      "syn": "successive, ordered",
+      "ant": "random, simultaneous",
+      "coll": "sequential order, sequential steps",
+      "examples": [
+        {
+          "en": "The instructions follow a sequential order.",
+          "th": "คำแนะนำเรียงตามลำดับขั้น"
+        },
+        {
+          "en": "Please complete the sequential steps carefully.",
+          "th": "กรุณาทำขั้นตอนตามลำดับอย่างระมัดระวัง"
+        }
+      ],
+      "tip": "sequence คือลำดับ sequential คือเป็นไปตามลำดับนั้น",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 3 · p. 46",
+        "skill": "Reading",
+        "test": 6,
+        "part": 3,
+        "pdfPage": 46
+      }
+    },
+    {
+      "word": "auditory",
+      "pos": "adj.",
+      "ipa": "/ˈɔːdətri/",
+      "meaning": "เกี่ยวกับการได้ยิน",
+      "syn": "aural, acoustic",
+      "ant": "ไม่ระบุ",
+      "coll": "auditory input, auditory perception",
+      "examples": [
+        {
+          "en": "The study compares visual and auditory information.",
+          "th": "งานศึกษานี้เปรียบเทียบข้อมูลทางตาและทางหู"
+        },
+        {
+          "en": "Some students prefer auditory learning materials.",
+          "th": "นักเรียนบางคนชอบสื่อการเรียนที่ใช้เสียง"
+        }
+      ],
+      "tip": "เชื่อมกับ audio ที่แปลว่าเสียง",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 3 · p. 46",
+        "skill": "Reading",
+        "test": 6,
+        "part": 3,
+        "pdfPage": 46
+      }
+    },
+    {
+      "word": "compelling",
+      "pos": "adj.",
+      "ipa": "/kəmˈpelɪŋ/",
+      "meaning": "น่าเชื่อถือหรือโน้มน้าวได้มาก",
+      "syn": "convincing, persuasive",
+      "ant": "unconvincing, weak",
+      "coll": "compelling evidence, a compelling argument",
+      "examples": [
+        {
+          "en": "That is a compelling reason to change.",
+          "th": "นั่นเป็นเหตุผลที่หนักแน่นให้เปลี่ยนแปลง"
+        },
+        {
+          "en": "The report presents compelling evidence.",
+          "th": "รายงานนำเสนอหลักฐานที่น่าเชื่อถือมาก"
+        }
+      ],
+      "tip": "นึกถึงเหตุผลที่หนักแน่นจนยากจะมองข้าม",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 3 · p. 46",
+        "skill": "Reading",
+        "test": 6,
+        "part": 3,
+        "pdfPage": 46
+      }
+    },
+    {
+      "word": "persistent",
+      "pos": "adj.",
+      "ipa": "/pəˈsɪstənt/",
+      "meaning": "คงอยู่หรือเกิดซ้ำอย่างต่อเนื่อง",
+      "syn": "continuing, recurring",
+      "ant": "temporary, intermittent",
+      "coll": "a persistent problem, persistent noise",
+      "examples": [
+        {
+          "en": "We need to address this persistent problem.",
+          "th": "เราต้องจัดการปัญหาที่เกิดซ้ำต่อเนื่องนี้"
+        },
+        {
+          "en": "The persistent noise made reading difficult.",
+          "th": "เสียงที่ดังไม่หยุดทำให้อ่านหนังสือยาก"
+        }
+      ],
+      "tip": "persist คือยังดำเนินต่อ แม้เราอยากให้หยุด",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 3 · p. 46",
+        "skill": "Reading",
+        "test": 6,
+        "part": 3,
+        "pdfPage": 46
+      }
+    },
+    {
+      "word": "interference",
+      "pos": "n.",
+      "ipa": "/ˌɪntəˈfɪərəns/",
+      "meaning": "การรบกวนหรือขัดขวาง",
+      "syn": "disruption, obstruction",
+      "ant": "ไม่ระบุ",
+      "coll": "background interference, interference from",
+      "examples": [
+        {
+          "en": "The recording has too much interference.",
+          "th": "เสียงบันทึกมีสัญญาณรบกวนมากเกินไป"
+        },
+        {
+          "en": "We completed the work without outside interference.",
+          "th": "เราทำงานเสร็จโดยไม่มีการแทรกแซงจากภายนอก"
+        }
+      ],
+      "tip": "interfere คือเข้าไปรบกวน interference คือสิ่งรบกวนหรือการแทรกแซง",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Reading Passage 3 · p. 47",
+        "skill": "Reading",
+        "test": 6,
+        "part": 3,
+        "pdfPage": 47
+      }
+    },
+    {
+      "word": "correlation",
+      "pos": "n.",
+      "ipa": "/ˌkɒrəˈleɪʃn/",
+      "meaning": "ความสัมพันธ์เชิงสถิติ",
+      "syn": "association, statistical relationship",
+      "ant": "ไม่ระบุ",
+      "coll": "a strong correlation, correlation between",
+      "examples": [
+        {
+          "en": "The data shows a correlation between the two factors.",
+          "th": "ข้อมูลแสดงความสัมพันธ์ระหว่างสองปัจจัย"
+        },
+        {
+          "en": "A correlation does not prove causation.",
+          "th": "ความสัมพันธ์ไม่ได้พิสูจน์ว่าเป็นเหตุเป็นผลกัน"
+        }
+      ],
+      "tip": "สองอย่างเปลี่ยนสัมพันธ์กัน แต่ยังไม่ได้บอกว่าอย่างหนึ่งทำให้อีกอย่างเกิด",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 2 · p. 64",
+        "skill": "Reading",
+        "test": 7,
+        "part": 2,
+        "pdfPage": 64
+      }
+    },
+    {
+      "word": "epidemiology",
+      "pos": "n.",
+      "ipa": "/ˌepɪdiːmiˈɒlədʒi/",
+      "meaning": "ระบาดวิทยา การศึกษาการกระจายและปัจจัยของโรค",
+      "syn": "population health research",
+      "ant": "ไม่ระบุ",
+      "coll": "study epidemiology, basic epidemiology",
+      "examples": [
+        {
+          "en": "She studies epidemiology at university.",
+          "th": "เธอเรียนระบาดวิทยาที่มหาวิทยาลัย"
+        },
+        {
+          "en": "This course introduces basic epidemiology.",
+          "th": "วิชานี้แนะนำพื้นฐานระบาดวิทยา"
+        }
+      ],
+      "tip": "นึกถึงการดูว่าโรคพบที่ไหน ในใคร และเกี่ยวกับปัจจัยใด",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 2 · p. 64",
+        "skill": "Reading",
+        "test": 7,
+        "part": 2,
+        "pdfPage": 64
+      }
+    },
+    {
+      "word": "epidemics",
+      "pos": "n. pl.",
+      "ipa": "/ˌepɪˈdemɪks/",
+      "meaning": "การระบาดของโรคหลายเหตุการณ์",
+      "syn": "outbreaks, disease surges",
+      "ant": "ไม่ระบุ",
+      "coll": "prevent epidemics, historical epidemics",
+      "examples": [
+        {
+          "en": "The museum has an exhibit about historical epidemics.",
+          "th": "พิพิธภัณฑ์มีนิทรรศการเรื่องการระบาดในอดีต"
+        },
+        {
+          "en": "The report compares epidemics in different regions.",
+          "th": "รายงานเปรียบเทียบการระบาดในภูมิภาคต่าง ๆ"
+        }
+      ],
+      "tip": "epidemic คือการระบาด เติม s เมื่อต้องการกล่าวถึงหลายเหตุการณ์",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 2 · p. 64",
+        "skill": "Reading",
+        "test": 7,
+        "part": 2,
+        "pdfPage": 64
+      }
+    },
+    {
+      "word": "halt",
+      "pos": "v.",
+      "ipa": "/hɔːlt/",
+      "meaning": "หยุดหรือทำให้หยุด",
+      "syn": "stop, suspend",
+      "ant": "continue, proceed",
+      "coll": "halt production, halt the spread",
+      "examples": [
+        {
+          "en": "We may need to halt production.",
+          "th": "เราอาจต้องหยุดการผลิต"
+        },
+        {
+          "en": "The barrier should halt the flow of water.",
+          "th": "สิ่งกีดขวางควรหยุดการไหลของน้ำได้"
+        }
+      ],
+      "tip": "จำเป็นคำสั่งสั้น ๆ ว่าหยุด",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 2 · p. 64",
+        "skill": "Reading",
+        "test": 7,
+        "part": 2,
+        "pdfPage": 64
+      }
+    },
+    {
+      "word": "provision",
+      "pos": "n.",
+      "ipa": "/prəˈvɪʒn/",
+      "meaning": "การจัดให้มีบริการหรือสิ่งจำเป็น",
+      "syn": "supply, delivery",
+      "ant": "ไม่ระบุ",
+      "coll": "healthcare provision, provision of services",
+      "examples": [
+        {
+          "en": "The plan improves the provision of public transport.",
+          "th": "แผนนี้ปรับปรุงการจัดบริการขนส่งสาธารณะ"
+        },
+        {
+          "en": "We discussed the provision of clean water.",
+          "th": "เราคุยเรื่องการจัดหาน้ำสะอาด"
+        }
+      ],
+      "tip": "เชื่อมกับ provide ที่แปลว่าจัดให้",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 2 · p. 64",
+        "skill": "Reading",
+        "test": 7,
+        "part": 2,
+        "pdfPage": 64
+      }
+    },
+    {
+      "word": "discrepancy",
+      "pos": "n.",
+      "ipa": "/dɪˈskrepənsi/",
+      "meaning": "ความแตกต่างที่ไม่สอดคล้องกัน",
+      "syn": "inconsistency, mismatch",
+      "ant": "agreement, consistency",
+      "coll": "a discrepancy between, a significant discrepancy",
+      "examples": [
+        {
+          "en": "There is a discrepancy between the two totals.",
+          "th": "ยอดรวมสองชุดไม่ตรงกัน"
+        },
+        {
+          "en": "Can you explain this discrepancy?",
+          "th": "คุณช่วยอธิบายความไม่สอดคล้องนี้ได้ไหม"
+        }
+      ],
+      "tip": "นึกถึงตัวเลขที่ควรตรงกันแต่กลับไม่ตรง",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 2 · p. 64",
+        "skill": "Reading",
+        "test": 7,
+        "part": 2,
+        "pdfPage": 64
+      }
+    },
+    {
+      "word": "overlooked",
+      "pos": "adj.",
+      "ipa": "/ˌəʊvəˈlʊkt/",
+      "meaning": "ถูกมองข้าม ไม่ได้รับความสนใจ",
+      "syn": "neglected, unnoticed",
+      "ant": "recognised, noticed",
+      "coll": "an overlooked issue, often overlooked",
+      "examples": [
+        {
+          "en": "This is an often overlooked problem.",
+          "th": "นี่เป็นปัญหาที่มักถูกมองข้าม"
+        },
+        {
+          "en": "Her contribution should not be overlooked.",
+          "th": "ผลงานของเธอไม่ควรถูกมองข้าม"
+        }
+      ],
+      "tip": "มองข้ามหัวสิ่งหนึ่งไป จึงไม่ทันเห็นความสำคัญ",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 2 · p. 64",
+        "skill": "Reading",
+        "test": 7,
+        "part": 2,
+        "pdfPage": 64
+      }
+    },
+    {
+      "word": "explicit",
+      "pos": "adj.",
+      "ipa": "/ɪkˈsplɪsɪt/",
+      "meaning": "ชัดเจนและระบุโดยตรง",
+      "syn": "clear, unambiguous",
+      "ant": "implicit, vague",
+      "coll": "explicit instructions, explicit permission",
+      "examples": [
+        {
+          "en": "Please give explicit instructions.",
+          "th": "กรุณาให้คำแนะนำที่ชัดเจน"
+        },
+        {
+          "en": "We need explicit permission to use the photos.",
+          "th": "เราต้องได้รับอนุญาตอย่างชัดเจนเพื่อใช้รูป"
+        }
+      ],
+      "tip": "explicit บอกตรง ๆ ส่วน implicit ให้เข้าใจโดยนัย",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 3 · p. 66",
+        "skill": "Reading",
+        "test": 7,
+        "part": 3,
+        "pdfPage": 66
+      }
+    },
+    {
+      "word": "arousal",
+      "pos": "n.",
+      "ipa": "/əˈraʊzl/",
+      "meaning": "ภาวะถูกกระตุ้นทางอารมณ์หรือร่างกาย",
+      "syn": "activation, excitement",
+      "ant": "calmness, relaxation",
+      "coll": "emotional arousal, physiological arousal",
+      "examples": [
+        {
+          "en": "The study measured emotional arousal.",
+          "th": "งานศึกษาวัดระดับการกระตุ้นทางอารมณ์"
+        },
+        {
+          "en": "Music can produce a sense of arousal.",
+          "th": "ดนตรีทำให้รู้สึกตื่นตัวได้"
+        }
+      ],
+      "tip": "ในบริบทนี้คือความตื่นตัว ไม่ได้จำกัดแค่ความหมายทางเพศ",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 3 · p. 66",
+        "skill": "Reading",
+        "test": 7,
+        "part": 3,
+        "pdfPage": 66
+      }
+    },
+    {
+      "word": "stimulus",
+      "pos": "n.",
+      "ipa": "/ˈstɪmjələs/",
+      "meaning": "สิ่งเร้าที่กระตุ้นการตอบสนอง",
+      "syn": "trigger, incentive",
+      "ant": "ไม่ระบุ",
+      "coll": "a visual stimulus, respond to a stimulus",
+      "examples": [
+        {
+          "en": "The light acted as a visual stimulus.",
+          "th": "แสงทำหน้าที่เป็นสิ่งเร้าทางสายตา"
+        },
+        {
+          "en": "Each stimulus produced a different response.",
+          "th": "สิ่งเร้าแต่ละอย่างทำให้เกิดการตอบสนองต่างกัน"
+        }
+      ],
+      "tip": "สิ่งที่มาก่อน response หรือการตอบสนองคือ stimulus",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 3 · p. 66",
+        "skill": "Reading",
+        "test": 7,
+        "part": 3,
+        "pdfPage": 66
+      }
+    },
+    {
+      "word": "anticipatory",
+      "pos": "adj.",
+      "ipa": "/ænˈtɪsɪpətri/",
+      "meaning": "เกี่ยวกับการคาดหมายล่วงหน้า",
+      "syn": "expectant, preparatory",
+      "ant": "retrospective",
+      "coll": "an anticipatory phase, anticipatory excitement",
+      "examples": [
+        {
+          "en": "The report describes an anticipatory phase.",
+          "th": "รายงานอธิบายช่วงที่เกิดการคาดหมายล่วงหน้า"
+        },
+        {
+          "en": "There was an anticipatory silence before the announcement.",
+          "th": "เกิดความเงียบอย่างรอคอยก่อนการประกาศ"
+        }
+      ],
+      "tip": "anticipate คือคาดไว้ก่อน จึงยังไม่ถึงเหตุการณ์จริง",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 3 · p. 66",
+        "skill": "Reading",
+        "test": 7,
+        "part": 3,
+        "pdfPage": 66
+      }
+    },
+    {
+      "word": "intricate",
+      "pos": "adj.",
+      "ipa": "/ˈɪntrɪkət/",
+      "meaning": "ซับซ้อนและมีรายละเอียดมาก",
+      "syn": "complex, elaborate",
+      "ant": "simple, plain",
+      "coll": "an intricate pattern, intricate details",
+      "examples": [
+        {
+          "en": "The carpet has an intricate pattern.",
+          "th": "พรมมีลวดลายละเอียดซับซ้อน"
+        },
+        {
+          "en": "She explained the intricate process clearly.",
+          "th": "เธออธิบายกระบวนการซับซ้อนอย่างชัดเจน"
+        }
+      ],
+      "tip": "นึกถึงลายถักที่มีเส้นเล็ก ๆ เชื่อมกันมากมาย",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 3 · p. 67",
+        "skill": "Reading",
+        "test": 7,
+        "part": 3,
+        "pdfPage": 67
+      }
+    },
+    {
+      "word": "ingenious",
+      "pos": "adj.",
+      "ipa": "/ɪnˈdʒiːniəs/",
+      "meaning": "คิดได้อย่างชาญฉลาดและสร้างสรรค์",
+      "syn": "inventive, clever",
+      "ant": "unimaginative",
+      "coll": "an ingenious solution, an ingenious design",
+      "examples": [
+        {
+          "en": "That is an ingenious solution.",
+          "th": "นั่นเป็นวิธีแก้ที่ชาญฉลาดมาก"
+        },
+        {
+          "en": "The device has an ingenious design.",
+          "th": "อุปกรณ์มีการออกแบบที่ชาญฉลาด"
+        }
+      ],
+      "tip": "เสียงคล้าย genius ช่วยจำว่าเป็นไอเดียฉลาดสร้างสรรค์",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 3 · p. 67",
+        "skill": "Reading",
+        "test": 7,
+        "part": 3,
+        "pdfPage": 67
+      }
+    },
+    {
+      "word": "uncertainty",
+      "pos": "n.",
+      "ipa": "/ʌnˈsɜːtnti/",
+      "meaning": "ความไม่แน่นอน",
+      "syn": "unpredictability, doubt",
+      "ant": "certainty, predictability",
+      "coll": "economic uncertainty, reduce uncertainty",
+      "examples": [
+        {
+          "en": "The delay creates uncertainty for everyone.",
+          "th": "ความล่าช้าทำให้ทุกคนรู้สึกไม่แน่นอน"
+        },
+        {
+          "en": "We need more information to reduce uncertainty.",
+          "th": "เราต้องการข้อมูลเพิ่มเพื่อลดความไม่แน่นอน"
+        }
+      ],
+      "tip": "certain คือแน่นอน เติม un- แล้วเป็นความไม่แน่นอน",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Reading Passage 3 · p. 67",
+        "skill": "Reading",
+        "test": 7,
+        "part": 3,
+        "pdfPage": 67
+      }
+    },
+    {
+      "word": "extinction",
+      "pos": "n.",
+      "ipa": "/ɪkˈstɪŋkʃn/",
+      "meaning": "การสูญพันธุ์",
+      "syn": "die-out, disappearance",
+      "ant": "survival",
+      "coll": "risk of extinction, prevent extinction",
+      "examples": [
+        {
+          "en": "The species faces a risk of extinction.",
+          "th": "สัตว์ชนิดนี้เผชิญความเสี่ยงสูญพันธุ์"
+        },
+        {
+          "en": "The book explains the causes of extinction.",
+          "th": "หนังสืออธิบายสาเหตุของการสูญพันธุ์"
+        }
+      ],
+      "tip": "extinct คือสูญพันธุ์ extinction คือเหตุการณ์ที่สูญพันธุ์",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 2 · p. 83",
+        "skill": "Reading",
+        "test": 8,
+        "part": 2,
+        "pdfPage": 83
+      }
+    },
+    {
+      "word": "restoration",
+      "pos": "n.",
+      "ipa": "/ˌrestəˈreɪʃn/",
+      "meaning": "การฟื้นฟูให้กลับสู่สภาพดี",
+      "syn": "rehabilitation, renewal",
+      "ant": "deterioration, destruction",
+      "coll": "ecosystem restoration, restoration work",
+      "examples": [
+        {
+          "en": "The wetland needs careful restoration.",
+          "th": "พื้นที่ชุ่มน้ำต้องได้รับการฟื้นฟูอย่างระมัดระวัง"
+        },
+        {
+          "en": "The restoration work will begin next month.",
+          "th": "งานฟื้นฟูจะเริ่มเดือนหน้า"
+        }
+      ],
+      "tip": "restore คือทำให้กลับมาอยู่ในสภาพเดิมหรือดีขึ้น",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 2 · p. 83",
+        "skill": "Reading",
+        "test": 8,
+        "part": 2,
+        "pdfPage": 83
+      }
+    },
+    {
+      "word": "dynamic",
+      "pos": "adj.",
+      "ipa": "/daɪˈnæmɪk/",
+      "meaning": "เปลี่ยนแปลงและเคลื่อนไหวอยู่เสมอ",
+      "syn": "changing, active",
+      "ant": "static, fixed",
+      "coll": "a dynamic system, dynamic relationships",
+      "examples": [
+        {
+          "en": "An ecosystem is a dynamic system.",
+          "th": "ระบบนิเวศเป็นระบบที่เปลี่ยนแปลงอยู่เสมอ"
+        },
+        {
+          "en": "We work in a dynamic environment.",
+          "th": "เราทำงานในสภาพแวดล้อมที่เปลี่ยนตลอดเวลา"
+        }
+      ],
+      "tip": "ตรงข้าม static ที่อยู่นิ่งหรือคงเดิม",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 2 · p. 83",
+        "skill": "Reading",
+        "test": 8,
+        "part": 2,
+        "pdfPage": 83
+      }
+    },
+    {
+      "word": "arbitrary",
+      "pos": "adj.",
+      "ipa": "/ˈɑːbɪtrəri/",
+      "meaning": "เลือกตามอำเภอใจโดยไม่มีหลักเกณฑ์ชัดเจน",
+      "syn": "random, capricious",
+      "ant": "reasoned, systematic",
+      "coll": "an arbitrary choice, an arbitrary limit",
+      "examples": [
+        {
+          "en": "The deadline seems arbitrary.",
+          "th": "กำหนดส่งดูเหมือนตั้งขึ้นโดยไม่มีเหตุผลชัดเจน"
+        },
+        {
+          "en": "We should avoid arbitrary decisions.",
+          "th": "เราควรหลีกเลี่ยงการตัดสินใจตามอำเภอใจ"
+        }
+      ],
+      "tip": "นึกถึงกฎที่ถามเหตุผลแล้วไม่มีหลักเกณฑ์รองรับ",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 2 · p. 83",
+        "skill": "Reading",
+        "test": 8,
+        "part": 2,
+        "pdfPage": 83
+      }
+    },
+    {
+      "word": "impenetrable",
+      "pos": "adj.",
+      "ipa": "/ɪmˈpenɪtrəbl/",
+      "meaning": "หนาแน่นจนผ่านเข้าไปไม่ได้",
+      "syn": "impassable, dense",
+      "ant": "penetrable, accessible",
+      "coll": "impenetrable forest, an impenetrable barrier",
+      "examples": [
+        {
+          "en": "The path ends at an impenetrable wall of bushes.",
+          "th": "ทางสิ้นสุดที่พุ่มไม้หนาจนผ่านไม่ได้"
+        },
+        {
+          "en": "The forest looked almost impenetrable.",
+          "th": "ป่าดูแทบผ่านเข้าไปไม่ได้"
+        }
+      ],
+      "tip": "penetrate คือทะลุเข้าไป im- จึงทำให้เข้าไม่ได้",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 2 · p. 84",
+        "skill": "Reading",
+        "test": 8,
+        "part": 2,
+        "pdfPage": 84
+      }
+    },
+    {
+      "word": "lucrative",
+      "pos": "adj.",
+      "ipa": "/ˈluːkrətɪv/",
+      "meaning": "ทำกำไรได้มาก",
+      "syn": "profitable, rewarding",
+      "ant": "unprofitable, loss-making",
+      "coll": "a lucrative business, a lucrative opportunity",
+      "examples": [
+        {
+          "en": "The business became highly lucrative.",
+          "th": "ธุรกิจนี้ทำกำไรได้มาก"
+        },
+        {
+          "en": "She turned down a lucrative offer.",
+          "th": "เธอปฏิเสธข้อเสนอที่ให้ผลตอบแทนสูง"
+        }
+      ],
+      "tip": "จำคู่ lucrative business ว่าธุรกิจที่ทำเงินดี",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 2 · p. 84",
+        "skill": "Reading",
+        "test": 8,
+        "part": 2,
+        "pdfPage": 84
+      }
+    },
+    {
+      "word": "catalyse",
+      "pos": "v.",
+      "ipa": "/ˈkætəlaɪz/",
+      "meaning": "กระตุ้นให้การเปลี่ยนแปลงเกิดเร็วขึ้น",
+      "syn": "accelerate, stimulate",
+      "ant": "hinder, inhibit",
+      "coll": "catalyse change, catalyse development",
+      "examples": [
+        {
+          "en": "The project could catalyse further investment.",
+          "th": "โครงการอาจกระตุ้นการลงทุนเพิ่มเติม"
+        },
+        {
+          "en": "We hope the discussion will catalyse change.",
+          "th": "เราหวังว่าการสนทนาจะกระตุ้นให้เกิดการเปลี่ยนแปลง"
+        }
+      ],
+      "tip": "มาจาก catalyst หรือตัวเร่ง ใช้กับการเปลี่ยนแปลงได้ด้วย",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 2 · p. 84",
+        "skill": "Reading",
+        "test": 8,
+        "part": 2,
+        "pdfPage": 84
+      }
+    },
+    {
+      "word": "governance",
+      "pos": "n.",
+      "ipa": "/ˈɡʌvənəns/",
+      "meaning": "ระบบการกำกับดูแลและบริหาร",
+      "syn": "oversight, administration",
+      "ant": "ไม่ระบุ",
+      "coll": "corporate governance, good governance",
+      "examples": [
+        {
+          "en": "The board reviewed its governance policies.",
+          "th": "คณะกรรมการทบทวนนโยบายการกำกับดูแล"
+        },
+        {
+          "en": "Good governance requires clear responsibilities.",
+          "th": "การกำกับดูแลที่ดีต้องกำหนดหน้าที่ชัดเจน"
+        }
+      ],
+      "tip": "ต่างจาก government ที่หมายถึงรัฐบาล governance เน้นวิธีดูแลบริหาร",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 3 · p. 89",
+        "skill": "Reading",
+        "test": 8,
+        "part": 3,
+        "pdfPage": 89
+      }
+    },
+    {
+      "word": "downturn",
+      "pos": "n.",
+      "ipa": "/ˈdaʊntɜːn/",
+      "meaning": "ภาวะเศรษฐกิจหรือกิจกรรมที่ถดถอย",
+      "syn": "decline, slowdown",
+      "ant": "upturn, recovery",
+      "coll": "an economic downturn, a market downturn",
+      "examples": [
+        {
+          "en": "Sales fell during the downturn.",
+          "th": "ยอดขายลดลงในช่วงเศรษฐกิจถดถอย"
+        },
+        {
+          "en": "The company survived a severe downturn.",
+          "th": "บริษัทผ่านภาวะถดถอยรุนแรงมาได้"
+        }
+      ],
+      "tip": "down คือทิศลง turn คือเปลี่ยนทิศ จึงเปลี่ยนไปในทางตกต่ำ",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 3 · p. 89",
+        "skill": "Reading",
+        "test": 8,
+        "part": 3,
+        "pdfPage": 89
+      }
+    },
+    {
+      "word": "constructive",
+      "pos": "adj.",
+      "ipa": "/kənˈstrʌktɪv/",
+      "meaning": "ช่วยปรับปรุงหรือแก้ปัญหาอย่างสร้างสรรค์",
+      "syn": "helpful, productive",
+      "ant": "destructive, unhelpful",
+      "coll": "constructive feedback, constructive debate",
+      "examples": [
+        {
+          "en": "Thank you for the constructive feedback.",
+          "th": "ขอบคุณสำหรับความคิดเห็นที่ช่วยปรับปรุงงาน"
+        },
+        {
+          "en": "We had a constructive discussion.",
+          "th": "เราคุยกันอย่างสร้างสรรค์และได้ประโยชน์"
+        }
+      ],
+      "tip": "construct คือสร้าง constructive จึงช่วยสร้างสิ่งที่ดีขึ้น",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 3 · p. 89",
+        "skill": "Reading",
+        "test": 8,
+        "part": 3,
+        "pdfPage": 89
+      }
+    },
+    {
+      "word": "remuneration",
+      "pos": "n.",
+      "ipa": "/rɪˌmjuːnəˈreɪʃn/",
+      "meaning": "ค่าตอบแทนในการทำงาน",
+      "syn": "pay, compensation",
+      "ant": "ไม่ระบุ",
+      "coll": "executive remuneration, a remuneration package",
+      "examples": [
+        {
+          "en": "The job offers competitive remuneration.",
+          "th": "งานนี้ให้ค่าตอบแทนที่แข่งขันได้"
+        },
+        {
+          "en": "The committee reviews executive remuneration.",
+          "th": "คณะกรรมการทบทวนค่าตอบแทนผู้บริหาร"
+        }
+      ],
+      "tip": "เป็นคำทางการของ pay โดยอาจรวมสวัสดิการและโบนัส",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 3 · p. 89",
+        "skill": "Reading",
+        "test": 8,
+        "part": 3,
+        "pdfPage": 89
+      }
+    },
+    {
+      "word": "comprehend",
+      "pos": "v.",
+      "ipa": "/ˌkɒmprɪˈhend/",
+      "meaning": "เข้าใจอย่างชัดเจน",
+      "syn": "understand, grasp",
+      "ant": "misunderstand",
+      "coll": "fully comprehend, comprehend the implications",
+      "examples": [
+        {
+          "en": "I cannot comprehend his decision.",
+          "th": "ฉันไม่เข้าใจการตัดสินใจของเขา"
+        },
+        {
+          "en": "We need to comprehend the full impact.",
+          "th": "เราต้องเข้าใจผลกระทบทั้งหมด"
+        }
+      ],
+      "tip": "เชื่อมกับ comprehension ที่แปลว่าความเข้าใจ",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 3 · p. 89",
+        "skill": "Reading",
+        "test": 8,
+        "part": 3,
+        "pdfPage": 89
+      }
+    },
+    {
+      "word": "distort",
+      "pos": "v.",
+      "ipa": "/dɪˈstɔːt/",
+      "meaning": "บิดเบือนให้ผิดจากความจริงหรือรูปเดิม",
+      "syn": "misrepresent, twist",
+      "ant": "clarify, represent accurately",
+      "coll": "distort the facts, distort an image",
+      "examples": [
+        {
+          "en": "The headline may distort the facts.",
+          "th": "พาดหัวอาจบิดเบือนข้อเท็จจริง"
+        },
+        {
+          "en": "Do not distort what I said.",
+          "th": "อย่าบิดเบือนสิ่งที่ฉันพูด"
+        }
+      ],
+      "tip": "นึกถึงกระจกที่ทำให้ภาพบิดเบี้ยว",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 3 · p. 90",
+        "skill": "Reading",
+        "test": 8,
+        "part": 3,
+        "pdfPage": 90
+      }
+    },
+    {
+      "word": "encompass",
+      "pos": "v.",
+      "ipa": "/ɪnˈkʌmpəs/",
+      "meaning": "ครอบคลุม รวมเอาไว้",
+      "syn": "include, embrace",
+      "ant": "exclude, omit",
+      "coll": "encompass a range, encompass several areas",
+      "examples": [
+        {
+          "en": "The course will encompass several topics.",
+          "th": "หลักสูตรจะครอบคลุมหลายหัวข้อ"
+        },
+        {
+          "en": "Our plan must encompass these concerns.",
+          "th": "แผนของเราต้องครอบคลุมข้อกังวลเหล่านี้"
+        }
+      ],
+      "tip": "นึกถึงวงกว้างที่โอบรวมหลายเรื่องไว้ข้างใน",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Reading Passage 3 · p. 90",
+        "skill": "Reading",
+        "test": 8,
+        "part": 3,
+        "pdfPage": 90
+      }
+    },
+    {
+      "word": "excursions",
+      "pos": "n. pl.",
+      "ipa": "/ɪkˈskɜːʃnz/",
+      "meaning": "ทริปท่องเที่ยวระยะสั้น",
+      "syn": "outings, short trips",
+      "ant": "ไม่ระบุ",
+      "coll": "organised excursions, day excursions",
+      "examples": [
+        {
+          "en": "The hotel offers several excursions.",
+          "th": "โรงแรมมีทริปเที่ยวระยะสั้นหลายแบบ"
+        },
+        {
+          "en": "Are these excursions suitable for children?",
+          "th": "ทริปเหล่านี้เหมาะกับเด็กไหม"
+        }
+      ],
+      "tip": "excursion มักเป็นทริปสั้นจากที่พักแล้วกลับมา",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Listening Section 1 · Audioscript p. 95",
+        "skill": "Listening",
+        "test": 5,
+        "part": 1,
+        "pdfPage": 95
+      }
+    },
+    {
+      "word": "cruise",
+      "pos": "n.",
+      "ipa": "/kruːz/",
+      "meaning": "การท่องเที่ยวโดยเรือ",
+      "syn": "boat trip, voyage",
+      "ant": "ไม่ระบุ",
+      "coll": "a river cruise, book a cruise",
+      "examples": [
+        {
+          "en": "We booked a short river cruise.",
+          "th": "เราจองล่องเรือในแม่น้ำระยะสั้น"
+        },
+        {
+          "en": "Does the cruise include lunch?",
+          "th": "ทริปล่องเรือรวมอาหารกลางวันไหม"
+        }
+      ],
+      "tip": "จำคู่ cruise ship ว่าเรือสำราญ",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Listening Section 1 · Audioscript p. 95",
+        "skill": "Listening",
+        "test": 5,
+        "part": 1,
+        "pdfPage": 95
+      }
+    },
+    {
+      "word": "trail",
+      "pos": "n.",
+      "ipa": "/treɪl/",
+      "meaning": "เส้นทางเดินหรือปั่นในธรรมชาติ",
+      "syn": "path, track",
+      "ant": "ไม่ระบุ",
+      "coll": "a walking trail, follow the trail",
+      "examples": [
+        {
+          "en": "This trail leads to the lake.",
+          "th": "เส้นทางนี้ไปถึงทะเลสาบ"
+        },
+        {
+          "en": "Is the trail suitable for beginners?",
+          "th": "เส้นทางนี้เหมาะกับผู้เริ่มต้นไหม"
+        }
+      ],
+      "tip": "นึกถึงทางแคบที่เดินตามกันในป่าหรือภูเขา",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Listening Section 1 · Audioscript p. 95",
+        "skill": "Listening",
+        "test": 5,
+        "part": 1,
+        "pdfPage": 95
+      }
+    },
+    {
+      "word": "remote",
+      "pos": "adj.",
+      "ipa": "/rɪˈməʊt/",
+      "meaning": "ห่างไกลจากชุมชน",
+      "syn": "isolated, distant",
+      "ant": "accessible, central",
+      "coll": "a remote area, a remote village",
+      "examples": [
+        {
+          "en": "The village is very remote.",
+          "th": "หมู่บ้านอยู่ห่างไกลมาก"
+        },
+        {
+          "en": "We stayed in a remote cabin.",
+          "th": "เราพักในกระท่อมห่างไกลชุมชน"
+        }
+      ],
+      "tip": "remote control ควบคุมจากไกล ส่วนพื้นที่ remote คืออยู่ไกล",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Listening Section 1 · Audioscript p. 96",
+        "skill": "Listening",
+        "test": 5,
+        "part": 1,
+        "pdfPage": 96
+      }
+    },
+    {
+      "word": "fare",
+      "pos": "n.",
+      "ipa": "/feə/",
+      "meaning": "ค่าโดยสาร",
+      "syn": "travel charge, ticket price",
+      "ant": "ไม่ระบุ",
+      "coll": "an adult fare, a bus fare",
+      "examples": [
+        {
+          "en": "What is the adult fare?",
+          "th": "ค่าโดยสารผู้ใหญ่เท่าไร"
+        },
+        {
+          "en": "The fare includes the return journey.",
+          "th": "ค่าโดยสารรวมเที่ยวกลับแล้ว"
+        }
+      ],
+      "tip": "fare ใช้กับการเดินทาง ต่างจาก fee ที่เป็นค่าบริการทั่วไป",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Listening Section 1 · Audioscript p. 96",
+        "skill": "Listening",
+        "test": 5,
+        "part": 1,
+        "pdfPage": 96
+      }
+    },
+    {
+      "word": "slippery",
+      "pos": "adj.",
+      "ipa": "/ˈslɪpəri/",
+      "meaning": "ลื่น เสี่ยงลื่นไถล",
+      "syn": "slick, smooth",
+      "ant": "rough, non-slip",
+      "coll": "a slippery floor, slippery when wet",
+      "examples": [
+        {
+          "en": "Be careful; the floor is slippery.",
+          "th": "ระวัง พื้นลื่น"
+        },
+        {
+          "en": "These shoes are unsafe on slippery paths.",
+          "th": "รองเท้านี้ไม่ปลอดภัยบนทางลื่น"
+        }
+      ],
+      "tip": "slip คือลื่นไถล slippery คือสภาพที่ทำให้ลื่น",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Listening Section 2 · Audioscript p. 96",
+        "skill": "Listening",
+        "test": 5,
+        "part": 2,
+        "pdfPage": 96
+      }
+    },
+    {
+      "word": "hazard",
+      "pos": "n.",
+      "ipa": "/ˈhæzəd/",
+      "meaning": "สิ่งที่อาจก่ออันตราย",
+      "syn": "danger, risk source",
+      "ant": "ไม่ระบุ",
+      "coll": "a safety hazard, a fire hazard",
+      "examples": [
+        {
+          "en": "Loose cables are a safety hazard.",
+          "th": "สายไฟที่วางเกะกะเป็นสิ่งเสี่ยงอันตราย"
+        },
+        {
+          "en": "Please report any hazard you notice.",
+          "th": "โปรดแจ้งสิ่งที่อาจเป็นอันตรายที่พบ"
+        }
+      ],
+      "tip": "hazard คือแหล่งอันตราย ส่วน risk คือโอกาสและผลของอันตรายนั้น",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Listening Section 2 · Audioscript p. 96",
+        "skill": "Listening",
+        "test": 5,
+        "part": 2,
+        "pdfPage": 96
+      }
+    },
+    {
+      "word": "overtime",
+      "pos": "n.",
+      "ipa": "/ˈəʊvətaɪm/",
+      "meaning": "เวลาทำงานเกินเวลาปกติ",
+      "syn": "extra hours, additional work",
+      "ant": "ไม่ระบุ",
+      "coll": "work overtime, overtime pay",
+      "examples": [
+        {
+          "en": "I worked overtime yesterday.",
+          "th": "เมื่อวานฉันทำงานล่วงเวลา"
+        },
+        {
+          "en": "Does the company pay for overtime?",
+          "th": "บริษัทจ่ายค่าล่วงเวลาไหม"
+        }
+      ],
+      "tip": "over คือเกิน time คือเวลา จึงเกินเวลางานปกติ",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Listening Section 2 · Audioscript p. 96",
+        "skill": "Listening",
+        "test": 5,
+        "part": 2,
+        "pdfPage": 96
+      }
+    },
+    {
+      "word": "incident",
+      "pos": "n.",
+      "ipa": "/ˈɪnsɪdənt/",
+      "meaning": "เหตุการณ์ที่ต้องสังเกตหรือรายงาน",
+      "syn": "event, occurrence",
+      "ant": "ไม่ระบุ",
+      "coll": "report an incident, a minor incident",
+      "examples": [
+        {
+          "en": "Please record the incident in the log.",
+          "th": "โปรดบันทึกเหตุการณ์ลงสมุด"
+        },
+        {
+          "en": "Nobody was injured in the incident.",
+          "th": "ไม่มีใครบาดเจ็บในเหตุการณ์นั้น"
+        }
+      ],
+      "tip": "มักใช้กับเหตุผิดปกติที่ต้องบันทึก ไม่จำเป็นต้องร้ายแรงเสมอ",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Listening Section 2 · Audioscript p. 97",
+        "skill": "Listening",
+        "test": 5,
+        "part": 2,
+        "pdfPage": 97
+      }
+    },
+    {
+      "word": "perishables",
+      "pos": "n. pl.",
+      "ipa": "/ˈperɪʃəblz/",
+      "meaning": "อาหารหรือสินค้าที่เน่าเสียง่าย",
+      "syn": "fresh goods, perishable food",
+      "ant": "non-perishable goods",
+      "coll": "store perishables, deliveries of perishables",
+      "examples": [
+        {
+          "en": "Keep perishables in a cool place.",
+          "th": "เก็บของเน่าเสียง่ายไว้ในที่เย็น"
+        },
+        {
+          "en": "We receive perishables every morning.",
+          "th": "เรารับสินค้าเน่าเสียง่ายทุกเช้า"
+        }
+      ],
+      "tip": "perish คือเสื่อมสลาย จึงนึกถึงอาหารสดที่เก็บไม่นาน",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Listening Section 2 · Audioscript p. 97",
+        "skill": "Listening",
+        "test": 5,
+        "part": 2,
+        "pdfPage": 97
+      }
+    },
+    {
+      "word": "obsolete",
+      "pos": "adj.",
+      "ipa": "/ˈɒbsəliːt/",
+      "meaning": "ล้าสมัยจนไม่ใช้แล้ว",
+      "syn": "outdated, outmoded",
+      "ant": "current, up-to-date",
+      "coll": "obsolete equipment, become obsolete",
+      "examples": [
+        {
+          "en": "This software is now obsolete.",
+          "th": "ซอฟต์แวร์นี้ล้าสมัยจนเลิกใช้แล้ว"
+        },
+        {
+          "en": "Will printed manuals become obsolete?",
+          "th": "คู่มือแบบพิมพ์จะกลายเป็นของเลิกใช้ไหม"
+        }
+      ],
+      "tip": "ไม่ใช่แค่เก่า แต่ถูกวิธีใหม่แทนจนไม่ใช้งานแล้ว",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Listening Section 3 · Audioscript p. 97",
+        "skill": "Listening",
+        "test": 5,
+        "part": 3,
+        "pdfPage": 97
+      }
+    },
+    {
+      "word": "copyright",
+      "pos": "n.",
+      "ipa": "/ˈkɒpiraɪt/",
+      "meaning": "ลิขสิทธิ์ในผลงาน",
+      "syn": "authors' rights, intellectual property rights",
+      "ant": "ไม่ระบุ",
+      "coll": "copyright protection, out of copyright",
+      "examples": [
+        {
+          "en": "Who owns the copyright to this image?",
+          "th": "ใครเป็นเจ้าของลิขสิทธิ์รูปนี้"
+        },
+        {
+          "en": "We need to check the copyright status.",
+          "th": "เราต้องตรวจสถานะลิขสิทธิ์"
+        }
+      ],
+      "tip": "copy คือทำสำเนา right คือสิทธิ จึงเกี่ยวกับสิทธิในผลงาน",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Listening Section 3 · Audioscript p. 97",
+        "skill": "Listening",
+        "test": 5,
+        "part": 3,
+        "pdfPage": 97
+      }
+    },
+    {
+      "word": "budget",
+      "pos": "n.",
+      "ipa": "/ˈbʌdʒɪt/",
+      "meaning": "งบประมาณที่กำหนดไว้",
+      "syn": "spending plan, financial allocation",
+      "ant": "ไม่ระบุ",
+      "coll": "a limited budget, stay within budget",
+      "examples": [
+        {
+          "en": "What is our budget for the trip?",
+          "th": "งบทริปของเราเท่าไร"
+        },
+        {
+          "en": "We need to stay within budget.",
+          "th": "เราต้องใช้เงินให้อยู่ในงบ"
+        }
+      ],
+      "tip": "เป็นแผนหรือวงเงิน ไม่ใช่ยอดเงินที่ใช้จริงเสมอ",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Listening Section 3 · Audioscript p. 98",
+        "skill": "Listening",
+        "test": 5,
+        "part": 3,
+        "pdfPage": 98
+      }
+    },
+    {
+      "word": "archive",
+      "pos": "n.",
+      "ipa": "/ˈɑːkaɪv/",
+      "meaning": "คลังเอกสารหรือข้อมูลเก่า",
+      "syn": "records collection, repository",
+      "ant": "ไม่ระบุ",
+      "coll": "a newspaper archive, a digital archive",
+      "examples": [
+        {
+          "en": "The archive contains old photographs.",
+          "th": "คลังนี้มีภาพถ่ายเก่า"
+        },
+        {
+          "en": "Can I access the newspaper archive?",
+          "th": "ฉันเข้าถึงคลังหนังสือพิมพ์เก่าได้ไหม"
+        }
+      ],
+      "tip": "นึกถึงที่เก็บหลักฐานและข้อมูลย้อนหลังอย่างเป็นระบบ",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Listening Section 3 · Audioscript p. 98",
+        "skill": "Listening",
+        "test": 5,
+        "part": 3,
+        "pdfPage": 98
+      }
+    },
+    {
+      "word": "implications",
+      "pos": "n. pl.",
+      "ipa": "/ˌɪmplɪˈkeɪʃnz/",
+      "meaning": "ผลที่อาจตามมา",
+      "syn": "consequences, repercussions",
+      "ant": "ไม่ระบุ",
+      "coll": "financial implications, wider implications",
+      "examples": [
+        {
+          "en": "What are the financial implications?",
+          "th": "ผลด้านการเงินที่อาจตามมาคืออะไร"
+        },
+        {
+          "en": "We should consider the wider implications.",
+          "th": "เราควรพิจารณาผลที่อาจตามมาในวงกว้าง"
+        }
+      ],
+      "tip": "มองเลยเหตุการณ์ปัจจุบันไปถึงสิ่งที่จะตามมา",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Listening Section 3 · Audioscript p. 97",
+        "skill": "Listening",
+        "test": 5,
+        "part": 3,
+        "pdfPage": 97
+      }
+    },
+    {
+      "word": "aptitude",
+      "pos": "n.",
+      "ipa": "/ˈæptɪtjuːd/",
+      "meaning": "ความถนัดตามธรรมชาติ",
+      "syn": "talent, natural ability",
+      "ant": "ไม่ระบุ",
+      "coll": "an aptitude for, an aptitude test",
+      "examples": [
+        {
+          "en": "She has an aptitude for languages.",
+          "th": "เธอมีความถนัดด้านภาษา"
+        },
+        {
+          "en": "The interview includes an aptitude test.",
+          "th": "การสัมภาษณ์มีแบบทดสอบความถนัด"
+        }
+      ],
+      "tip": "จำ aptitude for ตามด้วยสิ่งที่คนทำได้ดีเป็นพิเศษ",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Listening Section 4 · Audioscript p. 99",
+        "skill": "Listening",
+        "test": 5,
+        "part": 4,
+        "pdfPage": 99
+      }
+    },
+    {
+      "word": "inconsistency",
+      "pos": "n.",
+      "ipa": "/ˌɪnkənˈsɪstənsi/",
+      "meaning": "ความไม่สอดคล้องหรือไม่คงเส้นคงวา",
+      "syn": "contradiction, irregularity",
+      "ant": "consistency, uniformity",
+      "coll": "an inconsistency in, avoid inconsistency",
+      "examples": [
+        {
+          "en": "There is an inconsistency in the report.",
+          "th": "รายงานมีข้อมูลที่ไม่สอดคล้องกัน"
+        },
+        {
+          "en": "Customers dislike inconsistency in service.",
+          "th": "ลูกค้าไม่ชอบบริการที่ไม่คงเส้นคงวา"
+        }
+      ],
+      "tip": "consistent คือเสมอต้นเสมอปลาย เติม in- ให้ตรงข้าม",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Listening Section 4 · Audioscript p. 99",
+        "skill": "Listening",
+        "test": 5,
+        "part": 4,
+        "pdfPage": 99
+      }
+    },
+    {
+      "word": "rational",
+      "pos": "adj.",
+      "ipa": "/ˈræʃnəl/",
+      "meaning": "มีเหตุผลรองรับ",
+      "syn": "logical, reasonable",
+      "ant": "irrational, unreasonable",
+      "coll": "a rational decision, a rational explanation",
+      "examples": [
+        {
+          "en": "We need a rational explanation.",
+          "th": "เราต้องการคำอธิบายที่มีเหตุผล"
+        },
+        {
+          "en": "That seems like a rational decision.",
+          "th": "ดูเป็นการตัดสินใจที่สมเหตุสมผล"
+        }
+      ],
+      "tip": "นึกถึงการตัดสินใจโดยคิดเหตุผล ไม่ใช่ทำตามอารมณ์อย่างเดียว",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Listening Section 4 · Audioscript p. 99",
+        "skill": "Listening",
+        "test": 5,
+        "part": 4,
+        "pdfPage": 99
+      }
+    },
+    {
+      "word": "novel",
+      "pos": "adj.",
+      "ipa": "/ˈnɒvl/",
+      "meaning": "ใหม่และแตกต่างจากเดิม",
+      "syn": "new, original",
+      "ant": "conventional, familiar",
+      "coll": "a novel idea, a novel approach",
+      "examples": [
+        {
+          "en": "That is a novel approach.",
+          "th": "นั่นเป็นแนวทางที่ใหม่จากเดิม"
+        },
+        {
+          "en": "We are testing a novel design.",
+          "th": "เรากำลังทดสอบการออกแบบรูปแบบใหม่"
+        }
+      ],
+      "tip": "novel เป็นได้ทั้งนิยายและคำคุณศัพท์ว่าแปลกใหม่ บริบทนี้เป็นอย่างหลัง",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Listening Section 4 · Audioscript p. 99",
+        "skill": "Listening",
+        "test": 5,
+        "part": 4,
+        "pdfPage": 99
+      }
+    },
+    {
+      "word": "excellence",
+      "pos": "n.",
+      "ipa": "/ˈeksələns/",
+      "meaning": "ความเป็นเลิศ คุณภาพสูงมาก",
+      "syn": "outstanding quality, superiority",
+      "ant": "mediocrity",
+      "coll": "strive for excellence, academic excellence",
+      "examples": [
+        {
+          "en": "The award recognises excellence in teaching.",
+          "th": "รางวัลยกย่องความเป็นเลิศด้านการสอน"
+        },
+        {
+          "en": "We aim for excellence without wasting time.",
+          "th": "เรามุ่งความเป็นเลิศโดยไม่เสียเวลาเปล่า"
+        }
+      ],
+      "tip": "excellent คือยอดเยี่ยม excellence คือคุณภาพที่ยอดเยี่ยมนั้น",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 5 · Listening Section 4 · Audioscript p. 99",
+        "skill": "Listening",
+        "test": 5,
+        "part": 4,
+        "pdfPage": 99
+      }
+    },
+    {
+      "word": "ceremony",
+      "pos": "n.",
+      "ipa": "/ˈserəməni/",
+      "meaning": "พิธีการหรือพิธีเฉลิมฉลอง",
+      "syn": "formal event, ritual",
+      "ant": "ไม่ระบุ",
+      "coll": "an opening ceremony, an award ceremony",
+      "examples": [
+        {
+          "en": "The opening ceremony starts at two.",
+          "th": "พิธีเปิดเริ่มบ่ายสอง"
+        },
+        {
+          "en": "Will you attend the ceremony?",
+          "th": "คุณจะเข้าร่วมพิธีไหม"
+        }
+      ],
+      "tip": "นึกถึงงานที่มีลำดับพิธี ไม่ใช่งานพบปะธรรมดา",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Listening Section 1 · Audioscript p. 100",
+        "skill": "Listening",
+        "test": 6,
+        "part": 1,
+        "pdfPage": 100
+      }
+    },
+    {
+      "word": "centenary",
+      "pos": "n.",
+      "ipa": "/senˈtiːnəri/",
+      "meaning": "วาระครบรอบหนึ่งร้อยปี",
+      "syn": "hundredth anniversary, centennial",
+      "ant": "ไม่ระบุ",
+      "coll": "celebrate a centenary, a centenary event",
+      "examples": [
+        {
+          "en": "The school celebrates its centenary this year.",
+          "th": "โรงเรียนฉลองครบรอบหนึ่งร้อยปีปีนี้"
+        },
+        {
+          "en": "They organised a concert for the centenary.",
+          "th": "พวกเขาจัดคอนเสิร์ตฉลองครบรอบร้อยปี"
+        }
+      ],
+      "tip": "cent- เกี่ยวกับหนึ่งร้อยเหมือน century",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Listening Section 1 · Audioscript p. 100",
+        "skill": "Listening",
+        "test": 6,
+        "part": 1,
+        "pdfPage": 100
+      }
+    },
+    {
+      "word": "demonstration",
+      "pos": "n.",
+      "ipa": "/ˌdemənˈstreɪʃn/",
+      "meaning": "การสาธิตให้ดู",
+      "syn": "display, presentation",
+      "ant": "ไม่ระบุ",
+      "coll": "a cooking demonstration, a live demonstration",
+      "examples": [
+        {
+          "en": "The chef gave a cooking demonstration.",
+          "th": "เชฟสาธิตการทำอาหาร"
+        },
+        {
+          "en": "Can we watch a live demonstration?",
+          "th": "เราดูการสาธิตสดได้ไหม"
+        }
+      ],
+      "tip": "บริบทนี้คือแสดงวิธีหรือทักษะให้ดู ไม่ใช่การประท้วง",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Listening Section 1 · Audioscript p. 100",
+        "skill": "Listening",
+        "test": 6,
+        "part": 1,
+        "pdfPage": 100
+      }
+    },
+    {
+      "word": "presume",
+      "pos": "v.",
+      "ipa": "/prɪˈzjuːm/",
+      "meaning": "คาดว่าเป็นจริงจากสิ่งที่รู้",
+      "syn": "assume, suppose",
+      "ant": "ไม่ระบุ",
+      "coll": "presume that, presume to be",
+      "examples": [
+        {
+          "en": "I presume we need tickets.",
+          "th": "ฉันคิดว่าเราคงต้องใช้ตั๋ว"
+        },
+        {
+          "en": "Can I presume that you agree?",
+          "th": "ฉันเข้าใจว่าคุณเห็นด้วยได้ไหม"
+        }
+      ],
+      "tip": "เป็นการคาดโดยมีเหตุให้เชื่อ แต่ยังไม่ได้ยืนยันแน่นอน",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Listening Section 1 · Audioscript p. 101",
+        "skill": "Listening",
+        "test": 6,
+        "part": 1,
+        "pdfPage": 101
+      }
+    },
+    {
+      "word": "box office",
+      "pos": "n.",
+      "ipa": "/ˈbɒks ɒfɪs/",
+      "meaning": "จุดขายตั๋วการแสดง",
+      "syn": "ticket office, ticket booth",
+      "ant": "ไม่ระบุ",
+      "coll": "the theatre box office, book at the box office",
+      "examples": [
+        {
+          "en": "The box office closes at six.",
+          "th": "จุดขายตั๋วปิดหกโมง"
+        },
+        {
+          "en": "You can collect tickets at the box office.",
+          "th": "คุณรับตั๋วได้ที่จุดขายตั๋ว"
+        }
+      ],
+      "tip": "office ของโรงละครที่จัดการตั๋ว ไม่ใช่สำนักงานขายกล่อง",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Listening Section 1 · Audioscript p. 100",
+        "skill": "Listening",
+        "test": 6,
+        "part": 1,
+        "pdfPage": 100
+      }
+    },
+    {
+      "word": "negotiate",
+      "pos": "v.",
+      "ipa": "/nɪˈɡəʊʃieɪt/",
+      "meaning": "เจรจาต่อรอง",
+      "syn": "bargain, discuss terms",
+      "ant": "ไม่ระบุ",
+      "coll": "negotiate a price, negotiate an agreement",
+      "examples": [
+        {
+          "en": "Can we negotiate a lower price?",
+          "th": "เราต่อรองให้ราคาต่ำลงได้ไหม"
+        },
+        {
+          "en": "They will negotiate the contract tomorrow.",
+          "th": "พวกเขาจะเจรจาสัญญาพรุ่งนี้"
+        }
+      ],
+      "tip": "นึกถึงคุยเงื่อนไขไปมาจนตกลงกันได้",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Listening Section 2 · Audioscript p. 101",
+        "skill": "Listening",
+        "test": 6,
+        "part": 2,
+        "pdfPage": 101
+      }
+    },
+    {
+      "word": "rehearsal",
+      "pos": "n.",
+      "ipa": "/rɪˈhɜːsl/",
+      "meaning": "การซ้อมก่อนแสดงจริง",
+      "syn": "practice, run-through",
+      "ant": "ไม่ระบุ",
+      "coll": "a dress rehearsal, attend a rehearsal",
+      "examples": [
+        {
+          "en": "The rehearsal starts at ten.",
+          "th": "การซ้อมเริ่มสิบโมง"
+        },
+        {
+          "en": "Can we watch the rehearsal?",
+          "th": "เราเข้าชมการซ้อมได้ไหม"
+        }
+      ],
+      "tip": "rehearse คือซ้อม rehearsal คือการซ้อมนั้น",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Listening Section 2 · Audioscript p. 101",
+        "skill": "Listening",
+        "test": 6,
+        "part": 2,
+        "pdfPage": 101
+      }
+    },
+    {
+      "word": "premiere",
+      "pos": "n.",
+      "ipa": "/ˈpremieə/",
+      "meaning": "การแสดงหรือฉายครั้งแรก",
+      "syn": "first performance, opening night",
+      "ant": "ไม่ระบุ",
+      "coll": "a film premiere, attend the premiere",
+      "examples": [
+        {
+          "en": "We attended the film premiere.",
+          "th": "เราไปชมการฉายภาพยนตร์รอบปฐมทัศน์"
+        },
+        {
+          "en": "The premiere was sold out.",
+          "th": "บัตรรอบเปิดตัวขายหมดแล้ว"
+        }
+      ],
+      "tip": "จำว่าเป็นครั้งแรกที่เปิดให้ชม ไม่ใช่การซ้อม",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Listening Section 2 · Audioscript p. 102",
+        "skill": "Listening",
+        "test": 6,
+        "part": 2,
+        "pdfPage": 102
+      }
+    },
+    {
+      "word": "revival",
+      "pos": "n.",
+      "ipa": "/rɪˈvaɪvl/",
+      "meaning": "การนำการแสดงเก่ากลับมาจัดใหม่",
+      "syn": "restaging, renewed production",
+      "ant": "ไม่ระบุ",
+      "coll": "a revival of a play, a successful revival",
+      "examples": [
+        {
+          "en": "This is a revival of a classic play.",
+          "th": "นี่คือการนำละครคลาสสิกกลับมาแสดงใหม่"
+        },
+        {
+          "en": "The revival attracted a younger audience.",
+          "th": "การแสดงใหม่นี้ดึงดูดผู้ชมที่อายุน้อยลง"
+        }
+      ],
+      "tip": "revive คือทำให้กลับมามีชีวิต บทละครเก่าจึงกลับมาบนเวที",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Listening Section 2 · Audioscript p. 102",
+        "skill": "Listening",
+        "test": 6,
+        "part": 2,
+        "pdfPage": 102
+      }
+    },
+    {
+      "word": "reception",
+      "pos": "n.",
+      "ipa": "/rɪˈsepʃn/",
+      "meaning": "งานเลี้ยงต้อนรับ",
+      "syn": "welcome event, formal gathering",
+      "ant": "ไม่ระบุ",
+      "coll": "host a reception, attend a reception",
+      "examples": [
+        {
+          "en": "There is a reception after the concert.",
+          "th": "มีงานเลี้ยงต้อนรับหลังคอนเสิร์ต"
+        },
+        {
+          "en": "The mayor hosted a reception for visitors.",
+          "th": "นายกเทศมนตรีจัดงานต้อนรับผู้มาเยือน"
+        }
+      ],
+      "tip": "reception ในบริบทงานหมายถึงงานต้อนรับ ไม่ใช่เคาน์เตอร์หน้าโรงแรม",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Listening Section 2 · Audioscript p. 102",
+        "skill": "Listening",
+        "test": 6,
+        "part": 2,
+        "pdfPage": 102
+      }
+    },
+    {
+      "word": "tutorial",
+      "pos": "n.",
+      "ipa": "/tjuːˈtɔːriəl/",
+      "meaning": "ชั่วโมงเรียนหรือให้คำปรึกษากลุ่มเล็ก",
+      "syn": "teaching session, guided lesson",
+      "ant": "ไม่ระบุ",
+      "coll": "a weekly tutorial, attend a tutorial",
+      "examples": [
+        {
+          "en": "I have a tutorial tomorrow.",
+          "th": "ฉันมีชั่วโมงเรียนกลุ่มเล็กพรุ่งนี้"
+        },
+        {
+          "en": "The tutorial helped me plan my essay.",
+          "th": "ชั่วโมงให้คำปรึกษาช่วยฉันวางแผนเรียงความ"
+        }
+      ],
+      "tip": "tutor คือผู้สอน tutorial จึงเป็นช่วงที่ได้คำแนะนำใกล้ชิด",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Listening Section 3 · Audioscript p. 102",
+        "skill": "Listening",
+        "test": 6,
+        "part": 3,
+        "pdfPage": 102
+      }
+    },
+    {
+      "word": "undergraduate",
+      "pos": "adj.",
+      "ipa": "/ˌʌndəˈɡrædʒuət/",
+      "meaning": "เกี่ยวกับการเรียนระดับปริญญาตรี",
+      "syn": "first-degree, bachelor's-level",
+      "ant": "postgraduate",
+      "coll": "an undergraduate course, undergraduate study",
+      "examples": [
+        {
+          "en": "This is an undergraduate course.",
+          "th": "นี่เป็นวิชาระดับปริญญาตรี"
+        },
+        {
+          "en": "She teaches undergraduate students.",
+          "th": "เธอสอนนักศึกษาปริญญาตรี"
+        }
+      ],
+      "tip": "undergraduate ก่อนจบปริญญาแรก postgraduate คือศึกษาต่อหลังจากนั้น",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Listening Section 3 · Audioscript p. 102",
+        "skill": "Listening",
+        "test": 6,
+        "part": 3,
+        "pdfPage": 102
+      }
+    },
+    {
+      "word": "fruitful",
+      "pos": "adj.",
+      "ipa": "/ˈfruːtfl/",
+      "meaning": "ให้ผลดี มีประโยชน์",
+      "syn": "productive, rewarding",
+      "ant": "fruitless, unproductive",
+      "coll": "a fruitful discussion, a fruitful approach",
+      "examples": [
+        {
+          "en": "We had a fruitful meeting.",
+          "th": "เราประชุมกันอย่างได้ประโยชน์"
+        },
+        {
+          "en": "This could be a fruitful area of research.",
+          "th": "นี่อาจเป็นหัวข้อวิจัยที่ให้ผลดี"
+        }
+      ],
+      "tip": "fruit คือผล fruitful จึงเหมือนงานที่ออกดอกออกผล",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Listening Section 3 · Audioscript p. 103",
+        "skill": "Listening",
+        "test": 6,
+        "part": 3,
+        "pdfPage": 103
+      }
+    },
+    {
+      "word": "provocative",
+      "pos": "adj.",
+      "ipa": "/prəˈvɒkətɪv/",
+      "meaning": "กระตุ้นให้คิดหรือถกเถียง",
+      "syn": "thought-provoking, challenging",
+      "ant": "unprovocative",
+      "coll": "a provocative question, a provocative argument",
+      "examples": [
+        {
+          "en": "That is a provocative question.",
+          "th": "นั่นเป็นคำถามที่กระตุ้นให้คิด"
+        },
+        {
+          "en": "The film makes some provocative points.",
+          "th": "ภาพยนตร์เสนอประเด็นชวนถกเถียงบางอย่าง"
+        }
+      ],
+      "tip": "บริบทการเรียนคือยั่วให้คิด ไม่จำเป็นต้องหมายถึงยั่วยุให้โกรธ",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Listening Section 3 · Audioscript p. 103",
+        "skill": "Listening",
+        "test": 6,
+        "part": 3,
+        "pdfPage": 103
+      }
+    },
+    {
+      "word": "outline",
+      "pos": "n.",
+      "ipa": "/ˈaʊtlaɪn/",
+      "meaning": "โครงร่างหรือประเด็นหลัก",
+      "syn": "framework, overview",
+      "ant": "full detail",
+      "coll": "an essay outline, prepare an outline",
+      "examples": [
+        {
+          "en": "Please send me an outline first.",
+          "th": "โปรดส่งโครงร่างให้ฉันก่อน"
+        },
+        {
+          "en": "I wrote an outline for my presentation.",
+          "th": "ฉันเขียนโครงร่างการนำเสนอ"
+        }
+      ],
+      "tip": "เหมือนวาดเส้นรอบรูปก่อนเติมรายละเอียด",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Listening Section 3 · Audioscript p. 103",
+        "skill": "Listening",
+        "test": 6,
+        "part": 3,
+        "pdfPage": 103
+      }
+    },
+    {
+      "word": "hierarchy",
+      "pos": "n.",
+      "ipa": "/ˈhaɪərɑːki/",
+      "meaning": "ระบบลำดับชั้นของอำนาจหรือสถานะ",
+      "syn": "ranking, chain of command",
+      "ant": "equality",
+      "coll": "a management hierarchy, a social hierarchy",
+      "examples": [
+        {
+          "en": "The company has a clear hierarchy.",
+          "th": "บริษัทมีลำดับชั้นชัดเจน"
+        },
+        {
+          "en": "Where does this role fit in the hierarchy?",
+          "th": "ตำแหน่งนี้อยู่ระดับใดในโครงสร้างอำนาจ"
+        }
+      ],
+      "tip": "นึกถึงแผนผังหัวหน้าและผู้ใต้บังคับบัญชาที่เรียงระดับกัน",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Listening Section 4 · Audioscript p. 104",
+        "skill": "Listening",
+        "test": 6,
+        "part": 4,
+        "pdfPage": 104
+      }
+    },
+    {
+      "word": "incompatible",
+      "pos": "adj.",
+      "ipa": "/ˌɪnkəmˈpætəbl/",
+      "meaning": "เข้ากันไม่ได้",
+      "syn": "conflicting, mismatched",
+      "ant": "compatible, consistent",
+      "coll": "incompatible with, incompatible goals",
+      "examples": [
+        {
+          "en": "These two systems are incompatible.",
+          "th": "ระบบสองตัวนี้ทำงานร่วมกันไม่ได้"
+        },
+        {
+          "en": "Their goals are incompatible with ours.",
+          "th": "เป้าหมายของพวกเขาเข้ากับของเราไม่ได้"
+        }
+      ],
+      "tip": "compatible คือเข้ากันได้ เติม in- ให้ตรงข้าม",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Listening Section 4 · Audioscript p. 104",
+        "skill": "Listening",
+        "test": 6,
+        "part": 4,
+        "pdfPage": 104
+      }
+    },
+    {
+      "word": "pessimistic",
+      "pos": "adj.",
+      "ipa": "/ˌpesɪˈmɪstɪk/",
+      "meaning": "มองโลกหรือผลลัพธ์ในแง่ร้าย",
+      "syn": "negative, gloomy",
+      "ant": "optimistic, hopeful",
+      "coll": "pessimistic about, a pessimistic outlook",
+      "examples": [
+        {
+          "en": "He is pessimistic about the outcome.",
+          "th": "เขามองผลลัพธ์ในแง่ร้าย"
+        },
+        {
+          "en": "Try not to be too pessimistic.",
+          "th": "พยายามอย่ามองทุกอย่างในแง่ร้ายเกินไป"
+        }
+      ],
+      "tip": "จำคู่ pessimistic กับ optimistic ที่มองแง่ดี",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Listening Section 4 · Audioscript p. 104",
+        "skill": "Listening",
+        "test": 6,
+        "part": 4,
+        "pdfPage": 104
+      }
+    },
+    {
+      "word": "autocratic",
+      "pos": "adj.",
+      "ipa": "/ˌɔːtəˈkrætɪk/",
+      "meaning": "รวมอำนาจตัดสินใจไว้ที่ผู้นำคนเดียว",
+      "syn": "authoritarian, dictatorial",
+      "ant": "democratic, participative",
+      "coll": "autocratic management, an autocratic leader",
+      "examples": [
+        {
+          "en": "The team disliked his autocratic style.",
+          "th": "ทีมไม่ชอบรูปแบบบริหารที่เขาตัดสินใจฝ่ายเดียว"
+        },
+        {
+          "en": "An autocratic manager rarely invites debate.",
+          "th": "ผู้จัดการแบบรวมอำนาจแทบไม่เปิดให้ถกเถียง"
+        }
+      ],
+      "tip": "นึกถึงคำสั่งจากคนบนสุดที่ทุกคนต้องทำตาม",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Listening Section 4 · Audioscript p. 104",
+        "skill": "Listening",
+        "test": 6,
+        "part": 4,
+        "pdfPage": 104
+      }
+    },
+    {
+      "word": "mediator",
+      "pos": "n.",
+      "ipa": "/ˈmiːdieɪtə/",
+      "meaning": "คนกลางช่วยไกล่เกลี่ยข้อขัดแย้ง",
+      "syn": "intermediary, conciliator",
+      "ant": "disputant",
+      "coll": "an independent mediator, appoint a mediator",
+      "examples": [
+        {
+          "en": "We asked a mediator to help.",
+          "th": "เราขอให้คนกลางช่วยไกล่เกลี่ย"
+        },
+        {
+          "en": "The mediator listened to both sides.",
+          "th": "คนกลางฟังทั้งสองฝ่าย"
+        }
+      ],
+      "tip": "mediate คือไกล่เกลี่ย mediator คือคนที่ช่วยทำหน้าที่นี้",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 6 · Listening Section 4 · Audioscript p. 105",
+        "skill": "Listening",
+        "test": 6,
+        "part": 4,
+        "pdfPage": 105
+      }
+    },
+    {
+      "word": "reference",
+      "pos": "n.",
+      "ipa": "/ˈrefrəns/",
+      "meaning": "การอ้างอิงหรือข้อมูลสำหรับค้นคว้า",
+      "syn": "consultation, source information",
+      "ant": "ไม่ระบุ",
+      "coll": "reference books, for reference",
+      "examples": [
+        {
+          "en": "Keep this page for reference.",
+          "th": "เก็บหน้านี้ไว้อ้างอิง"
+        },
+        {
+          "en": "The reference section is upstairs.",
+          "th": "ส่วนหนังสืออ้างอิงอยู่ชั้นบน"
+        }
+      ],
+      "tip": "reference book คือหนังสือเปิดค้นข้อมูล ไม่จำเป็นต้องอ่านทั้งเล่ม",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Listening Section 1 · Audioscript p. 105",
+        "skill": "Listening",
+        "test": 7,
+        "part": 1,
+        "pdfPage": 105
+      }
+    },
+    {
+      "word": "fiction",
+      "pos": "n.",
+      "ipa": "/ˈfɪkʃn/",
+      "meaning": "วรรณกรรมเรื่องแต่ง",
+      "syn": "invented stories, imaginative literature",
+      "ant": "non-fiction, factual writing",
+      "coll": "historical fiction, a work of fiction",
+      "examples": [
+        {
+          "en": "I enjoy historical fiction.",
+          "th": "ฉันชอบอ่านเรื่องแต่งอิงประวัติศาสตร์"
+        },
+        {
+          "en": "Is this book fiction or non-fiction?",
+          "th": "หนังสือนี้เป็นเรื่องแต่งหรือสารคดี"
+        }
+      ],
+      "tip": "fiction แต่งขึ้น non-fiction มุ่งเล่าข้อเท็จจริง",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Listening Section 1 · Audioscript p. 105",
+        "skill": "Listening",
+        "test": 7,
+        "part": 1,
+        "pdfPage": 105
+      }
+    },
+    {
+      "word": "certificate",
+      "pos": "n.",
+      "ipa": "/səˈtɪfɪkət/",
+      "meaning": "ใบรับรอง",
+      "syn": "credential, official document",
+      "ant": "ไม่ระบุ",
+      "coll": "a training certificate, receive a certificate",
+      "examples": [
+        {
+          "en": "Will I receive a certificate?",
+          "th": "ฉันจะได้รับใบรับรองไหม"
+        },
+        {
+          "en": "Please bring your certificate to the interview.",
+          "th": "โปรดนำใบรับรองมาสัมภาษณ์ด้วย"
+        }
+      ],
+      "tip": "นึกถึงเอกสารที่รับรองว่าเรียนจบหรือผ่านเงื่อนไข",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Listening Section 1 · Audioscript p. 106",
+        "skill": "Listening",
+        "test": 7,
+        "part": 1,
+        "pdfPage": 106
+      }
+    },
+    {
+      "word": "appointment",
+      "pos": "n.",
+      "ipa": "/əˈpɔɪntmənt/",
+      "meaning": "การนัดหมายที่กำหนดเวลาไว้",
+      "syn": "scheduled meeting, booking",
+      "ant": "ไม่ระบุ",
+      "coll": "make an appointment, book an appointment",
+      "examples": [
+        {
+          "en": "Do I need an appointment?",
+          "th": "ฉันต้องนัดล่วงหน้าไหม"
+        },
+        {
+          "en": "My appointment is at three.",
+          "th": "ฉันมีนัดตอนบ่ายสาม"
+        }
+      ],
+      "tip": "นัดที่มีเวลาเฉพาะ ไม่ใช่เดินเข้าไปเมื่อไรก็ได้",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Listening Section 1 · Audioscript p. 106",
+        "skill": "Listening",
+        "test": 7,
+        "part": 1,
+        "pdfPage": 106
+      }
+    },
+    {
+      "word": "qualify",
+      "pos": "v.",
+      "ipa": "/ˈkwɒlɪfaɪ/",
+      "meaning": "มีคุณสมบัติตรงตามเงื่อนไข",
+      "syn": "be eligible, meet requirements",
+      "ant": "be ineligible",
+      "coll": "qualify for, qualify as",
+      "examples": [
+        {
+          "en": "Do I qualify for the discount?",
+          "th": "ฉันมีสิทธิ์ได้รับส่วนลดไหม"
+        },
+        {
+          "en": "You need experience to qualify.",
+          "th": "คุณต้องมีประสบการณ์จึงจะผ่านเกณฑ์"
+        }
+      ],
+      "tip": "จำ qualify for ตามด้วยสิทธิหรือโอกาสที่จะได้รับ",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Listening Section 1 · Audioscript p. 106",
+        "skill": "Listening",
+        "test": 7,
+        "part": 1,
+        "pdfPage": 106
+      }
+    },
+    {
+      "word": "customs",
+      "pos": "n. pl.",
+      "ipa": "/ˈkʌstəmz/",
+      "meaning": "ขนบธรรมเนียมของกลุ่มคน",
+      "syn": "traditions, practices",
+      "ant": "ไม่ระบุ",
+      "coll": "local customs, respect customs",
+      "examples": [
+        {
+          "en": "We learned about local customs.",
+          "th": "เราเรียนรู้ธรรมเนียมท้องถิ่น"
+        },
+        {
+          "en": "Visitors should respect these customs.",
+          "th": "ผู้มาเยือนควรเคารพธรรมเนียมเหล่านี้"
+        }
+      ],
+      "tip": "บริบทนี้คือประเพณี ไม่ใช่ด่านศุลกากร",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Listening Section 2 · Audioscript p. 106",
+        "skill": "Listening",
+        "test": 7,
+        "part": 2,
+        "pdfPage": 106
+      }
+    },
+    {
+      "word": "organic",
+      "pos": "adj.",
+      "ipa": "/ɔːˈɡænɪk/",
+      "meaning": "ผลิตตามหลักเกษตรอินทรีย์",
+      "syn": "organically grown",
+      "ant": "ไม่ระบุ",
+      "coll": "organic ingredients, organic farming",
+      "examples": [
+        {
+          "en": "The restaurant uses organic ingredients.",
+          "th": "ร้านใช้วัตถุดิบเกษตรอินทรีย์"
+        },
+        {
+          "en": "Are these vegetables organic?",
+          "th": "ผักเหล่านี้เป็นผักอินทรีย์ไหม"
+        }
+      ],
+      "tip": "ในบริบทอาหารหมายถึงวิธีผลิต ไม่ใช่เพียงอาหารที่ดูเป็นธรรมชาติ",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Listening Section 2 · Audioscript p. 107",
+        "skill": "Listening",
+        "test": 7,
+        "part": 2,
+        "pdfPage": 107
+      }
+    },
+    {
+      "word": "tuition",
+      "pos": "n.",
+      "ipa": "/tjuˈɪʃn/",
+      "meaning": "การสอนโดยเฉพาะแบบตัวต่อตัวหรือกลุ่มเล็ก",
+      "syn": "instruction, teaching",
+      "ant": "ไม่ระบุ",
+      "coll": "individual tuition, one-to-one tuition",
+      "examples": [
+        {
+          "en": "The holiday includes photography tuition.",
+          "th": "ทริปรวมการสอนถ่ายภาพ"
+        },
+        {
+          "en": "Do you offer individual tuition?",
+          "th": "คุณสอนตัวต่อตัวไหม"
+        }
+      ],
+      "tip": "tuition ในอังกฤษหมายถึงการสอน ส่วน tuition fees คือค่าเล่าเรียน",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Listening Section 2 · Audioscript p. 107",
+        "skill": "Listening",
+        "test": 7,
+        "part": 2,
+        "pdfPage": 107
+      }
+    },
+    {
+      "word": "consultation",
+      "pos": "n.",
+      "ipa": "/ˌkɒnslˈteɪʃn/",
+      "meaning": "การปรึกษาผู้มีความรู้",
+      "syn": "discussion, advisory meeting",
+      "ant": "ไม่ระบุ",
+      "coll": "an initial consultation, a consultation with",
+      "examples": [
+        {
+          "en": "The programme begins with a consultation.",
+          "th": "โครงการเริ่มด้วยการปรึกษา"
+        },
+        {
+          "en": "Can I book a consultation with the trainer?",
+          "th": "ฉันจองเวลาปรึกษาผู้ฝึกสอนได้ไหม"
+        }
+      ],
+      "tip": "consult คือปรึกษา consultation คือช่วงหรือกระบวนการปรึกษา",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Listening Section 2 · Audioscript p. 107",
+        "skill": "Listening",
+        "test": 7,
+        "part": 2,
+        "pdfPage": 107
+      }
+    },
+    {
+      "word": "tailored",
+      "pos": "adj.",
+      "ipa": "/ˈteɪləd/",
+      "meaning": "ปรับให้เหมาะกับความต้องการเฉพาะ",
+      "syn": "customised, personalised",
+      "ant": "standard, generic",
+      "coll": "tailored to your needs, a tailored programme",
+      "examples": [
+        {
+          "en": "The course is tailored to beginners.",
+          "th": "หลักสูตรปรับให้เหมาะกับผู้เริ่มต้น"
+        },
+        {
+          "en": "We offer a tailored service.",
+          "th": "เรามีบริการที่ปรับตามความต้องการ"
+        }
+      ],
+      "tip": "tailor คือช่างตัดเสื้อ จึงเหมือนตัดให้พอดีตัวผู้ใช้",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Listening Section 2 · Audioscript p. 107",
+        "skill": "Listening",
+        "test": 7,
+        "part": 2,
+        "pdfPage": 107
+      }
+    },
+    {
+      "word": "anonymous",
+      "pos": "adj.",
+      "ipa": "/əˈnɒnɪməs/",
+      "meaning": "ไม่เปิดเผยชื่อ",
+      "syn": "unnamed, unidentified",
+      "ant": "identified, named",
+      "coll": "remain anonymous, an anonymous survey",
+      "examples": [
+        {
+          "en": "You can remain anonymous.",
+          "th": "คุณไม่เปิดเผยชื่อได้"
+        },
+        {
+          "en": "The survey is completely anonymous.",
+          "th": "แบบสำรวจนี้ไม่ระบุชื่อเลย"
+        }
+      ],
+      "tip": "จำ an anonymous source ว่าแหล่งข่าวที่ไม่บอกชื่อ",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Listening Section 3 · Audioscript p. 108",
+        "skill": "Listening",
+        "test": 7,
+        "part": 3,
+        "pdfPage": 108
+      }
+    },
+    {
+      "word": "numerical",
+      "pos": "adj.",
+      "ipa": "/njuːˈmerɪkl/",
+      "meaning": "เกี่ยวกับตัวเลข",
+      "syn": "numeric, quantitative",
+      "ant": "non-numerical",
+      "coll": "numerical data, numerical analysis",
+      "examples": [
+        {
+          "en": "Please include numerical data.",
+          "th": "โปรดใส่ข้อมูลตัวเลข"
+        },
+        {
+          "en": "The chart gives a numerical summary.",
+          "th": "แผนภูมิแสดงสรุปเชิงตัวเลข"
+        }
+      ],
+      "tip": "เชื่อมกับ number ต่างจากคำบรรยายเป็นข้อความ",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Listening Section 3 · Audioscript p. 108",
+        "skill": "Listening",
+        "test": 7,
+        "part": 3,
+        "pdfPage": 108
+      }
+    },
+    {
+      "word": "relevant",
+      "pos": "adj.",
+      "ipa": "/ˈreləvənt/",
+      "meaning": "เกี่ยวข้องกับเรื่องที่กำลังพิจารณา",
+      "syn": "pertinent, applicable",
+      "ant": "irrelevant, unrelated",
+      "coll": "relevant to, relevant information",
+      "examples": [
+        {
+          "en": "Is this information relevant to our question?",
+          "th": "ข้อมูลนี้เกี่ยวกับคำถามของเราไหม"
+        },
+        {
+          "en": "Please include only relevant details.",
+          "th": "โปรดใส่เฉพาะรายละเอียดที่เกี่ยวข้อง"
+        }
+      ],
+      "tip": "ข้อมูลมากไม่ได้แปลว่ามีประโยชน์ ต้อง relevant กับโจทย์ด้วย",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Listening Section 3 · Audioscript p. 108",
+        "skill": "Listening",
+        "test": 7,
+        "part": 3,
+        "pdfPage": 108
+      }
+    },
+    {
+      "word": "investment",
+      "pos": "n.",
+      "ipa": "/ɪnˈvestmənt/",
+      "meaning": "การลงทุนเพื่อหวังประโยชน์ในอนาคต",
+      "syn": "capital outlay, allocation of resources",
+      "ant": "ไม่ระบุ",
+      "coll": "a long-term investment, a worthwhile investment",
+      "examples": [
+        {
+          "en": "The new equipment is a worthwhile investment.",
+          "th": "อุปกรณ์ใหม่เป็นการลงทุนที่คุ้มค่า"
+        },
+        {
+          "en": "This project needs substantial investment.",
+          "th": "โครงการนี้ต้องใช้เงินลงทุนมาก"
+        }
+      ],
+      "tip": "ลงทุนได้ทั้งเงิน เวลา และแรงเพื่อผลในภายหน้า",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Listening Section 3 · Audioscript p. 108",
+        "skill": "Listening",
+        "test": 7,
+        "part": 3,
+        "pdfPage": 108
+      }
+    },
+    {
+      "word": "restrictions",
+      "pos": "n. pl.",
+      "ipa": "/rɪˈstrɪkʃnz/",
+      "meaning": "ข้อจำกัดหรือกฎที่ห้ามบางอย่าง",
+      "syn": "limits, constraints",
+      "ant": "freedoms, permissions",
+      "coll": "travel restrictions, impose restrictions",
+      "examples": [
+        {
+          "en": "Are there any parking restrictions?",
+          "th": "มีข้อจำกัดในการจอดรถไหม"
+        },
+        {
+          "en": "The park has restrictions on visitor numbers.",
+          "th": "อุทยานมีข้อจำกัดจำนวนผู้เข้าชม"
+        }
+      ],
+      "tip": "restrict คือจำกัด restrictions คือกฎหรือข้อจำกัดเหล่านั้น",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Listening Section 3 · Audioscript p. 109",
+        "skill": "Listening",
+        "test": 7,
+        "part": 3,
+        "pdfPage": 109
+      }
+    },
+    {
+      "word": "toxic",
+      "pos": "adj.",
+      "ipa": "/ˈtɒksɪk/",
+      "meaning": "เป็นพิษหรือก่ออันตรายทางเคมี",
+      "syn": "poisonous, harmful",
+      "ant": "non-toxic, harmless",
+      "coll": "toxic substances, toxic waste",
+      "examples": [
+        {
+          "en": "The label says the substance is toxic.",
+          "th": "ฉลากระบุว่าสารนี้เป็นพิษ"
+        },
+        {
+          "en": "The factory must manage its toxic waste.",
+          "th": "โรงงานต้องจัดการของเสียที่เป็นพิษ"
+        }
+      ],
+      "tip": "tox- เกี่ยวกับพิษ เหมือน toxin ที่แปลว่าสารพิษ",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Listening Section 4 · Audioscript p. 109",
+        "skill": "Listening",
+        "test": 7,
+        "part": 4,
+        "pdfPage": 109
+      }
+    },
+    {
+      "word": "subtle",
+      "pos": "adj.",
+      "ipa": "/ˈsʌtl/",
+      "meaning": "ละเอียดอ่อน สังเกตเห็นได้ไม่ง่าย",
+      "syn": "slight, delicate",
+      "ant": "obvious, pronounced",
+      "coll": "a subtle difference, subtle effects",
+      "examples": [
+        {
+          "en": "There is a subtle difference in meaning.",
+          "th": "ความหมายต่างกันเล็กน้อยอย่างละเอียดอ่อน"
+        },
+        {
+          "en": "I noticed a subtle change in her tone.",
+          "th": "ฉันสังเกตว่าน้ำเสียงเธอเปลี่ยนเล็กน้อย"
+        }
+      ],
+      "tip": "ตัว b ไม่ออกเสียง อ่านใกล้ ซัทเทิล",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Listening Section 4 · Audioscript p. 109",
+        "skill": "Listening",
+        "test": 7,
+        "part": 4,
+        "pdfPage": 109
+      }
+    },
+    {
+      "word": "contaminated",
+      "pos": "adj.",
+      "ipa": "/kənˈtæmɪneɪtɪd/",
+      "meaning": "ปนเปื้อนสิ่งที่เป็นอันตรายหรือไม่ต้องการ",
+      "syn": "polluted, tainted",
+      "ant": "clean, uncontaminated",
+      "coll": "contaminated water, contaminated soil",
+      "examples": [
+        {
+          "en": "The report identified contaminated soil.",
+          "th": "รายงานระบุพื้นที่ดินปนเปื้อน"
+        },
+        {
+          "en": "The container was marked as contaminated.",
+          "th": "ภาชนะถูกติดป้ายว่าปนเปื้อน"
+        }
+      ],
+      "tip": "contaminate คือทำให้ปนเปื้อน เติม -ed บอกสภาพที่ปนเปื้อนแล้ว",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Listening Section 4 · Audioscript p. 109",
+        "skill": "Listening",
+        "test": 7,
+        "part": 4,
+        "pdfPage": 109
+      }
+    },
+    {
+      "word": "variables",
+      "pos": "n. pl.",
+      "ipa": "/ˈveəriəblz/",
+      "meaning": "ตัวแปร ปัจจัยที่เปลี่ยนค่าได้",
+      "syn": "varying factors, changeable quantities",
+      "ant": "constants",
+      "coll": "control variables, several variables",
+      "examples": [
+        {
+          "en": "The experiment includes several variables.",
+          "th": "การทดลองมีตัวแปรหลายตัว"
+        },
+        {
+          "en": "We need to control these variables.",
+          "th": "เราต้องควบคุมตัวแปรเหล่านี้"
+        }
+      ],
+      "tip": "vary คือเปลี่ยนแปลง variable จึงเป็นสิ่งที่ค่าเปลี่ยนได้",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Listening Section 4 · Audioscript p. 109",
+        "skill": "Listening",
+        "test": 7,
+        "part": 4,
+        "pdfPage": 109
+      }
+    },
+    {
+      "word": "emissions",
+      "pos": "n. pl.",
+      "ipa": "/ɪˈmɪʃnz/",
+      "meaning": "สิ่งหรือก๊าซที่ถูกปล่อยออกสู่สิ่งแวดล้อม",
+      "syn": "discharges, releases",
+      "ant": "ไม่ระบุ",
+      "coll": "carbon emissions, reduce emissions",
+      "examples": [
+        {
+          "en": "The city aims to reduce emissions.",
+          "th": "เมืองมุ่งลดการปล่อยมลพิษ"
+        },
+        {
+          "en": "The report compares emissions from different fuels.",
+          "th": "รายงานเปรียบเทียบการปล่อยมลพิษจากเชื้อเพลิงต่างชนิด"
+        }
+      ],
+      "tip": "emit คือปล่อยออก emissions คือสิ่งที่ถูกปล่อยออก",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 7 · Listening Section 4 · Audioscript p. 110",
+        "skill": "Listening",
+        "test": 7,
+        "part": 4,
+        "pdfPage": 110
+      }
+    },
+    {
+      "word": "temporary",
+      "pos": "adj.",
+      "ipa": "/ˈtemprəri/",
+      "meaning": "ชั่วคราว",
+      "syn": "short-term, provisional",
+      "ant": "permanent, lasting",
+      "coll": "a temporary job, temporary accommodation",
+      "examples": [
+        {
+          "en": "I am looking for a temporary job.",
+          "th": "ฉันกำลังหางานชั่วคราว"
+        },
+        {
+          "en": "This is only a temporary solution.",
+          "th": "นี่เป็นแค่วิธีแก้ชั่วคราว"
+        }
+      ],
+      "tip": "จำคู่ temporary ชั่วคราว กับ permanent ถาวร",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Listening Section 1 · Audioscript p. 110",
+        "skill": "Listening",
+        "test": 8,
+        "part": 1,
+        "pdfPage": 110
+      }
+    },
+    {
+      "word": "fortnight",
+      "pos": "n.",
+      "ipa": "/ˈfɔːtnaɪt/",
+      "meaning": "ช่วงเวลาสองสัปดาห์",
+      "syn": "two weeks",
+      "ant": "ไม่ระบุ",
+      "coll": "for a fortnight, a fortnight later",
+      "examples": [
+        {
+          "en": "We will be away for a fortnight.",
+          "th": "เราจะไม่อยู่สองสัปดาห์"
+        },
+        {
+          "en": "The course starts in a fortnight.",
+          "th": "หลักสูตรเริ่มอีกสองสัปดาห์"
+        }
+      ],
+      "tip": "มาจาก fourteen nights หรือสิบสี่คืน",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Listening Section 1 · Audioscript p. 111",
+        "skill": "Listening",
+        "test": 8,
+        "part": 1,
+        "pdfPage": 111
+      }
+    },
+    {
+      "word": "allergic",
+      "pos": "adj.",
+      "ipa": "/əˈlɜːdʒɪk/",
+      "meaning": "มีอาการแพ้ต่อสารบางชนิด",
+      "syn": "hypersensitive, allergy-prone",
+      "ant": "ไม่ระบุ",
+      "coll": "allergic to, an allergic reaction",
+      "examples": [
+        {
+          "en": "I am allergic to peanuts.",
+          "th": "ฉันแพ้ถั่วลิสง"
+        },
+        {
+          "en": "Please tell us if you are allergic to any food.",
+          "th": "โปรดบอกเราหากคุณแพ้อาหารชนิดใด"
+        }
+      ],
+      "tip": "จำโครงสร้าง allergic to ตามด้วยสิ่งที่แพ้",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Listening Section 1 · Audioscript p. 111",
+        "skill": "Listening",
+        "test": 8,
+        "part": 1,
+        "pdfPage": 111
+      }
+    },
+    {
+      "word": "application form",
+      "pos": "n.",
+      "ipa": "/ˌæplɪˈkeɪʃn fɔːm/",
+      "meaning": "แบบฟอร์มสมัคร",
+      "syn": "registration form, applicant questionnaire",
+      "ant": "ไม่ระบุ",
+      "coll": "complete an application form, submit an application form",
+      "examples": [
+        {
+          "en": "Please complete the application form.",
+          "th": "โปรดกรอกแบบฟอร์มสมัคร"
+        },
+        {
+          "en": "Where should I send my application form?",
+          "th": "ฉันควรส่งแบบฟอร์มสมัครไปที่ไหน"
+        }
+      ],
+      "tip": "apply คือสมัคร application form คือแบบฟอร์มสำหรับสมัคร",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Listening Section 1 · Audioscript p. 111",
+        "skill": "Listening",
+        "test": 8,
+        "part": 1,
+        "pdfPage": 111
+      }
+    },
+    {
+      "word": "confirm",
+      "pos": "v.",
+      "ipa": "/kənˈfɜːm/",
+      "meaning": "ยืนยันให้แน่นอน",
+      "syn": "verify, affirm",
+      "ant": "deny, cancel",
+      "coll": "confirm a booking, confirm the details",
+      "examples": [
+        {
+          "en": "Please confirm your arrival time.",
+          "th": "โปรดยืนยันเวลาที่คุณจะมาถึง"
+        },
+        {
+          "en": "Can you confirm the interview date?",
+          "th": "คุณยืนยันวันสัมภาษณ์ได้ไหม"
+        }
+      ],
+      "tip": "จำ confirm reservation ว่ายืนยันการจอง ไม่ใช่แค่คาดว่าได้จองแล้ว",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Listening Section 1 · Audioscript p. 111",
+        "skill": "Listening",
+        "test": 8,
+        "part": 1,
+        "pdfPage": 111
+      }
+    },
+    {
+      "word": "vibrant",
+      "pos": "adj.",
+      "ipa": "/ˈvaɪbrənt/",
+      "meaning": "คึกคัก มีชีวิตชีวา",
+      "syn": "lively, energetic",
+      "ant": "dull, lifeless",
+      "coll": "a vibrant neighbourhood, a vibrant atmosphere",
+      "examples": [
+        {
+          "en": "The market has a vibrant atmosphere.",
+          "th": "ตลาดมีบรรยากาศคึกคัก"
+        },
+        {
+          "en": "We explored a vibrant part of the city.",
+          "th": "เราเที่ยวบริเวณที่มีชีวิตชีวาของเมือง"
+        }
+      ],
+      "tip": "นึกถึงย่านที่เต็มไปด้วยสีสันและกิจกรรม",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Listening Section 2 · Audioscript p. 111",
+        "skill": "Listening",
+        "test": 8,
+        "part": 2,
+        "pdfPage": 111
+      }
+    },
+    {
+      "word": "garments",
+      "pos": "n. pl.",
+      "ipa": "/ˈɡɑːmənts/",
+      "meaning": "เสื้อผ้าแต่ละชิ้น",
+      "syn": "clothes, items of clothing",
+      "ant": "ไม่ระบุ",
+      "coll": "handmade garments, design garments",
+      "examples": [
+        {
+          "en": "These garments are made locally.",
+          "th": "เสื้อผ้าเหล่านี้ผลิตในท้องถิ่น"
+        },
+        {
+          "en": "The shop sells handmade garments.",
+          "th": "ร้านขายเสื้อผ้าทำมือ"
+        }
+      ],
+      "tip": "garment เป็นคำทางการของเสื้อผ้าหนึ่งชิ้น",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Listening Section 2 · Audioscript p. 112",
+        "skill": "Listening",
+        "test": 8,
+        "part": 2,
+        "pdfPage": 112
+      }
+    },
+    {
+      "word": "receipt",
+      "pos": "n.",
+      "ipa": "/rɪˈsiːt/",
+      "meaning": "ใบเสร็จรับเงิน",
+      "syn": "proof of purchase, sales slip",
+      "ant": "ไม่ระบุ",
+      "coll": "keep the receipt, a purchase receipt",
+      "examples": [
+        {
+          "en": "Please keep your receipt.",
+          "th": "โปรดเก็บใบเสร็จไว้"
+        },
+        {
+          "en": "Can I have a receipt, please?",
+          "th": "ขอใบเสร็จด้วยได้ไหม"
+        }
+      ],
+      "tip": "ตัว p ไม่ออกเสียง ระวังสะกดต่างจาก recipe ที่แปลว่าสูตรอาหาร",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Listening Section 2 · Audioscript p. 112",
+        "skill": "Listening",
+        "test": 8,
+        "part": 2,
+        "pdfPage": 112
+      }
+    },
+    {
+      "word": "junction",
+      "pos": "n.",
+      "ipa": "/ˈdʒʌŋkʃn/",
+      "meaning": "จุดที่ถนนหรือเส้นทางมาบรรจบกัน",
+      "syn": "intersection, crossroads",
+      "ant": "ไม่ระบุ",
+      "coll": "a road junction, at the junction",
+      "examples": [
+        {
+          "en": "Turn left at the next junction.",
+          "th": "เลี้ยวซ้ายที่แยกถัดไป"
+        },
+        {
+          "en": "The gallery is near the junction.",
+          "th": "หอศิลป์อยู่ใกล้ทางแยก"
+        }
+      ],
+      "tip": "นึกถึงจุดที่เส้นทางหลายเส้นมาพบกัน",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Listening Section 2 · Audioscript p. 112",
+        "skill": "Listening",
+        "test": 8,
+        "part": 2,
+        "pdfPage": 112
+      }
+    },
+    {
+      "word": "contemporary",
+      "pos": "adj.",
+      "ipa": "/kənˈtemprəri/",
+      "meaning": "ร่วมสมัย เกี่ยวกับยุคปัจจุบัน",
+      "syn": "modern, present-day",
+      "ant": "traditional, historical",
+      "coll": "contemporary art, contemporary design",
+      "examples": [
+        {
+          "en": "I enjoy contemporary art.",
+          "th": "ฉันชอบศิลปะร่วมสมัย"
+        },
+        {
+          "en": "The museum has a contemporary design.",
+          "th": "พิพิธภัณฑ์ออกแบบในสไตล์ร่วมสมัย"
+        }
+      ],
+      "tip": "จำ contemporary art ว่าศิลปะที่สัมพันธ์กับยุคปัจจุบัน",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Listening Section 2 · Audioscript p. 112",
+        "skill": "Listening",
+        "test": 8,
+        "part": 2,
+        "pdfPage": 112
+      }
+    },
+    {
+      "word": "adaptation",
+      "pos": "n.",
+      "ipa": "/ˌædæpˈteɪʃn/",
+      "meaning": "ผลงานที่ดัดแปลงจากต้นฉบับ",
+      "syn": "reworking, screen version",
+      "ant": "ไม่ระบุ",
+      "coll": "a film adaptation, a loose adaptation",
+      "examples": [
+        {
+          "en": "Have you seen the film adaptation?",
+          "th": "คุณดูฉบับดัดแปลงเป็นภาพยนตร์หรือยัง"
+        },
+        {
+          "en": "This adaptation changes the setting.",
+          "th": "ฉบับดัดแปลงนี้เปลี่ยนสถานที่ของเรื่อง"
+        }
+      ],
+      "tip": "adapt คือปรับ adaptation ในบริบทภาพยนตร์คือการนำเรื่องเดิมมาปรับทำใหม่",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Listening Section 3 · Audioscript p. 113",
+        "skill": "Listening",
+        "test": 8,
+        "part": 3,
+        "pdfPage": 113
+      }
+    },
+    {
+      "word": "classification",
+      "pos": "n.",
+      "ipa": "/ˌklæsɪfɪˈkeɪʃn/",
+      "meaning": "การจัดหมวดหมู่",
+      "syn": "categorisation, grouping",
+      "ant": "ไม่ระบุ",
+      "coll": "a classification system, classification by type",
+      "examples": [
+        {
+          "en": "We need a clearer classification system.",
+          "th": "เราต้องการระบบจัดหมวดหมู่ที่ชัดเจนกว่า"
+        },
+        {
+          "en": "This classification is based on style.",
+          "th": "การจัดหมวดหมู่นี้อิงรูปแบบ"
+        }
+      ],
+      "tip": "class คือกลุ่ม classify คือจัดกลุ่ม classification คือการจัดกลุ่ม",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Listening Section 3 · Audioscript p. 113",
+        "skill": "Listening",
+        "test": 8,
+        "part": 3,
+        "pdfPage": 113
+      }
+    },
+    {
+      "word": "faithful",
+      "pos": "adj.",
+      "ipa": "/ˈfeɪθfl/",
+      "meaning": "ตรงตามต้นฉบับ ไม่เปลี่ยนสาระสำคัญ",
+      "syn": "accurate, true to the original",
+      "ant": "unfaithful, inaccurate",
+      "coll": "faithful to the original, a faithful adaptation",
+      "examples": [
+        {
+          "en": "The film is faithful to the book.",
+          "th": "ภาพยนตร์ตรงตามเนื้อหาในหนังสือ"
+        },
+        {
+          "en": "This is a faithful translation.",
+          "th": "นี่เป็นคำแปลที่รักษาความหมายต้นฉบับ"
+        }
+      ],
+      "tip": "ในบริบทผลงาน faithfulness คือซื่อตรงกับต้นฉบับ",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Listening Section 3 · Audioscript p. 113",
+        "skill": "Listening",
+        "test": 8,
+        "part": 3,
+        "pdfPage": 113
+      }
+    },
+    {
+      "word": "bizarre",
+      "pos": "adj.",
+      "ipa": "/bɪˈzɑː/",
+      "meaning": "แปลกประหลาดมาก",
+      "syn": "strange, outlandish",
+      "ant": "ordinary, normal",
+      "coll": "a bizarre situation, a bizarre idea",
+      "examples": [
+        {
+          "en": "That was a bizarre experience.",
+          "th": "นั่นเป็นประสบการณ์ที่แปลกประหลาดมาก"
+        },
+        {
+          "en": "The ending seemed bizarre to me.",
+          "th": "ตอนจบดูประหลาดสำหรับฉัน"
+        }
+      ],
+      "tip": "ระดับความแปลกแรงกว่า unusual ทั่วไป",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Listening Section 3 · Audioscript p. 113",
+        "skill": "Listening",
+        "test": 8,
+        "part": 3,
+        "pdfPage": 113
+      }
+    },
+    {
+      "word": "innovative",
+      "pos": "adj.",
+      "ipa": "/ˈɪnəveɪtɪv/",
+      "meaning": "มีแนวคิดหรือวิธีใหม่",
+      "syn": "inventive, original",
+      "ant": "conventional, unoriginal",
+      "coll": "an innovative approach, innovative technology",
+      "examples": [
+        {
+          "en": "We need an innovative approach.",
+          "th": "เราต้องการแนวทางใหม่ที่สร้างสรรค์"
+        },
+        {
+          "en": "The project uses innovative technology.",
+          "th": "โครงการใช้เทคโนโลยีรูปแบบใหม่"
+        }
+      ],
+      "tip": "innovation คือนวัตกรรม innovative คือมีความแปลกใหม่แบบนั้น",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Listening Section 3 · Audioscript p. 113",
+        "skill": "Listening",
+        "test": 8,
+        "part": 3,
+        "pdfPage": 113
+      }
+    },
+    {
+      "word": "acoustics",
+      "pos": "n.",
+      "ipa": "/əˈkuːstɪks/",
+      "meaning": "ศาสตร์เรื่องเสียง หรือคุณสมบัติการสะท้อนเสียงในสถานที่",
+      "syn": "sound science, sound characteristics",
+      "ant": "ไม่ระบุ",
+      "coll": "study acoustics, room acoustics",
+      "examples": [
+        {
+          "en": "She studies acoustics at university.",
+          "th": "เธอเรียนศาสตร์ด้านเสียงที่มหาวิทยาลัย"
+        },
+        {
+          "en": "The hall has excellent acoustics.",
+          "th": "ห้องโถงนี้มีคุณภาพเสียงดีมาก"
+        }
+      ],
+      "tip": "จำ acoustic ที่เกี่ยวกับเสียง acoustics ใช้ได้ทั้งศาสตร์และสภาพเสียงของห้อง",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Listening Section 4 · Audioscript p. 114",
+        "skill": "Listening",
+        "test": 8,
+        "part": 4,
+        "pdfPage": 114
+      }
+    },
+    {
+      "word": "perceptions",
+      "pos": "n. pl.",
+      "ipa": "/pəˈsepʃnz/",
+      "meaning": "การรับรู้หรือมุมมองของแต่ละคน",
+      "syn": "impressions, viewpoints",
+      "ant": "ไม่ระบุ",
+      "coll": "public perceptions, perceptions of noise",
+      "examples": [
+        {
+          "en": "People have different perceptions of noise.",
+          "th": "คนรับรู้เรื่องเสียงรบกวนต่างกัน"
+        },
+        {
+          "en": "The survey explores residents' perceptions.",
+          "th": "แบบสำรวจสำรวจมุมมองของผู้อยู่อาศัย"
+        }
+      ],
+      "tip": "perceive คือรับรู้ perceptions จึงต่างกันได้แม้เจอสิ่งเดียวกัน",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Listening Section 4 · Audioscript p. 114",
+        "skill": "Listening",
+        "test": 8,
+        "part": 4,
+        "pdfPage": 114
+      }
+    },
+    {
+      "word": "interdisciplinary",
+      "pos": "adj.",
+      "ipa": "/ˌɪntədɪsəˈplɪnəri/",
+      "meaning": "ผสานความรู้จากหลายสาขาวิชา",
+      "syn": "cross-disciplinary, multidisciplinary",
+      "ant": "single-disciplinary",
+      "coll": "interdisciplinary research, an interdisciplinary team",
+      "examples": [
+        {
+          "en": "This is an interdisciplinary project.",
+          "th": "นี่เป็นโครงการที่ผสานหลายสาขาวิชา"
+        },
+        {
+          "en": "The team takes an interdisciplinary approach.",
+          "th": "ทีมใช้แนวทางที่ผสานความรู้หลายสาขา"
+        }
+      ],
+      "tip": "inter- คือระหว่าง discipline คือสาขาวิชา",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Listening Section 4 · Audioscript p. 114",
+        "skill": "Listening",
+        "test": 8,
+        "part": 4,
+        "pdfPage": 114
+      }
+    },
+    {
+      "word": "intrusive",
+      "pos": "adj.",
+      "ipa": "/ɪnˈtruːsɪv/",
+      "meaning": "รบกวนหรือแทรกเข้ามาจนไม่สบายใจ",
+      "syn": "invasive, disturbing",
+      "ant": "unobtrusive, discreet",
+      "coll": "intrusive noise, intrusive advertising",
+      "examples": [
+        {
+          "en": "The background music was too intrusive.",
+          "th": "ดนตรีพื้นหลังรบกวนมากเกินไป"
+        },
+        {
+          "en": "We want lighting that is not intrusive.",
+          "th": "เราต้องการแสงที่ไม่รบกวน"
+        }
+      ],
+      "tip": "intrude คือรุกล้ำ จึงนึกถึงสิ่งที่เข้ามาแทรกจนรำคาญ",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Listening Section 4 · Audioscript p. 114",
+        "skill": "Listening",
+        "test": 8,
+        "part": 4,
+        "pdfPage": 114
+      }
+    },
+    {
+      "word": "aesthetic",
+      "pos": "adj.",
+      "ipa": "/iːsˈθetɪk/",
+      "meaning": "เกี่ยวกับความงามและศิลปะ",
+      "syn": "artistic, visual",
+      "ant": "ไม่ระบุ",
+      "coll": "aesthetic quality, aesthetic appeal",
+      "examples": [
+        {
+          "en": "The design has strong aesthetic appeal.",
+          "th": "การออกแบบมีความงามที่ดึงดูดใจมาก"
+        },
+        {
+          "en": "We considered both practical and aesthetic factors.",
+          "th": "เราพิจารณาทั้งการใช้งานและความงาม"
+        }
+      ],
+      "tip": "aesthetic เน้นความงาม ต่างจาก anaesthetic ที่เกี่ยวกับยาระงับความรู้สึก",
+      "source": {
+        "label": "Cambridge IELTS 12 Academic · Test 8 · Listening Section 4 · Audioscript p. 115",
+        "skill": "Listening",
+        "test": 8,
+        "part": 4,
+        "pdfPage": 115
       }
     }
   ]
