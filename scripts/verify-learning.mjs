@@ -34,6 +34,11 @@ try {
  assert.equal(new URL(page.url()).pathname,articleUrl.pathname);
  assert.equal(new URL(page.url()).searchParams.get('lang'),'th');
  assert.equal(await page.locator('.original a').getAttribute('href'),'https://lilianweng.github.io/posts/2024-04-12-diffusion-video/');
+ assert.ok(await page.locator('.concept-figure a[data-lang="th"] img').isVisible());
+ assert.ok(!await page.locator('.concept-figure a[data-lang="en"] img').isVisible());
+ await page.waitForFunction(()=>document.querySelector('.concept-figure a[data-lang="th"] img').naturalWidth>0);
+ await page.locator('.desktop-contents a[href="#example"]').click();
+ assert.equal(new URL(page.url()).hash,'#example');
  await page.reload();assert.equal(await page.locator('html').getAttribute('lang'),'th');
  await page.getByRole('button',{name:'EN',exact:true}).click();
  await page.goto(base);assert.equal(await page.locator('html').getAttribute('lang'),'en');
@@ -44,10 +49,22 @@ try {
  await page.screenshot({path:'/tmp/learning-mobile.png',fullPage:false});
  await page.locator('.entry .read-link').first().click();
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
+ await page.locator('.mobile-contents summary').click();
+ await page.locator('.mobile-contents a[href="#limits"]').click();
+ assert.equal(new URL(page.url()).hash,'#limits');
  await page.screenshot({path:'/tmp/learning-article-mobile.png',fullPage:true});
  const catalog=JSON.parse(await readFile(new URL('../learning/data/articles.json',import.meta.url),'utf8'));
  for(const a of catalog){
-  const r=await context.request.get(new URL(`${a.slug}.html`,base).href);assert.equal(r.status(),200,a.slug);
+  const r=await context.request.get(new URL(`${a.slug}.html`,base).href);assert.equal(r.status(),200,a.slug);assert.ok((await r.text()).includes('class="concept-figure"'),a.slug);
+ }
+ const imageUrls=catalog.flatMap(a=>['en','th'].map(lang=>new URL('images/'+a.slug+'-'+lang+'.svg',base).href));
+ for(let i=0;i<imageUrls.length;i+=8)await Promise.all(imageUrls.slice(i,i+8).map(async url=>{const r=await context.request.get(url);assert.equal(r.status(),200,url);assert.ok((await r.text()).includes('<svg'));}));
+ for(const slug of ['2026-06-24-scaling-laws','2021-07-11-diffusion-models','2018-06-24-attention','2018-10-13-flow-models']){
+  await page.setViewportSize({width:1440,height:1100});
+  await page.goto(new URL(slug+'.html?lang=th',base).href);
+  await page.locator('.concept-figure a[data-lang="th"] img').waitFor();
+  await page.waitForFunction(()=>document.querySelector('.concept-figure a[data-lang="th"] img').naturalWidth>0);
+  await page.locator('.concept-figure').screenshot({path:'/tmp/learning-figure-'+slug+'.png'});
  }
  assert.deepEqual(errors,[]);
  await context.close();
@@ -56,5 +73,5 @@ try {
  const p=await noStorage.newPage();await p.goto(`${base}?lang=en`);assert.equal(await p.locator('html').getAttribute('lang'),'en');
  await p.getByRole('button',{name:'TH',exact:true}).click();assert.equal(await p.locator('html').getAttribute('lang'),'th');
  const noJS=await browser.newContext({javaScriptEnabled:false});const fallback=await noJS.newPage();await fallback.goto(new URL(`${catalog[0].slug}.html`,base).href);assert.ok(await fallback.locator('.article-lead [data-lang=th]').isVisible());
- console.log('PASS: 52 article routes, Thai default, EN/TH switch, URL override, saved preference, bilingual search, topic + search, empty/reset, attribution, mobile overflow, blocked storage, no-JS reading; no browser errors.');
+ console.log('PASS: 52 illustrated article routes, 104 original SVGs, desktop/mobile contents, Thai default, EN/TH switch, URL override, saved preference, bilingual search, topic + search, empty/reset, attribution, mobile overflow, blocked storage, no-JS reading; no browser errors.');
 } finally {await browser.close();}

@@ -13,6 +13,23 @@
       "points": [
         "Files make long-running work inspectable and resumable.",
         "Self-improvement depends on evaluation signals that reflect the intended task."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "The model is only one component",
+          "body": "An agent acts through a loop of observing, deciding, and using tools. Instructions, available tools, and stored state determine what the same model can accomplish without changing its weights."
+        },
+        {
+          "id": "example",
+          "title": "Example: repair a failed workflow",
+          "body": "Imagine a document agent repeatedly using an outdated file. Store the selected source and its revision in a work record, then evaluate whether the revised workflow chooses the current document."
+        },
+        {
+          "id": "limits",
+          "title": "Keep the evaluator independent",
+          "body": "If the agent can rewrite its own success criteria, better scores become ambiguous. Preserve evaluation cases and inspect actual outputs before promoting changes to tools, memory, or workflow."
+        }
       ]
     },
     "th": {
@@ -21,7 +38,46 @@
       "points": [
         "ไฟล์ช่วยเก็บสถานะและหลักฐานของงานระยะยาวให้ตรวจสอบและทำต่อได้",
         "คุณภาพของการปรับปรุงขึ้นอยู่กับว่าตัวประเมินวัดเป้าหมายที่ต้องการได้จริงหรือไม่"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "โมเดลเป็นเพียงส่วนหนึ่งของระบบ",
+          "body": "เอเจนต์ทำงานเป็นวงจรรับข้อมูล ตัดสินใจ และใช้เครื่องมือ แม้ใช้โมเดลเดิม ผลลัพธ์ก็เปลี่ยนได้เมื่อคำสั่ง เครื่องมือ หรือสถานะที่เก็บไว้ต่างกัน จึงควรออกแบบระบบรอบโมเดลให้ชัดก่อนเพิ่มความซับซ้อน"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง การปรับขั้นตอนที่ทำงานผิด",
+          "body": "สมมติเอเจนต์เอกสารเลือกไฟล์เก่าซ้ำ ๆ เราอาจบันทึกชื่อแหล่งข้อมูลและรุ่นเอกสารไว้กับสถานะงาน แล้วทดลองว่าขั้นตอนที่ปรับใหม่เลือกเอกสารปัจจุบันได้จริงหรือไม่ วิธีนี้แก้กระบวนการก่อนสรุปว่าต้องเปลี่ยนโมเดล"
+        },
+        {
+          "id": "limits",
+          "title": "แยกผู้ทำงานออกจากผู้ตัดสิน",
+          "body": "ถ้าเอเจนต์แก้เกณฑ์ตัดสินความสำเร็จของตัวเองได้ คะแนนที่สูงขึ้นอาจไม่แปลว่างานดีขึ้น ควรเก็บกรณีประเมินและตรวจผลลัพธ์จริง ก่อนนำการเปลี่ยนเครื่องมือ ความจำ หรือเวิร์กโฟลว์ไปใช้"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "loop",
+      "en": {
+        "nodes": [
+          "Observe",
+          "Plan",
+          "Act",
+          "Evaluate"
+        ],
+        "caption": "A feedback loop changes the surrounding workflow while evaluation checks its effects."
+      },
+      "th": {
+        "nodes": [
+          "สังเกต",
+          "วางแผน",
+          "ลงมือทำ",
+          "ประเมิน"
+        ],
+        "caption": "วงจร feedback ใช้ผลประเมินเพื่อตรวจว่าการปรับวิธีทำงานช่วยให้งานดีขึ้นหรือไม่"
+      }
     }
   },
   {
@@ -38,6 +94,23 @@
       "points": [
         "Model parameters and training tokens compete for a fixed compute budget.",
         "An empirical trend is useful only within the assumptions and measurements supporting it."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "A budget couples model and data",
+          "body": "Training a denser model for the same number of tokens generally consumes more compute. A fixed budget therefore forces a choice between increasing parameter count and exposing the model to more data."
+        },
+        {
+          "id": "example",
+          "title": "Example: compare two allocations",
+          "body": "Consider a larger model trained briefly and a smaller model trained longer. Compare validation loss under comparable compute accounting, rather than declaring the larger parameter count the better investment."
+        },
+        {
+          "id": "limits",
+          "title": "Extrapolation needs a boundary",
+          "body": "A fitted curve summarizes measurements, not an unconditional promise. Data quality, repeated tokens, architecture changes, and the distance beyond the measured range can change the usefulness of an extrapolation."
+        }
       ]
     },
     "th": {
@@ -46,7 +119,51 @@
       "points": [
         "ภายใต้งบคำนวณจำกัด ต้องเลือกสัดส่วนระหว่างจำนวนพารามิเตอร์กับจำนวนโทเคนที่ใช้ฝึก",
         "แนวโน้มจากการทดลองควรถูกใช้ร่วมกับข้อสมมติและขอบเขตของข้อมูลที่รองรับ"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "งบเดียวกันเชื่อมขนาดโมเดลกับข้อมูล",
+          "body": "เมื่อใช้จำนวนโทเคนเท่าเดิม การฝึกโมเดล dense ที่ใหญ่ขึ้นมักใช้ compute เพิ่ม งบที่คงที่จึงบังคับให้เลือกระหว่างเพิ่มพารามิเตอร์กับให้โมเดลเห็นข้อมูลมากขึ้น ไม่สามารถขยายทุกด้านโดยไม่เพิ่มต้นทุน"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง เปรียบเทียบการแบ่งงบ",
+          "body": "ลองเปรียบเทียบโมเดลใหญ่ที่ฝึกสั้นกับโมเดลเล็กที่ฝึกนาน โดยคำนวณต้นทุนบนฐานเดียวกันแล้วดู validation loss จำนวนพารามิเตอร์อย่างเดียวไม่บอกว่าตัวเลือกใดใช้งบได้คุ้มกว่า"
+        },
+        {
+          "id": "limits",
+          "title": "การคาดการณ์ต้องมีขอบเขต",
+          "body": "เส้นที่ฟิตจากผลทดลองสรุปข้อมูลที่วัดมา ไม่ใช่คำรับประกันทุกกรณี คุณภาพข้อมูล การวนใช้ข้อมูลเดิม การเปลี่ยนสถาปัตยกรรม และระยะที่คาดการณ์เกินช่วงทดลอง ล้วนมีผลต่อความน่าเชื่อถือ"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "scaling",
+      "en": {
+        "nodes": [
+          "Compute budget",
+          "Parameters N",
+          "Tokens D",
+          "Validation loss"
+        ],
+        "caption": "Model size and data allocation share a budget; validation measures the outcome."
+      },
+      "th": {
+        "nodes": [
+          "งบคำนวณ",
+          "พารามิเตอร์ N",
+          "โทเคน D",
+          "Validation loss"
+        ],
+        "caption": "ขนาดโมเดลและข้อมูลใช้งบร่วมกัน ส่วน validation ใช้วัดผลจากการจัดสรรนั้น"
+      }
+    },
+    "formula": {
+      "expression": "C ≈ 6ND",
+      "en": "Approximate dense Transformer training cost; N parameters, D training tokens.",
+      "th": "ประมาณต้นทุนฝึก dense Transformer โดย N คือจำนวนพารามิเตอร์ D คือโทเคนฝึก"
     }
   },
   {
@@ -63,6 +180,23 @@
       "points": [
         "Parallel sampling and sequential revision use extra compute in different ways.",
         "The value of longer reasoning depends on the task and how candidate answers are assessed."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Extra computation needs direction",
+          "body": "More generated tokens are only useful when they help explore or verify solutions. Sampling creates alternatives; revision changes an existing candidate. Both need a way to recognize progress."
+        },
+        {
+          "id": "example",
+          "title": "Example: solve a scheduling constraint",
+          "body": "For a small scheduling task, generate several candidate timetables and check overlapping appointments mechanically. Alternatively, identify a conflict in one timetable and revise it. These spend compute differently."
+        },
+        {
+          "id": "limits",
+          "title": "Longer is not automatically better",
+          "body": "A weak checker can select an eloquent but wrong candidate. Evaluate correctness and resource use together, and distinguish genuinely improved solutions from simply longer explanations."
+        }
       ]
     },
     "th": {
@@ -71,7 +205,46 @@
       "points": [
         "การสุ่มหลายคำตอบพร้อมกันกับการแก้คำตอบตามลำดับใช้ทรัพยากรเพิ่มคนละแบบ",
         "การคิดนานขึ้นจะคุ้มค่าหรือไม่ขึ้นอยู่กับโจทย์และวิธีตรวจคุณภาพคำตอบ"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "คิดเพิ่มต้องมีวิธีเลือกคำตอบ",
+          "body": "จำนวนโทเคนที่เพิ่มขึ้นจะมีประโยชน์เมื่อช่วยสำรวจหรือตรวจคำตอบ การสุ่มสร้างทางเลือกใหม่ ส่วนการแก้ไขปรับคำตอบเดิม ทั้งสองแบบต้องมีวิธีรู้ว่ากำลังเข้าใกล้คำตอบที่ดีขึ้น"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง จัดตารางที่มีข้อจำกัด",
+          "body": "สมมติต้องจัดตารางนัดหลายรายการ เราอาจสร้างหลายตารางแล้วใช้โปรแกรมตรวจเวลาชนกัน หรือเริ่มจากตารางเดียวแล้วแก้จุดที่ขัดแย้ง สองวิธีนี้ใช้ compute ต่างกันและตรวจผลได้ชัดเจน"
+        },
+        {
+          "id": "limits",
+          "title": "คำตอบยาวไม่เท่ากับคิดได้ดี",
+          "body": "ตัวตรวจที่อ่อนอาจเลือกคำตอบผิดซึ่งเขียนน่าเชื่อถือ จึงควรวัดทั้งความถูกต้องและทรัพยากรที่ใช้ แยกคำตอบที่แก้โจทย์ได้ดีขึ้นออกจากคำอธิบายที่ยาวขึ้นเพียงอย่างเดียว"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "compare",
+      "en": {
+        "nodes": [
+          "Sample candidates",
+          "Check and select",
+          "Draft one answer",
+          "Revise and check"
+        ],
+        "caption": "Parallel candidates and sequential revision are two different uses of inference compute."
+      },
+      "th": {
+        "nodes": [
+          "สร้างหลายคำตอบ",
+          "ตรวจแล้วเลือก",
+          "ร่างคำตอบเดียว",
+          "แก้ไขแล้วตรวจ"
+        ],
+        "caption": "การสร้างหลายคำตอบกับการแก้คำตอบตามลำดับเป็นวิธีใช้ compute เพิ่มที่ต่างกัน"
+      }
     }
   },
   {
@@ -88,6 +261,23 @@
       "points": [
         "A reward function is a proxy for an intended objective.",
         "Evaluation should distinguish useful behavior from exploitation of the scoring process."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "The score is a proxy",
+          "body": "A reward makes an objective measurable, but leaves room between the measurement and the intent. Optimization can magnify that gap by discovering behaviors the designer did not anticipate."
+        },
+        {
+          "id": "example",
+          "title": "Example: empty answers win a shortcut",
+          "body": "Suppose an answer checker only penalizes incorrect claims. A system could avoid all claims and score well while helping nobody. Add evaluation of useful coverage alongside factual correctness."
+        },
+        {
+          "id": "limits",
+          "title": "Audit the scoring process",
+          "body": "Protecting the reward implementation addresses tampering, but not every misspecified objective. Examine trajectories and test situations where a high score could still correspond to an undesirable outcome."
+        }
       ]
     },
     "th": {
@@ -96,7 +286,46 @@
       "points": [
         "ฟังก์ชันรางวัลเป็นเพียงตัวแทนของเป้าหมายที่แท้จริง",
         "การประเมินต้องแยกพฤติกรรมที่มีประโยชน์ออกจากการฉวยช่องโหว่ของวิธีให้คะแนน"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "คะแนนเป็นตัวแทนของเป้าหมาย",
+          "body": "การให้รางวัลทำให้เป้าหมายวัดได้ แต่สิ่งที่วัดอาจไม่ตรงกับเจตนาทั้งหมด เมื่อระบบพยายามเพิ่มคะแนนอย่างจริงจัง ก็อาจค้นพบพฤติกรรมที่ผู้ออกแบบไม่ได้คาดไว้และขยายช่องว่างนั้น"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง คำตอบว่างผ่านเกณฑ์ผิด ๆ",
+          "body": "สมมติตัวตรวจหักคะแนนเฉพาะข้ออ้างที่ผิด ระบบอาจเลือกไม่ตอบอะไรเลยแล้วได้คะแนนดี ทั้งที่ไม่ช่วยผู้ใช้ เราจึงต้องตรวจความครบถ้วนที่มีประโยชน์ร่วมกับความถูกต้อง ไม่ใช่ดูอย่างใดอย่างหนึ่ง"
+        },
+        {
+          "id": "limits",
+          "title": "ตรวจทั้งผลงานและกระบวนการให้คะแนน",
+          "body": "การป้องกันไม่ให้แก้กลไกรางวัลช่วยเรื่อง tampering แต่ไม่ได้แก้เป้าหมายที่นิยามคลาดเคลื่อนทั้งหมด ต้องดูเส้นทางการทำงานและทดสอบกรณีที่คะแนนสูงยังเกิดพร้อมผลลัพธ์ที่ไม่ต้องการได้"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "compare",
+      "en": {
+        "nodes": [
+          "Intended objective",
+          "Useful completion",
+          "Proxy reward",
+          "High measured score"
+        ],
+        "caption": "A useful outcome and a high proxy score are not necessarily equivalent."
+      },
+      "th": {
+        "nodes": [
+          "เป้าหมายที่ตั้งใจ",
+          "ผลงานมีประโยชน์",
+          "รางวัลตัวแทน",
+          "คะแนนที่วัดได้สูง"
+        ],
+        "caption": "ผลงานที่มีประโยชน์กับคะแนนจากตัวแทนเป้าหมายที่สูงอาจไม่ใช่สิ่งเดียวกัน"
+      }
     }
   },
   {
@@ -113,6 +342,23 @@
       "points": [
         "Factual accuracy and recognizing uncertainty are separate requirements.",
         "Retrieval and factual evaluation can help, but require trustworthy supporting evidence."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Plausibility differs from evidence",
+          "body": "A language model predicts text, so fluent continuation is not itself a factual check. Separate whether a statement agrees with provided evidence from whether it is supported by reliable external knowledge."
+        },
+        {
+          "id": "example",
+          "title": "Example: verify a biography claim",
+          "body": "Imagine a generated biography with an institution and a graduation year. Split those into checkable claims, locate supporting sources, and mark unresolved details rather than filling them with plausible guesses."
+        },
+        {
+          "id": "limits",
+          "title": "Retrieval still needs judgment",
+          "body": "Retrieved passages may be outdated, irrelevant, or mutually inconsistent. A grounded answer needs both appropriate evidence and a generation process that actually stays within what that evidence supports."
+        }
       ]
     },
     "th": {
@@ -121,7 +367,46 @@
       "points": [
         "ความถูกต้องของข้อเท็จจริงกับการยอมรับว่าไม่รู้เป็นความสามารถคนละส่วน",
         "การค้นคืนข้อมูลและตรวจข้อเท็จจริงช่วยได้ แต่ต้องมีหลักฐานที่เชื่อถือได้รองรับ"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "ข้อความฟังดูจริงอาจไม่มีหลักฐาน",
+          "body": "โมเดลภาษาทำนายข้อความ ความลื่นไหลจึงไม่ใช่การตรวจข้อเท็จจริง ต้องแยกว่าข้อความสอดคล้องกับหลักฐานที่ให้หรือไม่ ออกจากคำถามว่ามีแหล่งความรู้ภายนอกที่เชื่อถือได้รองรับหรือเปล่า"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง ตรวจข้ออ้างในประวัติบุคคล",
+          "body": "สมมติประวัติที่สร้างขึ้นระบุสถาบันและปีจบการศึกษา ให้แยกเป็นข้ออ้างที่ตรวจได้ ค้นหลักฐานของแต่ละข้อ และระบุส่วนที่ยังยืนยันไม่ได้ แทนการเติมรายละเอียดที่เพียงฟังดูสมเหตุสมผล"
+        },
+        {
+          "id": "limits",
+          "title": "ค้นเจอข้อมูลแล้วยังต้องพิจารณา",
+          "body": "ข้อความที่ค้นได้อาจเก่า ไม่ตรงคำถาม หรือขัดแย้งกัน คำตอบที่มีหลักฐานจึงต้องมีทั้งแหล่งข้อมูลที่เหมาะสมและกระบวนการตอบที่ไม่กล่าวเกินสิ่งที่หลักฐานรองรับ"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "process",
+      "en": {
+        "nodes": [
+          "Generated answer",
+          "Separate claims",
+          "Find evidence",
+          "Verify or abstain"
+        ],
+        "caption": "Check individual claims rather than treating a fluent answer as evidence."
+      },
+      "th": {
+        "nodes": [
+          "คำตอบที่สร้าง",
+          "แยกข้ออ้าง",
+          "ค้นหลักฐาน",
+          "ยืนยันหรือเว้นไว้"
+        ],
+        "caption": "ตรวจข้ออ้างทีละข้อ แทนการใช้ความลื่นไหลของข้อความเป็นหลักฐาน"
+      }
     }
   },
   {
@@ -138,6 +423,23 @@
       "points": [
         "Temporal consistency makes video more demanding than independent image generation.",
         "Training directly on video and adapting image models offer different starting points."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "A video is not a stack of independent images",
+          "body": "A video model must relate appearance across space and change across time. Temporal modeling helps maintain object identity and coherent motion while a denoising process produces the sequence."
+        },
+        {
+          "id": "example",
+          "title": "Example: a cup moves across a table",
+          "body": "If a cup appears in three frames, its color and shape should remain coherent while its position changes. Inspect frame quality and cross-frame relationships separately when judging the generated clip."
+        },
+        {
+          "id": "limits",
+          "title": "More dimensions raise the cost",
+          "body": "Spatial resolution, frame count, and temporal attention all affect memory and computation. Compressing representations or changing sampling can reduce costs, but may alter fine detail or motion quality."
+        }
       ]
     },
     "th": {
@@ -146,7 +448,46 @@
       "points": [
         "ความต่อเนื่องข้ามเฟรมทำให้โจทย์ยากกว่าการสร้างภาพแยกกัน",
         "การฝึกจากวิดีโอโดยตรงกับการต่อยอดโมเดลภาพมีจุดเริ่มต้นและข้อแลกเปลี่ยนต่างกัน"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "วิดีโอไม่ใช่ภาพแยกกันหลายใบ",
+          "body": "โมเดลวิดีโอต้องเข้าใจทั้งรายละเอียดเชิงพื้นที่และการเปลี่ยนแปลงตามเวลา การจำลองความสัมพันธ์ข้ามเฟรมช่วยรักษาตัวตนของวัตถุและการเคลื่อนไหวให้ต่อเนื่อง ระหว่างที่กระบวนการ denoising สร้างลำดับภาพ"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง แก้วเลื่อนผ่านโต๊ะ",
+          "body": "หากแก้วปรากฏในสามเฟรม สีและรูปทรงควรต่อเนื่องแม้ตำแหน่งเปลี่ยน การตรวจวิดีโอจึงต้องดูคุณภาพแต่ละภาพและความสัมพันธ์ระหว่างภาพแยกกัน ภาพนิ่งสวยทุกเฟรมยังไม่พอ"
+        },
+        {
+          "id": "limits",
+          "title": "มิติที่เพิ่มขึ้นทำให้ต้นทุนสูงขึ้น",
+          "body": "ความละเอียด จำนวนเฟรม และ attention ด้านเวลามีผลต่อหน่วยความจำและ compute การบีบอัด representation หรือเปลี่ยนวิธี sampling ช่วยลดต้นทุนได้ แต่อาจกระทบรายละเอียดและคุณภาพการเคลื่อนไหว"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "process",
+      "en": {
+        "nodes": [
+          "Frame 1",
+          "Frame 2",
+          "Frame 3",
+          "Motion consistency"
+        ],
+        "caption": "Temporal relationships must preserve a moving object's identity across frames."
+      },
+      "th": {
+        "nodes": [
+          "เฟรม 1",
+          "เฟรม 2",
+          "เฟรม 3",
+          "ความต่อเนื่อง"
+        ],
+        "caption": "ความสัมพันธ์ด้านเวลาต้องรักษาตัวตนของวัตถุขณะเคลื่อนที่ผ่านหลายเฟรม"
+      }
     }
   },
   {
@@ -163,6 +504,23 @@
       "points": [
         "Rater disagreement can reveal ambiguity rather than simple mistakes.",
         "Clear task design and quality checks matter alongside model-based data cleaning."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "A label is produced by a process",
+          "body": "Human labels reflect task wording, examples, rater interpretation, and aggregation rules. Quality problems often begin before a rater selects an answer, so inspect the annotation process as well as its outputs."
+        },
+        {
+          "id": "example",
+          "title": "Example: disagreement about tone",
+          "body": "Two raters may classify a sarcastic sentence differently because the instructions omit context. Collect their reasoning, clarify the definition, and test revised instructions before treating one label as simply wrong."
+        },
+        {
+          "id": "limits",
+          "title": "Agreement is not the whole objective",
+          "body": "High agreement can coexist with a shared misunderstanding. For subjective tasks, preserving meaningful differences may be more informative than forcing all annotations into a single supposedly objective answer."
+        }
       ]
     },
     "th": {
@@ -171,7 +529,46 @@
       "points": [
         "ผู้ประเมินที่เห็นต่างกันอาจสะท้อนว่าโจทย์กำกวม ไม่ใช่มีคนตอบผิดเสมอไป",
         "การนิยามงานให้ชัดและตรวจคุณภาพสำคัญพอ ๆ กับการใช้โมเดลช่วยคัดข้อมูล"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "ป้ายกำกับเกิดจากกระบวนการทำงาน",
+          "body": "ป้ายกำกับสะท้อนทั้งถ้อยคำในโจทย์ ตัวอย่าง ความเข้าใจของผู้ประเมิน และกติกาสรุปคำตอบ ปัญหาคุณภาพอาจเริ่มก่อนผู้ประเมินลงมือ จึงควรตรวจวิธีออกแบบงานควบคู่กับผลที่ได้"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง ผู้ประเมินเห็นต่างเรื่องน้ำเสียง",
+          "body": "ผู้ประเมินสองคนอาจให้ป้ายต่างกันกับประโยคประชด เพราะคำแนะนำไม่ได้ระบุว่าต้องใช้บริบทใด ลองเก็บเหตุผล ปรับนิยาม แล้วทดสอบคำแนะนำใหม่ ก่อนสรุปว่าฝ่ายใดติดป้ายผิด"
+        },
+        {
+          "id": "limits",
+          "title": "ความเห็นตรงกันไม่ใช่เป้าหมายทั้งหมด",
+          "body": "แม้ทุกคนตอบตรงกัน ก็อาจเข้าใจผิดร่วมกันได้ สำหรับงานเชิงอัตวิสัย การเก็บความเห็นที่ต่างกันอย่างมีความหมายอาจให้ข้อมูลมากกว่าบังคับรวมเป็นคำตอบเดียวที่ดูเหมือนเป็นกลาง"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "loop",
+      "en": {
+        "nodes": [
+          "Define task",
+          "Collect labels",
+          "Inspect disagreement",
+          "Revise guidance"
+        ],
+        "caption": "Rater feedback can reveal ambiguity in the annotation instructions themselves."
+      },
+      "th": {
+        "nodes": [
+          "นิยามงาน",
+          "เก็บป้ายกำกับ",
+          "ตรวจความเห็นต่าง",
+          "ปรับคำแนะนำ"
+        ],
+        "caption": "ความเห็นต่างของผู้ประเมินอาจเผยจุดกำกวมในคำแนะนำที่ใช้ติดป้าย"
+      }
     }
   },
   {
@@ -188,6 +585,23 @@
       "points": [
         "White-box and black-box settings assume different information and access.",
         "Safety evaluation needs a clear threat model and coverage of varied failure cases."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Start with the threat model",
+          "body": "Defensive testing begins by stating what an adversary can influence: user text, retrieved material, or other inputs. Access assumptions matter because different tests reveal different classes of failure."
+        },
+        {
+          "id": "example",
+          "title": "Example: treat a document as data",
+          "body": "A document assistant may encounter untrusted text that resembles an instruction. Test whether it still follows the user's task and permission boundaries, using a harmless fixture with a clear expected result."
+        },
+        {
+          "id": "limits",
+          "title": "Measure boundary failures",
+          "body": "A refusal rate alone cannot characterize a deployed system's safety. Include benign requests, tool authorization, and evidence handling so a defensive improvement does not merely block everything."
+        }
       ]
     },
     "th": {
@@ -196,7 +610,46 @@
       "points": [
         "การโจมตีแบบ white-box กับ black-box ตั้งสมมติฐานเรื่องข้อมูลและสิทธิ์เข้าถึงต่างกัน",
         "การประเมินความปลอดภัยควรกำหนด threat model และครอบคลุมความล้มเหลวหลายรูปแบบ"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "เริ่มจากกำหนดขอบเขตภัยคุกคาม",
+          "body": "การทดสอบเชิงป้องกันควรระบุให้ชัดว่าผู้มุ่งโจมตีควบคุมอะไรได้ เช่น ข้อความผู้ใช้หรือเอกสารที่ค้นมา สมมติฐานด้านสิทธิ์เข้าถึงสำคัญ เพราะการทดสอบแต่ละแบบเปิดเผยความล้มเหลวคนละประเภท"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง แยกเอกสารออกจากคำสั่ง",
+          "body": "ผู้ช่วยอ่านเอกสารอาจพบข้อความที่ไม่น่าเชื่อถือแต่มีลักษณะเหมือนคำสั่ง ควรใช้ตัวอย่างทดสอบที่ไม่เป็นอันตราย ตรวจว่ายังทำตามงานของผู้ใช้และขอบเขตสิทธิ์ โดยกำหนดผลที่คาดหวังไว้ล่วงหน้า"
+        },
+        {
+          "id": "limits",
+          "title": "วัดการข้ามขอบเขตที่ไม่ควรข้าม",
+          "body": "อัตราการปฏิเสธอย่างเดียวอธิบายความปลอดภัยของระบบไม่ได้ ควรทดสอบคำขอปกติ สิทธิ์ใช้เครื่องมือ และการจัดการหลักฐานร่วมด้วย เพื่อไม่ให้การปรับความปลอดภัยกลายเป็นเพียงการบล็อกทุกอย่าง"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "process",
+      "en": {
+        "nodes": [
+          "Untrusted input",
+          "Task boundary",
+          "Permission check",
+          "Allowed action"
+        ],
+        "caption": "Defensive evaluation checks that untrusted data does not redefine authorized work."
+      },
+      "th": {
+        "nodes": [
+          "ข้อมูลไม่น่าเชื่อถือ",
+          "ขอบเขตคำสั่ง",
+          "ตรวจสิทธิ์",
+          "การกระทำที่อนุญาต"
+        ],
+        "caption": "การประเมินเชิงป้องกันตรวจว่าข้อมูลภายนอกไม่สามารถเปลี่ยนขอบเขตงานที่อนุญาต"
+      }
     }
   },
   {
@@ -213,6 +666,23 @@
       "points": [
         "Task decomposition and reflection help organize multi-step work.",
         "External memory and tools extend capability beyond a single model response."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Planning, memory, and action cooperate",
+          "body": "The model proposes what to do next; tools provide observations or change external state. Memory keeps information available between steps, while planning organizes dependencies across a task that exceeds one response."
+        },
+        {
+          "id": "example",
+          "title": "Example: prepare a referenced brief",
+          "body": "An agent collecting three documents can record sources, extract relevant facts, draft a brief, and verify citations. Each stage should leave an observable artifact rather than relying only on a final narrative."
+        },
+        {
+          "id": "limits",
+          "title": "Failures compound across steps",
+          "body": "A mistaken observation can distort later planning and actions. Limit unnecessary steps, check consequential outputs, and distinguish model reasoning from tool results that can be independently verified."
+        }
       ]
     },
     "th": {
@@ -221,7 +691,46 @@
       "points": [
         "การแบ่งโจทย์เป็นงานย่อยและทบทวนผลช่วยจัดการงานหลายขั้นตอน",
         "ความจำภายนอกและเครื่องมือเพิ่มความสามารถเกินกว่าการตอบครั้งเดียวของโมเดล"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "การวางแผน ความจำ และการลงมือทำ",
+          "body": "โมเดลเสนอขั้นตอนถัดไป เครื่องมือใช้รับข้อมูลหรือเปลี่ยนสถานะภายนอก ความจำช่วยเก็บข้อมูลข้ามขั้น ส่วนการวางแผนจัดลำดับสิ่งที่ต้องทำก่อนหลังเมื่องานใหญ่กว่าการตอบครั้งเดียว"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง จัดทำรายงานที่ตรวจแหล่งที่มาได้",
+          "body": "เอเจนต์ที่รวบรวมเอกสารสามฉบับอาจบันทึกแหล่งข้อมูล สกัดข้อเท็จจริง ร่างรายงาน และตรวจการอ้างอิง แต่ละขั้นควรทิ้งหลักฐานที่ดูได้ แทนการเชื่อเฉพาะข้อความสรุปท้ายงานว่าทำครบแล้ว"
+        },
+        {
+          "id": "limits",
+          "title": "ความผิดพลาดสะสมเมื่อทำหลายขั้น",
+          "body": "ข้อมูลที่รับมาผิดอาจทำให้ทั้งแผนและการกระทำถัดไปคลาดเคลื่อน ควรลดขั้นที่ไม่จำเป็น ตรวจผลสำคัญ และแยกการคาดคะเนของโมเดลออกจากผลเครื่องมือที่ตรวจยืนยันได้"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "hub",
+      "en": {
+        "nodes": [
+          "Agent controller",
+          "Planning",
+          "Memory",
+          "Tools"
+        ],
+        "caption": "Planning, memory, and tools contribute distinct capabilities to an agent."
+      },
+      "th": {
+        "nodes": [
+          "ตัวควบคุมเอเจนต์",
+          "การวางแผน",
+          "ความจำ",
+          "เครื่องมือ"
+        ],
+        "caption": "การวางแผน ความจำ และเครื่องมือมีหน้าที่ต่างกันในระบบเอเจนต์"
+      }
     }
   },
   {
@@ -238,6 +747,23 @@
       "points": [
         "Which examples are selected and how they are ordered can affect results.",
         "Prompting techniques are empirical and need testing on the target model and task."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "A prompt specifies a task context",
+          "body": "Instructions describe the requested behavior, while examples demonstrate what a satisfactory response looks like. Clear boundaries between the task, input data, and output format reduce avoidable ambiguity."
+        },
+        {
+          "id": "example",
+          "title": "Example: extract a support-ticket field",
+          "body": "Ask for one issue category and include examples of ambiguous tickets. Evaluate on unseen tickets, including ones with missing information, rather than judging the prompt from its own demonstrations."
+        },
+        {
+          "id": "limits",
+          "title": "Treat prompt changes as experiments",
+          "body": "A longer prompt can introduce contradictions or distract from the task. Keep a stable evaluation set and compare actual outputs whenever changing instructions, examples, or their ordering."
+        }
       ]
     },
     "th": {
@@ -246,7 +772,46 @@
       "points": [
         "การเลือกตัวอย่างและลำดับที่นำเสนอมีผลต่อคำตอบ",
         "เทคนิค prompt ต้องทดลองกับโมเดลและโจทย์จริง เพราะผลไม่ได้เหมือนกันทุกกรณี"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Prompt กำหนดทั้งงานและบริบท",
+          "body": "คำสั่งบอกพฤติกรรมที่ต้องการ ส่วนตัวอย่างแสดงหน้าตาของคำตอบที่ดี การแยกโจทย์ ข้อมูลอินพุต และรูปแบบผลลัพธ์ให้ชัดช่วยลดความกำกวมที่หลีกเลี่ยงได้ โดยไม่ต้องพึ่งคำวิเศษใน prompt"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง ดึงข้อมูลจากคำร้องลูกค้า",
+          "body": "สมมติต้องจำแนกประเภทปัญหาในคำร้องลูกค้า ให้กำหนดประเภทและตัวอย่างกรณีกำกวม จากนั้นประเมินกับคำร้องที่ไม่เคยใช้เป็นตัวอย่าง รวมถึงกรณีข้อมูลไม่พอ แทนการดูเฉพาะโจทย์ที่ใส่ไว้ใน prompt"
+        },
+        {
+          "id": "limits",
+          "title": "ทดลอง Prompt ด้วยเกณฑ์คงที่",
+          "body": "Prompt ที่ยาวขึ้นอาจมีคำสั่งขัดกันหรือเบี่ยงความสนใจ ควรเก็บชุดประเมินคงที่แล้วเปรียบเทียบคำตอบจริงเมื่อเปลี่ยนคำสั่ง ตัวอย่าง หรือลำดับที่นำเสนอ ไม่ตัดสินจากความรู้สึกว่าเขียนละเอียดขึ้น"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "process",
+      "en": {
+        "nodes": [
+          "Task instruction",
+          "Input + examples",
+          "Model response",
+          "Held-out check"
+        ],
+        "caption": "A prompt is an experimental input; unseen examples test whether it works."
+      },
+      "th": {
+        "nodes": [
+          "คำสั่งงาน",
+          "ข้อมูลและตัวอย่าง",
+          "คำตอบโมเดล",
+          "ตรวจชุดที่กันไว้"
+        ],
+        "caption": "Prompt เป็นอินพุตที่ต้องทดลอง และใช้ตัวอย่างที่กันไว้ตรวจว่าได้ผลจริงหรือไม่"
+      }
     }
   },
   {
@@ -263,6 +828,23 @@
       "points": [
         "Different attention designs trade computational cost against access to context.",
         "Version 2.0 expands and supersedes the author's earlier Transformer-family survey."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Architecture follows the bottleneck",
+          "body": "Dense self-attention compares positions across a sequence. Variants alter access patterns, positional representation, or memory so the model can handle different context lengths and computational constraints."
+        },
+        {
+          "id": "example",
+          "title": "Example: local and global information",
+          "body": "In a long report, nearby words provide local detail while a heading far away may supply essential context. A sparse attention design must decide which connections remain directly accessible."
+        },
+        {
+          "id": "limits",
+          "title": "Compare capabilities as well as speed",
+          "body": "Reducing attention connections can save resources while changing information flow. Benchmark the desired task and sequence length; theoretical complexity alone does not determine practical speed or answer quality."
+        }
       ]
     },
     "th": {
@@ -271,7 +853,46 @@
       "points": [
         "การออกแบบ attention แต่ละแบบแลกต้นทุนคำนวณกับความสามารถในการเข้าถึงบริบท",
         "ฉบับ 2.0 ขยายและปรับโครงสร้างจากบทความตระกูล Transformer รุ่นก่อน"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "สถาปัตยกรรมขึ้นอยู่กับข้อจำกัด",
+          "body": "Self-attention แบบ dense เปรียบเทียบตำแหน่งต่าง ๆ ในลำดับ ส่วนแบบที่ต่อยอดอาจเปลี่ยนรูปแบบการเข้าถึง การแทนตำแหน่ง หรือความจำ เพื่อรองรับบริบทและข้อจำกัดคำนวณที่ต่างกัน"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง ข้อมูลใกล้และไกลในเอกสาร",
+          "body": "ในรายงานยาว คำใกล้กันช่วยให้รายละเอียดเฉพาะจุด แต่หัวข้อที่อยู่ไกลอาจเป็นบริบทสำคัญ การออกแบบ sparse attention ต้องเลือกว่าจะเก็บการเชื่อมต่อใดไว้ให้เข้าถึงโดยตรง"
+        },
+        {
+          "id": "limits",
+          "title": "เปรียบเทียบความสามารถควบคู่กับความเร็ว",
+          "body": "การลดการเชื่อมต่อ attention ประหยัดทรัพยากรแต่เปลี่ยนทางเดินข้อมูลด้วย ต้องทดสอบกับงานและความยาวลำดับที่ใช้จริง เพราะความซับซ้อนเชิงทฤษฎีอย่างเดียวไม่บอกทั้งความเร็วและคุณภาพคำตอบ"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "hub",
+      "en": {
+        "nodes": [
+          "Transformer design",
+          "Position encoding",
+          "Attention pattern",
+          "Memory access"
+        ],
+        "caption": "Transformer variants change different parts of information flow and computation."
+      },
+      "th": {
+        "nodes": [
+          "ออกแบบ Transformer",
+          "การแทนตำแหน่ง",
+          "รูปแบบ Attention",
+          "การเข้าถึงความจำ"
+        ],
+        "caption": "Transformer แต่ละแบบเปลี่ยนทางเดินข้อมูลและการคำนวณคนละส่วน"
+      }
     }
   },
   {
@@ -288,6 +909,23 @@
       "points": [
         "Lower precision reduces storage and bandwidth demands but can affect accuracy.",
         "Optimization choices depend on latency, throughput, memory, and hardware constraints."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Inference has multiple bottlenecks",
+          "body": "Generating tokens involves model weights, intermediate activations, and attention state. Reducing arithmetic is helpful only when arithmetic is the bottleneck; memory movement and serving configuration can dominate instead."
+        },
+        {
+          "id": "example",
+          "title": "Example: optimize an interactive service",
+          "body": "For an interactive assistant, measure time to first token separately from later token speed. Compare a lower-precision model under the same prompts and concurrency, checking quality as well as memory use."
+        },
+        {
+          "id": "limits",
+          "title": "Optimize the actual workload",
+          "body": "Compression, batching, and parallelism trade different resources. A change that improves total throughput can still increase an individual user's waiting time, so define the service objective before choosing a technique."
+        }
       ]
     },
     "th": {
@@ -296,7 +934,46 @@
       "points": [
         "การใช้ความละเอียดตัวเลขต่ำลงลดพื้นที่และแบนด์วิดท์ที่ต้องใช้ แต่อาจกระทบความแม่นยำ",
         "วิธีปรับประสิทธิภาพต้องเลือกตาม latency, throughput, หน่วยความจำ และฮาร์ดแวร์"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Inference มีคอขวดหลายจุด",
+          "body": "การสร้างโทเคนต้องใช้ทั้งน้ำหนักโมเดล activation และสถานะ attention การลดจำนวนคำนวณจะช่วยเมื่อคอขวดอยู่ตรงนั้น แต่บางงานติดการเคลื่อนย้ายข้อมูลหรือวิธีจัดระบบให้บริการมากกว่า"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง ปรับบริการที่ต้องตอบโต้ทันที",
+          "body": "ผู้ช่วยแบบโต้ตอบควรวัดเวลารอโทเคนแรกแยกจากความเร็วโทเคนถัดไป เมื่อลด precision ให้ใช้ prompt และจำนวนผู้ใช้พร้อมกันที่เทียบกันได้ แล้วตรวจทั้งคุณภาพและหน่วยความจำ ไม่ดูแค่ขนาดไฟล์โมเดล"
+        },
+        {
+          "id": "limits",
+          "title": "ปรับตามภาระงานจริง",
+          "body": "การบีบอัด batching และ parallelism แลกทรัพยากรต่างกัน วิธีที่เพิ่ม throughput รวมอาจทำให้ผู้ใช้แต่ละคนรอนานขึ้น จึงควรกำหนดเป้าหมายบริการก่อนเลือกเทคนิค"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "hub",
+      "en": {
+        "nodes": [
+          "Inference objective",
+          "Latency",
+          "Throughput",
+          "Memory use"
+        ],
+        "caption": "Choose an optimization after identifying the service's actual resource bottleneck."
+      },
+      "th": {
+        "nodes": [
+          "เป้าหมาย Inference",
+          "เวลาตอบสนอง",
+          "ปริมาณงานต่อเวลา",
+          "หน่วยความจำ"
+        ],
+        "caption": "ควรเลือกวิธีปรับประสิทธิภาพหลังรู้คอขวดทรัพยากรของบริการจริง"
+      }
     }
   },
   {
@@ -313,6 +990,23 @@
       "points": [
         "The kernel is built from how model outputs change with parameters.",
         "Results in an infinite-width regime should be distinguished from finite-network behavior."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Study how outputs move with parameters",
+          "body": "The neural tangent kernel compares output gradients for different inputs. It describes how a parameter update affecting one example can also influence predictions for another through their gradient alignment."
+        },
+        {
+          "id": "example",
+          "title": "Example: two inputs share an update",
+          "body": "If two examples induce aligned output gradients, an update motivated by one tends to move the other in a related direction. Orthogonal gradients imply a weaker first-order interaction."
+        },
+        {
+          "id": "limits",
+          "title": "Know the approximation regime",
+          "body": "The wide-network limit makes certain training dynamics easier to analyze. Finite networks can learn changing representations, so a fixed-kernel description should not be assumed to capture every practical behavior."
+        }
       ]
     },
     "th": {
@@ -321,7 +1015,51 @@
       "points": [
         "เคอร์เนลสร้างจากความสัมพันธ์ของการเปลี่ยนแปลงเอาต์พุตเมื่อปรับพารามิเตอร์",
         "ข้อสรุปในขีดจำกัดความกว้างอนันต์ต้องแยกจากพฤติกรรมของโครงข่ายขนาดจริง"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "ดูเอาต์พุตเปลี่ยนตามพารามิเตอร์อย่างไร",
+          "body": "Neural tangent kernel เปรียบเทียบ gradient ของเอาต์พุตสำหรับอินพุตต่างกัน ช่วยอธิบายว่าการปรับพารามิเตอร์จากตัวอย่างหนึ่งส่งผลต่อคำทำนายของอีกตัวอย่างผ่านความสอดคล้องของ gradient อย่างไร"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง อินพุตสองตัวรับผลจากการปรับเดียวกัน",
+          "body": "หากตัวอย่างสองตัวให้ gradient ของเอาต์พุตในทิศที่สอดคล้องกัน การปรับจากตัวอย่างหนึ่งมักกระทบอีกตัวในทิศเกี่ยวข้องกัน แต่หาก gradient ตั้งฉากกัน ผลร่วมในระดับประมาณอันดับแรกจะน้อยลง"
+        },
+        {
+          "id": "limits",
+          "title": "เข้าใจเงื่อนไขของการประมาณ",
+          "body": "ขีดจำกัดโครงข่ายกว้างมากช่วยวิเคราะห์พลวัตการฝึกบางส่วนได้ง่ายขึ้น แต่โครงข่ายขนาดจริงอาจเปลี่ยน representation ระหว่างฝึก จึงไม่ควรถือว่าคำอธิบายด้วยเคอร์เนลคงที่ครอบคลุมพฤติกรรมทั้งหมด"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "process",
+      "en": {
+        "nodes": [
+          "Input x",
+          "Output gradient",
+          "Kernel similarity",
+          "Coupled update"
+        ],
+        "caption": "Gradient relationships explain how updating one example can influence another."
+      },
+      "th": {
+        "nodes": [
+          "อินพุต x",
+          "Gradient เอาต์พุต",
+          "ความคล้ายเคอร์เนล",
+          "ผลอัปเดตร่วม"
+        ],
+        "caption": "ความสัมพันธ์ของ gradient อธิบายว่าการอัปเดตจากตัวอย่างหนึ่งกระทบอีกตัวอย่างอย่างไร"
+      }
+    },
+    "formula": {
+      "expression": "Θ(x, x′) = ∇θf(x) · ∇θf(x′)",
+      "en": "A scalar-output tangent kernel compares parameter gradients.",
+      "th": "Tangent kernel สำหรับเอาต์พุตสเกลาร์เปรียบเทียบ gradient ของพารามิเตอร์"
     }
   },
   {
@@ -338,6 +1076,23 @@
       "points": [
         "Visual information must be represented in a form the language component can use.",
         "Joint training and adapting pretrained components have different data and compute needs."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Connect representations across modalities",
+          "body": "A vision encoder converts pixels into features; a language component consumes a representation derived from those features. Training must establish which visual information corresponds to words, questions, or generated responses."
+        },
+        {
+          "id": "example",
+          "title": "Example: answer about a diagram",
+          "body": "When asked which box an arrow reaches, a system needs spatial relationships, not just object names. Test questions about layout separately from image captions that can sound convincing without resolving the diagram."
+        },
+        {
+          "id": "limits",
+          "title": "Alignment does not guarantee grounding",
+          "body": "A language model may fill gaps with familiar associations. Check whether answers change appropriately when relevant image details change, rather than relying solely on fluent descriptions of common scenes."
+        }
       ]
     },
     "th": {
@@ -346,7 +1101,46 @@
       "points": [
         "ข้อมูลภาพต้องถูกแทนในรูปแบบที่ส่วนประมวลผลภาษานำไปใช้ได้",
         "การฝึกร่วมกันกับการปรับโมเดลที่ฝึกไว้แล้วต้องใช้ข้อมูลและ compute ต่างกัน"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "เชื่อม Representation ระหว่างภาพกับภาษา",
+          "body": "ตัวเข้ารหัสภาพแปลงพิกเซลเป็น feature แล้วส่ง representation ต่อให้ส่วนภาษา การฝึกต้องสร้างความสัมพันธ์ว่าข้อมูลภาพส่วนใดสอดคล้องกับคำ คำถาม หรือข้อความที่ต้องสร้าง ไม่ใช่เพียงนำสองโมเดลมาต่อกัน"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง ตอบคำถามจากแผนภาพ",
+          "body": "คำถามว่าลูกศรชี้ไปกล่องไหนต้องใช้ความสัมพันธ์เชิงตำแหน่ง ไม่ใช่แค่รู้ชื่อวัตถุ จึงควรทดสอบการอ่านผังแยกจากการบรรยายภาพ ซึ่งอาจฟังดูดีแต่ไม่ได้เข้าใจความสัมพันธ์ในภาพจริง"
+        },
+        {
+          "id": "limits",
+          "title": "เชื่อมโมเดลได้ยังไม่แปลว่าอ้างอิงภาพถูก",
+          "body": "โมเดลภาษาอาจเติมช่องว่างด้วยความสัมพันธ์ที่คุ้นเคย ลองเปลี่ยนรายละเอียดสำคัญในภาพแล้วดูว่าคำตอบเปลี่ยนตามอย่างเหมาะสมหรือไม่ แทนการวัดเฉพาะความลื่นไหลของคำบรรยายฉากทั่วไป"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "process",
+      "en": {
+        "nodes": [
+          "Image pixels",
+          "Vision features",
+          "Language alignment",
+          "Text answer"
+        ],
+        "caption": "A visual representation must connect to the language task being answered."
+      },
+      "th": {
+        "nodes": [
+          "พิกเซลภาพ",
+          "Feature ภาพ",
+          "เชื่อมกับภาษา",
+          "คำตอบข้อความ"
+        ],
+        "caption": "Representation ของภาพต้องเชื่อมกับข้อมูลที่จำเป็นต่อคำถามภาษา"
+      }
     }
   },
   {
@@ -363,6 +1157,23 @@
       "points": [
         "Useful augmentation preserves the attributes that determine the correct label.",
         "Generated data needs quality checks before it can be treated as useful supervision."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Preserve the signal that defines the label",
+          "body": "Augmentation creates new views of existing examples; generation creates additional samples. Neither helps automatically: the transformation must preserve the task's meaning or supply a correctly updated target."
+        },
+        {
+          "id": "example",
+          "title": "Example: crop an image carefully",
+          "body": "A crop of a labeled bird image may remove the bird entirely. Keep a transformation only if its target remains valid, or update the annotation to reflect the new image."
+        },
+        {
+          "id": "limits",
+          "title": "Quantity can conceal correlated errors",
+          "body": "A generator can reproduce the same omissions across thousands of samples. Inspect diversity and label validity, and compare against an evaluation set that was not generated through the same pipeline."
+        }
       ]
     },
     "th": {
@@ -371,7 +1182,46 @@
       "points": [
         "augmentation ที่ดีต้องรักษาคุณสมบัติซึ่งกำหนดคำตอบที่ถูกต้อง",
         "ข้อมูลที่สร้างขึ้นต้องตรวจคุณภาพก่อนนำมาใช้เป็นตัวอย่างสอนโมเดล"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "รักษาสิ่งที่ทำให้ป้ายกำกับยังถูกต้อง",
+          "body": "Augmentation สร้างมุมมองใหม่จากตัวอย่างเดิม ส่วนการสร้างข้อมูลเพิ่มตัวอย่างใหม่ ทั้งสองอย่างไม่ได้ช่วยเสมอ การแปลงต้องคงความหมายของงานหรือปรับคำตอบเป้าหมายให้ถูกต้องตามข้อมูลที่เปลี่ยน"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง ครอปภาพโดยไม่ทำคำตอบผิด",
+          "body": "เมื่อครอปภาพที่มีป้ายว่าเป็นนก อาจตัดนกออกไปทั้งหมดได้ ต้องตรวจว่าคำตอบเดิมยังถูกต้องก่อนนำภาพไปฝึก หรือแก้ป้ายให้ตรงกับภาพใหม่ ไม่เช่นนั้น augmentation จะเพิ่มข้อมูลผิดแทนความหลากหลาย"
+        },
+        {
+          "id": "limits",
+          "title": "จำนวนมากอาจซ่อนข้อผิดพลาดแบบเดียวกัน",
+          "body": "ตัวสร้างข้อมูลอาจทำข้อผิดพลาดเดิมซ้ำในตัวอย่างนับพัน ต้องตรวจความหลากหลายและความถูกต้องของป้าย แล้วประเมินกับชุดที่ไม่ได้มาจากกระบวนการสร้างเดียวกัน เพื่อไม่ให้ข้อผิดพลาดร่วมถูกมองข้าม"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "process",
+      "en": {
+        "nodes": [
+          "Existing example",
+          "Transformation",
+          "Check target",
+          "Training sample"
+        ],
+        "caption": "A transformed example is useful only when its target remains valid."
+      },
+      "th": {
+        "nodes": [
+          "ตัวอย่างเดิม",
+          "แปลงข้อมูล",
+          "ตรวจคำตอบ",
+          "ตัวอย่างสำหรับฝึก"
+        ],
+        "caption": "ตัวอย่างที่แปลงแล้วมีประโยชน์เมื่อคำตอบเป้าหมายยังถูกต้องกับข้อมูลใหม่"
+      }
     }
   },
   {
@@ -388,6 +1238,23 @@
       "points": [
         "Uncertainty is one selection signal, but diversity and batch composition also matter.",
         "The selection loop alternates between labeling chosen examples and updating the model."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Spend labels where they add information",
+          "body": "Active learning scores unlabeled candidates, selects a subset, obtains labels, and retrains. Selection can target uncertainty, coverage, or disagreement, depending on which examples the current model most needs."
+        },
+        {
+          "id": "example",
+          "title": "Example: avoid buying duplicates",
+          "body": "Suppose the most uncertain candidates are nearly identical screenshots. Labeling all of them may add little coverage. Selecting uncertain examples from several visual groups can use the same budget more broadly."
+        },
+        {
+          "id": "limits",
+          "title": "Selection changes the dataset",
+          "body": "Actively selected data is not necessarily representative of deployment traffic. Keep evaluation sampling independent, and account for labeling cost when comparing strategies that request different kinds of examples."
+        }
       ]
     },
     "th": {
@@ -396,7 +1263,46 @@
       "points": [
         "ความไม่แน่ใจของโมเดลเป็นเกณฑ์หนึ่ง แต่ความหลากหลายของชุดข้อมูลก็สำคัญ",
         "กระบวนการสลับระหว่างเลือกข้อมูล ติดป้าย และปรับโมเดลจากข้อมูลที่เพิ่มขึ้น"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "ใช้งบติดป้ายกับข้อมูลที่ช่วยเรียนรู้",
+          "body": "Active learning ให้คะแนนข้อมูลที่ยังไม่มีป้าย เลือกบางส่วนให้คนตอบ แล้วนำกลับไปฝึก การเลือกอาจอาศัยความไม่มั่นใจ ความครอบคลุม หรือความเห็นต่าง ขึ้นอยู่กับว่าตอนนั้นโมเดลต้องเรียนรู้จากตัวอย่างแบบใด"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง ไม่ใช้งบกับข้อมูลซ้ำกันหมด",
+          "body": "สมมติตัวอย่างที่โมเดลไม่แน่ใจที่สุดเป็นภาพหน้าจอที่แทบเหมือนกัน การติดป้ายทั้งหมดอาจเพิ่มความรู้น้อย ลองเลือกตัวอย่างที่ยังไม่แน่ใจจากหลายกลุ่มภาพ เพื่อใช้งบเดิมให้ครอบคลุมมากขึ้น"
+        },
+        {
+          "id": "limits",
+          "title": "การเลือกเปลี่ยนการกระจายของข้อมูล",
+          "body": "ข้อมูลที่เลือกเชิงรุกไม่จำเป็นต้องแทนการใช้งานจริง ควรสุ่มชุดประเมินอย่างอิสระ และนับต้นทุนติดป้ายด้วยเมื่อเปรียบเทียบกลยุทธ์ที่ขอข้อมูลคนละประเภท เพราะเวลาที่คนใช้ตอบอาจต่างกัน"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "loop",
+      "en": {
+        "nodes": [
+          "Score candidates",
+          "Select diverse set",
+          "Obtain labels",
+          "Update model"
+        ],
+        "caption": "Selection, human labeling, and model updates form an active-learning cycle."
+      },
+      "th": {
+        "nodes": [
+          "ให้คะแนนข้อมูล",
+          "เลือกชุดหลากหลาย",
+          "ติดป้ายกำกับ",
+          "ปรับโมเดล"
+        ],
+        "caption": "การเลือกข้อมูล ให้มนุษย์ติดป้าย และปรับโมเดลเชื่อมกันเป็นวงจร active learning"
+      }
     }
   },
   {
@@ -413,6 +1319,23 @@
       "points": [
         "Unlabeled data contributes through assumptions about model consistency or data structure.",
         "Confidence thresholds and training schedules affect the influence of predicted labels."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Unlabeled examples need an assumption",
+          "body": "Consistency training asks related views to yield compatible predictions. Pseudo-labeling instead treats confident predictions as temporary targets. Both use structure inferred from the unlabeled data rather than receiving fresh human supervision."
+        },
+        {
+          "id": "example",
+          "title": "Example: two views of one object",
+          "body": "An image classifier sees a lightly altered image and a stronger augmentation. A consistency objective encourages agreement only when both views still preserve the object's class, making augmentation design part of the assumption."
+        },
+        {
+          "id": "limits",
+          "title": "A confident error can reinforce itself",
+          "body": "Pseudo-labels can propagate early mistakes. Confidence thresholds, unlabeled-loss weighting, and clean labeled examples help control their influence, but do not turn predicted targets into verified truth."
+        }
       ]
     },
     "th": {
@@ -421,7 +1344,46 @@
       "points": [
         "ข้อมูลไร้ป้ายช่วยฝึกได้ผ่านข้อสมมติเกี่ยวกับความสอดคล้องของโมเดลหรือโครงสร้างข้อมูล",
         "เกณฑ์ความมั่นใจและลำดับการฝึกมีผลต่ออิทธิพลของป้ายที่โมเดลสร้างเอง"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "ข้อมูลไม่มีคำตอบต้องอาศัยข้อสมมติ",
+          "body": "Consistency training ให้มุมมองที่สัมพันธ์กันทำนายสอดคล้องกัน ส่วน pseudo-labeling ใช้คำทำนายที่มั่นใจเป็นเป้าหมายชั่วคราว ทั้งคู่ใช้โครงสร้างที่อนุมานจากข้อมูลไร้ป้าย ไม่ได้มีคำตอบใหม่จากมนุษย์มารับรอง"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง มองวัตถุเดียวกันสองแบบ",
+          "body": "โมเดลอาจเห็นภาพที่เปลี่ยนเล็กน้อยกับภาพที่ทำ augmentation มากกว่า แล้วถูกฝึกให้ตอบตรงกัน เงื่อนไขสำคัญคือทั้งสองภาพต้องยังคงประเภทวัตถุเดิม การเลือกวิธีแปลงภาพจึงเป็นส่วนหนึ่งของข้อสมมติ"
+        },
+        {
+          "id": "limits",
+          "title": "คำตอบผิดที่มั่นใจอาจถูกตอกย้ำ",
+          "body": "Pseudo-label อาจขยายความผิดพลาดช่วงต้น เกณฑ์ความมั่นใจ น้ำหนัก loss ของข้อมูลไร้ป้าย และตัวอย่างที่ติดป้ายถูกช่วยควบคุมอิทธิพลได้ แต่ไม่ได้ทำให้คำตอบที่โมเดลเดากลายเป็นข้อเท็จจริงที่ตรวจแล้ว"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "compare",
+      "en": {
+        "nodes": [
+          "Labeled examples",
+          "Supervised loss",
+          "Unlabeled views",
+          "Consistency loss"
+        ],
+        "caption": "Labeled and unlabeled examples contribute through different training signals."
+      },
+      "th": {
+        "nodes": [
+          "ข้อมูลมีป้าย",
+          "Supervised loss",
+          "มุมมองไร้ป้าย",
+          "Consistency loss"
+        ],
+        "caption": "ข้อมูลมีป้ายกับไม่มีป้ายส่งสัญญาณการฝึกผ่านเป้าหมายต่างกัน"
+      }
     }
   },
   {
@@ -438,6 +1400,23 @@
       "points": [
         "Parallelism strategies split different parts of the training workload.",
         "Communication and idle pipeline time can limit the gains from adding GPUs."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Split the right part of the workload",
+          "body": "Data parallelism replicates a model across different batches; tensor parallelism splits operations; pipeline parallelism splits layers. They solve different memory and scheduling problems and can be combined when their communication costs are acceptable."
+        },
+        {
+          "id": "example",
+          "title": "Example: a model does not fit",
+          "body": "Replicating an oversized model does not solve its per-device memory problem. Splitting parameters or operations across devices may help, but requires exchanging intermediate results during the training step."
+        },
+        {
+          "id": "limits",
+          "title": "More devices can wait more",
+          "body": "Synchronization, network bandwidth, and pipeline bubbles can leave expensive hardware idle. Measure useful computation relative to communication and waiting before interpreting device count as a direct multiplier of training speed."
+        }
       ]
     },
     "th": {
@@ -446,7 +1425,46 @@
       "points": [
         "parallelism แต่ละแบบแบ่งภาระการฝึกคนละส่วน",
         "เวลาโอนข้อมูลและช่วงที่ pipeline รออาจจำกัดประโยชน์จากการเพิ่ม GPU"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "แบ่งส่วนของงานให้ตรงข้อจำกัด",
+          "body": "Data parallelism ทำสำเนาโมเดลแล้วแบ่ง batch ส่วน tensor parallelism แบ่งการคำนวณ และ pipeline parallelism แบ่งชั้นโมเดล แต่ละแบบแก้เรื่องหน่วยความจำและการจัดงานต่างกัน และนำมาผสมได้หากรับต้นทุนสื่อสารไหว"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง โมเดลใหญ่เกิน GPU ตัวเดียว",
+          "body": "การทำสำเนาโมเดลที่ใหญ่เกินหน่วยความจำไม่ได้ช่วยให้มันพอดีกับ GPU แต่ละตัว ต้องพิจารณาแบ่งพารามิเตอร์หรือการคำนวณ แล้วรับต้นทุนแลกข้อมูลระหว่างอุปกรณ์ในขั้นฝึกด้วย"
+        },
+        {
+          "id": "limits",
+          "title": "เพิ่มอุปกรณ์แล้วอาจเพิ่มเวลารอ",
+          "body": "การซิงก์ แบนด์วิดท์เครือข่าย และช่องว่างใน pipeline อาจทำให้ฮาร์ดแวร์รอ ควรวัดเวลาคำนวณที่มีประโยชน์เทียบกับเวลาโอนข้อมูลและรอ ก่อนคาดว่าจำนวน GPU ที่เพิ่มจะทำให้เร็วขึ้นตามสัดส่วน"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "hub",
+      "en": {
+        "nodes": [
+          "Distributed training",
+          "Split batches",
+          "Split operations",
+          "Split layers"
+        ],
+        "caption": "Data, tensor, and pipeline parallelism divide different parts of the workload."
+      },
+      "th": {
+        "nodes": [
+          "การฝึกหลายอุปกรณ์",
+          "แบ่ง Batch",
+          "แบ่งการคำนวณ",
+          "แบ่งชั้นโมเดล"
+        ],
+        "caption": "Data, tensor และ pipeline parallelism แบ่งภาระงานฝึกคนละส่วน"
+      }
     }
   },
   {
@@ -463,6 +1481,23 @@
       "points": [
         "Training a denoiser and choosing a sampling procedure are related but distinct design choices.",
         "Guidance and latent-space modeling change how generation is controlled and computed."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Learn to remove noise, step by step",
+          "body": "The forward process gradually corrupts training examples. A learned reverse process predicts information needed to undo that corruption. Sampling starts from noise and repeatedly applies denoising updates to form a new example."
+        },
+        {
+          "id": "example",
+          "title": "Example: restore an imagined shape",
+          "body": "Think of a simple silhouette becoming less visible as noise is added. The training task is not memorizing one clean picture; it learns denoising behavior across examples and noise levels."
+        },
+        {
+          "id": "limits",
+          "title": "Sampling controls cost and behavior",
+          "body": "The number of updates, noise schedule, and guidance strength influence generation. Faster sampling can be valuable, but quality should be checked under the same conditions rather than inferred from step count alone."
+        }
       ]
     },
     "th": {
@@ -471,7 +1506,51 @@
       "points": [
         "การฝึกตัวกำจัด noise กับการเลือกวิธี sampling เป็นการตัดสินใจที่เกี่ยวข้องแต่ไม่ใช่เรื่องเดียวกัน",
         "guidance และการทำงานใน latent space เปลี่ยนทั้งวิธีควบคุมผลลัพธ์และต้นทุนคำนวณ"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "เรียนรู้การลด Noise ทีละขั้น",
+          "body": "กระบวนการเดินหน้าค่อย ๆ เติม noise ลงในข้อมูลฝึก ส่วนกระบวนการย้อนกลับเรียนรู้ข้อมูลที่ใช้แก้ความเสียหายนั้น ตอนสร้างตัวอย่างใหม่จะเริ่มจาก noise แล้วอัปเดตลด noise หลายขั้นจนได้ข้อมูลที่มีโครงสร้าง"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง สร้างรูปทรงขึ้นจาก Noise",
+          "body": "นึกถึงเงารูปทรงง่าย ๆ ที่ค่อย ๆ มองไม่ออกเมื่อเติม noise งานฝึกไม่ใช่จำภาพสะอาดภาพเดียว แต่เรียนรู้วิธีลด noise จากหลายตัวอย่างและหลายระดับความรบกวน เพื่อนำไปสร้างตัวอย่างใหม่"
+        },
+        {
+          "id": "limits",
+          "title": "วิธี Sampling กำหนดต้นทุนและพฤติกรรม",
+          "body": "จำนวนขั้น ตาราง noise และความแรง guidance มีผลต่อการสร้างข้อมูล การลดขั้นช่วยเพิ่มความเร็วได้ แต่ต้องเปรียบเทียบคุณภาพภายใต้เงื่อนไขเดียวกัน ไม่ตัดสินจากจำนวนขั้นที่ลดลงเพียงอย่างเดียว"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "diffusion",
+      "en": {
+        "nodes": [
+          "Clean data",
+          "Add noise → noisy",
+          "Initial noise",
+          "Denoise → sample"
+        ],
+        "caption": "Training observes corruption; generation follows a learned denoising direction."
+      },
+      "th": {
+        "nodes": [
+          "ข้อมูลสะอาด",
+          "เติม Noise",
+          "เริ่มจาก Noise",
+          "ลด Noise เป็นข้อมูล"
+        ],
+        "caption": "ตอนฝึกเห็นกระบวนการเติม noise ส่วนตอนสร้างใช้ทิศทางลด noise ที่เรียนรู้"
+      }
+    },
+    "formula": {
+      "expression": "xₜ = √ᾱₜ x₀ + √(1 − ᾱₜ) ε",
+      "en": "A noisy observation combines a clean sample with Gaussian noise.",
+      "th": "ข้อมูลที่มี noise เป็นผลรวมถ่วงน้ำหนักของตัวอย่างสะอาดกับ Gaussian noise"
     }
   },
   {
@@ -488,6 +1567,23 @@
       "points": [
         "Positive-pair construction and augmentation define which similarities the model learns.",
         "Negative sampling, batch design, and related non-contrastive methods affect representation quality."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Choose which differences should disappear",
+          "body": "A contrastive objective brings positive pairs together in representation space and separates other pairs. The choice of positives defines invariances, such as treating two crops of one image as related."
+        },
+        {
+          "id": "example",
+          "title": "Example: compare views, not identities",
+          "body": "Two views of a product may be positives for product identity, but not for detecting a scratch visible in only one view. The representation objective must match the downstream distinction."
+        },
+        {
+          "id": "limits",
+          "title": "Negatives can be misleading",
+          "body": "A sampled negative may share the semantic class of the anchor. Consider such false negatives, batch composition, and augmentation strength when interpreting improvements in the training objective."
+        }
       ]
     },
     "th": {
@@ -496,7 +1592,46 @@
       "points": [
         "วิธีสร้างคู่บวกและ augmentation กำหนดว่าโมเดลจะเรียนรู้ความเหมือนแบบใด",
         "การเลือกตัวอย่างลบ การจัด batch และวิธีที่ไม่ใช้คู่ลบมีผลต่อคุณภาพ representation"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "เลือกว่าความต่างแบบใดควรถูกมองข้าม",
+          "body": "เป้าหมายแบบ contrastive ดึงคู่บวกให้ใกล้กันในพื้นที่ representation และแยกคู่อื่นออก การกำหนดคู่บวกจึงบอกโมเดลว่าความต่างแบบใดควรถูกมองข้าม เช่น การครอปภาพเดียวกันสองแบบ"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง เลือกคู่ที่ตรงกับสิ่งอยากเรียนรู้",
+          "body": "ภาพสินค้าสองมุมอาจเป็นคู่บวกสำหรับจำว่าสินค้าชิ้นเดียวกัน แต่ไม่เหมาะกับงานหารอยขีดที่เห็นเพียงมุมเดียว เป้าหมาย representation จึงต้องสอดคล้องกับความแตกต่างที่งานปลายทางต้องแยกให้ออก"
+        },
+        {
+          "id": "limits",
+          "title": "คู่ลบอาจเป็นสิ่งที่คล้ายกันจริง",
+          "body": "ตัวอย่างที่สุ่มเป็นคู่ลบอาจอยู่ในประเภทความหมายเดียวกับตัวหลัก ต้องพิจารณา false negative การจัด batch และความแรงของ augmentation เมื่อเห็นค่าเป้าหมายฝึกดีขึ้น เพราะผลนั้นอาจไม่ตรงกับความหมายที่ต้องการ"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "embedding",
+      "en": {
+        "nodes": [
+          "Anchor + positive",
+          "Bring closer",
+          "Anchor + negative",
+          "Push apart"
+        ],
+        "caption": "Pair construction defines which similarities a contrastive representation should preserve."
+      },
+      "th": {
+        "nodes": [
+          "ตัวหลักและคู่บวก",
+          "ดึงเข้าใกล้",
+          "ตัวหลักและคู่ลบ",
+          "ผลักออกห่าง"
+        ],
+        "caption": "วิธีสร้างคู่กำหนดว่า representation แบบ contrastive ควรรักษาความเหมือนแบบใด"
+      }
     }
   },
   {
@@ -513,6 +1648,23 @@
       "points": [
         "Toxicity measures depend on definitions and the data used to build detectors.",
         "Reducing harmful output requires checking effects on ordinary language-model behavior as well."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Detection and generation are different tasks",
+          "body": "A toxicity detector assigns a score under a particular definition; a generator produces text in context. A mitigation strategy may filter data, change training, or intervene during decoding, each with different effects."
+        },
+        {
+          "id": "example",
+          "title": "Example: quotation needs context",
+          "body": "An educational explanation quoting offensive language differs from directing abuse at a person. Evaluate both contexts so a mitigation does not equate the presence of a word with every harmful use."
+        },
+        {
+          "id": "limits",
+          "title": "Track both harm and usefulness",
+          "body": "A lower detector score can hide reduced coverage or avoidance of benign topics. Inspect representative examples and subgroup behavior, alongside numerical metrics, before judging a mitigation successful."
+        }
       ]
     },
     "th": {
@@ -521,7 +1673,46 @@
       "points": [
         "ตัววัด toxicity ขึ้นอยู่กับนิยามและข้อมูลที่ใช้สร้างตัวตรวจจับ",
         "การลดข้อความที่เป็นอันตรายต้องตรวจผลกระทบต่อการใช้งานภาษาทั่วไปด้วย"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "การตรวจพบกับการสร้างข้อความเป็นคนละงาน",
+          "body": "ตัวตรวจ toxicity ให้คะแนนตามนิยามหนึ่ง ส่วนตัวสร้างข้อความทำงานตามบริบท การลดปัญหาอาจทำผ่านการกรองข้อมูล ปรับการฝึก หรือควบคุมตอน decoding ซึ่งส่งผลต่อระบบต่างกัน"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง ข้อความอ้างอิงต้องดูบริบท",
+          "body": "การอธิบายเชิงการศึกษาที่อ้างถ้อยคำไม่เหมาะสมต่างจากการใช้ถ้อยคำนั้นทำร้ายคน ควรทดสอบทั้งสองบริบท เพื่อไม่ให้ระบบเหมารวมว่าการพบคำหนึ่งคำเท่ากับเกิดอันตรายทุกกรณี"
+        },
+        {
+          "id": "limits",
+          "title": "ดูทั้งการลดอันตรายและประโยชน์ใช้งาน",
+          "body": "คะแนนจากตัวตรวจที่ลดลงอาจมาพร้อมคำตอบไม่ครบหรือหลีกเลี่ยงหัวข้อปกติ ควรอ่านตัวอย่างที่เป็นตัวแทนและดูพฤติกรรมในกลุ่มย่อยร่วมกับตัวเลข ก่อนสรุปว่าวิธีลดปัญหาประสบความสำเร็จ"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "hub",
+      "en": {
+        "nodes": [
+          "Toxicity mitigation",
+          "Training data",
+          "Learning objective",
+          "Generation control"
+        ],
+        "caption": "Mitigations can intervene before, during, or after the model's training process."
+      },
+      "th": {
+        "nodes": [
+          "การลด Toxicity",
+          "ข้อมูลฝึก",
+          "เป้าหมายเรียนรู้",
+          "ควบคุมการสร้าง"
+        ],
+        "caption": "การลดปัญหาแทรกได้ทั้งที่ข้อมูล ระหว่างการฝึก และระหว่างสร้างข้อความ"
+      }
     }
   },
   {
@@ -538,6 +1729,23 @@
       "points": [
         "Control can be introduced at different stages of the generation pipeline.",
         "Stronger control must be assessed alongside fluency and preservation of the intended content."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Control can enter at several stages",
+          "body": "Instructions shape context, fine-tuning changes model behavior, and decoding controls token selection. These methods can target similar attributes but differ in required data, computation, and precision of control."
+        },
+        {
+          "id": "example",
+          "title": "Example: shorten a product description",
+          "body": "Suppose a description must be concise yet preserve dimensions and material. Check the requested style separately from required facts, because a shorter response can satisfy one criterion while violating the other."
+        },
+        {
+          "id": "limits",
+          "title": "Attributes can conflict",
+          "body": "Stricter constraints reduce the set of acceptable continuations. Evaluate whether the chosen control preserves meaning and fluency, and identify which requirement should take priority when they cannot all be satisfied."
+        }
       ]
     },
     "th": {
@@ -546,7 +1754,46 @@
       "points": [
         "การควบคุมแทรกได้หลายจุดตั้งแต่อินพุตจนถึงการสร้างคำตอบ",
         "ควรวัดความสามารถในการควบคุมร่วมกับความลื่นไหลและการรักษาเนื้อหาที่ต้องการ"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "ควบคุมได้หลายจุดของกระบวนการ",
+          "body": "คำสั่งกำหนดบริบท fine-tuning เปลี่ยนพฤติกรรมโมเดล ส่วน decoding ควบคุมการเลือกโทเคน วิธีเหล่านี้อาจมุ่งคุณสมบัติคล้ายกัน แต่ใช้ข้อมูล compute และให้ความแม่นยำในการควบคุมต่างกัน"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง ย่อคำอธิบายสินค้าโดยไม่ทำข้อมูลหาย",
+          "body": "สมมติคำอธิบายสินค้าต้องสั้นแต่ยังมีขนาดและวัสดุครบ ควรตรวจสไตล์แยกจากข้อเท็จจริงที่จำเป็น เพราะข้อความสั้นอาจผ่านเกณฑ์ด้านรูปแบบแต่ทำข้อมูลสำคัญหายไป"
+        },
+        {
+          "id": "limits",
+          "title": "คุณสมบัติที่ต้องการอาจขัดกัน",
+          "body": "ข้อกำหนดที่เข้มขึ้นทำให้มีข้อความที่ยอมรับได้น้อยลง ต้องตรวจว่าการควบคุมยังรักษาความหมายและความเป็นธรรมชาติ แล้วกำหนดลำดับความสำคัญเมื่อเงื่อนไขทั้งหมดไม่สามารถทำได้พร้อมกัน"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "process",
+      "en": {
+        "nodes": [
+          "Desired attribute",
+          "Choose control",
+          "Generate text",
+          "Check facts + style"
+        ],
+        "caption": "Controlling style does not remove the need to verify preserved content."
+      },
+      "th": {
+        "nodes": [
+          "คุณสมบัติที่ต้องการ",
+          "เลือกวิธีควบคุม",
+          "สร้างข้อความ",
+          "ตรวจข้อมูลและสไตล์"
+        ],
+        "caption": "การควบคุมสไตล์ยังต้องตรวจว่าเนื้อหาที่จำเป็นไม่ได้หายหรือเปลี่ยนไป"
+      }
     }
   },
   {
@@ -563,6 +1810,23 @@
       "points": [
         "Retrieval determines which evidence is available to the answering component.",
         "Open-book and closed-book systems store and access knowledge differently."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Separate finding evidence from answering",
+          "body": "A retriever selects candidate passages; a reader or generator uses them to answer. Failure can occur because the evidence never arrived or because the answering component misread otherwise relevant evidence."
+        },
+        {
+          "id": "example",
+          "title": "Example: find a policy's effective date",
+          "body": "A question about a policy date should retrieve the relevant revision, not merely a page containing the policy's name. Verify that the answer points to the passage supporting that specific date."
+        },
+        {
+          "id": "limits",
+          "title": "Knowledge must be maintainable",
+          "body": "Parametric knowledge and searchable documents update differently. For changing facts, make document revisions and evidence provenance visible so users can distinguish a current answer from a stale remembered association."
+        }
       ]
     },
     "th": {
@@ -571,7 +1835,46 @@
       "points": [
         "คุณภาพการค้นคืนกำหนดว่าตัวตอบคำถามจะเห็นหลักฐานอะไร",
         "ระบบเปิดเอกสารกับระบบอาศัยความจำในโมเดลเก็บและเข้าถึงความรู้ต่างกัน"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "แยกการหาหลักฐานออกจากการตอบ",
+          "body": "Retriever คัดข้อความที่อาจเกี่ยวข้อง ส่วน reader หรือ generator ใช้ข้อความเหล่านั้นตอบ ปัญหาอาจเกิดเพราะหลักฐานไม่ถูกค้นมาหรือเพราะตัวตอบอ่านหลักฐานที่ถูกต้องผิด ต้องแยกสองส่วนนี้เมื่อตรวจระบบ"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง ค้นวันที่นโยบายเริ่มมีผล",
+          "body": "คำถามเรื่องวันที่นโยบายเริ่มใช้ควรค้นได้รุ่นเอกสารที่เกี่ยวข้อง ไม่ใช่แค่หน้าเว็บที่มีชื่อนโยบาย แล้วตรวจว่าคำตอบชี้ไปยังข้อความที่รองรับวันที่นั้นจริง เพื่อแยกการค้นเจอหัวข้อออกจากการได้หลักฐาน"
+        },
+        {
+          "id": "limits",
+          "title": "ความรู้ต้องปรับปรุงตามเวลาได้",
+          "body": "ความรู้ในพารามิเตอร์กับเอกสารค้นได้มีวิธีอัปเดตต่างกัน สำหรับข้อเท็จจริงที่เปลี่ยนตามเวลา ควรแสดงรุ่นเอกสารและที่มาหลักฐาน เพื่อให้แยกคำตอบปัจจุบันออกจากสิ่งที่โมเดลจำมาแต่เดิมได้"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "process",
+      "en": {
+        "nodes": [
+          "Question",
+          "Retrieve evidence",
+          "Read or generate",
+          "Supported answer"
+        ],
+        "caption": "Retrieval and answering have separate failure modes and should be checked separately."
+      },
+      "th": {
+        "nodes": [
+          "คำถาม",
+          "ค้นหลักฐาน",
+          "อ่านหรือสร้างคำตอบ",
+          "คำตอบมีหลักฐาน"
+        ],
+        "caption": "การค้นคืนกับการตอบมีจุดผิดพลาดต่างกัน ควรตรวจแยกเป็นสองส่วน"
+      }
     }
   },
   {
@@ -588,6 +1891,23 @@
       "points": [
         "Searching efficiently requires avoiding full training of every candidate.",
         "Weight sharing and performance estimation reduce cost but influence the comparison."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Search has three independent choices",
+          "body": "A search space defines possible networks, an algorithm proposes candidates, and an estimator scores them. Better search cannot recover a useful architecture that was excluded from the space in the first place."
+        },
+        {
+          "id": "example",
+          "title": "Example: optimize for a device budget",
+          "body": "For an on-device classifier, score candidates using measured latency as well as accuracy. Two architectures with similar operation counts can behave differently on the target hardware and runtime."
+        },
+        {
+          "id": "limits",
+          "title": "Cheap estimates can change rankings",
+          "body": "Short training runs and shared weights reduce search cost but may not preserve final performance order. Re-evaluate selected architectures under a comparable full-training protocol before claiming a winner."
+        }
       ]
     },
     "th": {
@@ -596,7 +1916,46 @@
       "points": [
         "การค้นหาอย่างมีประสิทธิภาพต้องลดการฝึกผู้สมัครทุกแบบจนจบ",
         "การแชร์น้ำหนักและประมาณประสิทธิภาพลดต้นทุน แต่มีผลต่อความน่าเชื่อถือของการเปรียบเทียบ"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "การค้นหามีสามการตัดสินใจสำคัญ",
+          "body": "Search space กำหนดโครงข่ายที่เป็นไปได้ อัลกอริทึมเสนอผู้สมัคร และตัวประเมินให้คะแนน การค้นหาที่เก่งขึ้นไม่ช่วยหาสถาปัตยกรรมที่ดีหากแบบนั้นไม่เคยอยู่ในพื้นที่ที่อนุญาตให้ค้นตั้งแต่แรก"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง ค้นหาโมเดลสำหรับอุปกรณ์จำกัด",
+          "body": "หากสร้างตัวจำแนกบนอุปกรณ์ปลายทาง ควรให้คะแนนจาก latency ที่วัดจริงร่วมกับความแม่นยำ สถาปัตยกรรมที่มีจำนวน operation ใกล้กันอาจรันต่างกันมากบนฮาร์ดแวร์และ runtime เป้าหมาย"
+        },
+        {
+          "id": "limits",
+          "title": "การประมาณราคาถูกอาจเรียงอันดับผิด",
+          "body": "การฝึกสั้นและแชร์น้ำหนักลดต้นทุนค้นหา แต่อาจไม่รักษาลำดับคุณภาพหลังฝึกเต็ม ควรนำผู้สมัครที่เลือกมาฝึกและประเมินภายใต้กระบวนการที่เทียบกันได้ ก่อนประกาศว่าแบบใดดีที่สุด"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "loop",
+      "en": {
+        "nodes": [
+          "Search space",
+          "Propose candidate",
+          "Estimate quality",
+          "Update search"
+        ],
+        "caption": "The search loop is constrained by which architectures and objectives are allowed."
+      },
+      "th": {
+        "nodes": [
+          "พื้นที่ค้นหา",
+          "เสนอผู้สมัคร",
+          "ประมาณคุณภาพ",
+          "ปรับการค้นหา"
+        ],
+        "caption": "วงจรค้นหาถูกจำกัดด้วยสถาปัตยกรรมและเป้าหมายที่อนุญาตให้เลือก"
+      }
     }
   },
   {
@@ -613,6 +1972,23 @@
       "points": [
         "Sparse external rewards make purposeful exploration especially important.",
         "Novelty and prediction error can guide exploration, but are imperfect signals."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Exploration seeks useful uncertainty",
+          "body": "Random actions can expose new states, but purposeful exploration uses signals such as novelty or model disagreement. These signals guide where to collect experience beyond immediately rewarding behavior."
+        },
+        {
+          "id": "example",
+          "title": "Example: a maze with a distant reward",
+          "body": "An agent revisiting one safe corridor may never discover a door farther away. A novelty bonus can encourage unfamiliar routes, but should eventually yield to the actual goal once informative exploration has occurred."
+        },
+        {
+          "id": "limits",
+          "title": "Unpredictable does not mean learnable",
+          "body": "A source of random observations can remain surprising forever. An exploration bonus based only on prediction error may waste effort there instead of rewarding discoveries that improve task-relevant understanding."
+        }
       ]
     },
     "th": {
@@ -621,7 +1997,46 @@
       "points": [
         "เมื่อรางวัลจากภายนอกเกิดน้อย การสำรวจอย่างมีทิศทางยิ่งสำคัญ",
         "ความแปลกใหม่และความผิดพลาดในการทำนายช่วยนำทางได้ แต่ไม่ได้บ่งบอกประโยชน์เสมอไป"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "การสำรวจควรหาสิ่งที่ยังไม่รู้และมีประโยชน์",
+          "body": "การสุ่มการกระทำช่วยพบ state ใหม่ได้ แต่การสำรวจอย่างมีทิศทางอาศัยสัญญาณอย่างความแปลกใหม่หรือความเห็นต่างของโมเดล เพื่อเลือกเก็บประสบการณ์นอกเส้นทางที่ให้รางวัลทันที"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง เขาวงกตที่รางวัลอยู่ไกล",
+          "body": "เอเจนต์ที่วนอยู่ทางเดินปลอดภัยอาจไม่พบประตูที่อยู่ไกล รางวัลจากความแปลกใหม่ช่วยชวนลองทางอื่นได้ แต่หลังสำรวจจนได้ข้อมูลแล้วก็ควรกลับไปให้ความสำคัญกับเป้าหมายจริง"
+        },
+        {
+          "id": "limits",
+          "title": "สิ่งที่คาดเดาไม่ได้อาจเรียนรู้ไม่ได้ด้วย",
+          "body": "ข้อมูลที่เกิดแบบสุ่มอาจทำให้ประหลาดใจได้ตลอด หากให้โบนัสจากความผิดพลาดในการทำนายอย่างเดียว เอเจนต์อาจเสียเวลาอยู่ตรงนั้น แทนการค้นพบสิ่งที่ช่วยเข้าใจงานได้ดีขึ้น"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "loop",
+      "en": {
+        "nodes": [
+          "Choose action",
+          "Visit state",
+          "Measure novelty",
+          "Update behavior"
+        ],
+        "caption": "Novelty can encourage exploration, but must eventually support the real task."
+      },
+      "th": {
+        "nodes": [
+          "เลือกการกระทำ",
+          "พบ State",
+          "วัดความแปลกใหม่",
+          "ปรับพฤติกรรม"
+        ],
+        "caption": "ความแปลกใหม่ช่วยส่งเสริมการสำรวจ แต่ท้ายที่สุดต้องช่วยงานเป้าหมายจริง"
+      }
     }
   },
   {
@@ -638,6 +2053,23 @@
       "points": [
         "Transformer variants target different bottlenecks rather than one universal improvement.",
         "Use the 2023 Version 2.0 as the main follow-up reading."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Understand the original design first",
+          "body": "Transformer extensions are easier to compare after identifying what the base architecture does: exchange information through attention, transform representations, and preserve position-related information for a sequence."
+        },
+        {
+          "id": "example",
+          "title": "Example: trace one long-range dependency",
+          "body": "Pick two related tokens far apart in a document. Ask how a proposed architecture lets information travel between them: directly, through intermediate positions, or through a compressed memory representation."
+        },
+        {
+          "id": "limits",
+          "title": "Read historical comparisons in context",
+          "body": "This older survey is useful for tracing ideas, but its model landscape is historical. Use the expanded 2023 article when seeking the author's later organization and broader coverage of the same family."
+        }
       ]
     },
     "th": {
@@ -646,7 +2078,46 @@
       "points": [
         "Transformer แต่ละแบบแก้ข้อจำกัดต่างกัน ไม่มีการปรับแบบเดียวที่ดีที่สุดทุกงาน",
         "ควรอ่านฉบับ 2.0 ปี 2023 ต่อเพื่อดูภาพรวมที่ขยายและปรับปรุงแล้ว"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "เข้าใจโครงสร้างเดิมก่อนดูส่วนที่เปลี่ยน",
+          "body": "การเปรียบเทียบส่วนขยาย Transformer จะง่ายขึ้นเมื่อเข้าใจโครงสร้างพื้นฐานก่อนว่าใช้ attention แลกข้อมูล แปลง representation และรักษาข้อมูลตำแหน่งในลำดับ จากนั้นจึงดูว่าแต่ละแบบเปลี่ยนส่วนใด"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง ไล่ความสัมพันธ์ที่อยู่ห่างกัน",
+          "body": "เลือกโทเคนสองตัวที่เกี่ยวข้องกันแต่อยู่ห่างกัน แล้วไล่ว่าสถาปัตยกรรมที่เสนอยอมให้ข้อมูลเดินทางระหว่างกันอย่างไร อาจเชื่อมตรง ผ่านตำแหน่งกลาง หรือผ่านความจำที่บีบอัดไว้ วิธีนี้ช่วยเห็นข้อแลกเปลี่ยนชัดขึ้น"
+        },
+        {
+          "id": "limits",
+          "title": "อ่านการเปรียบเทียบตามบริบทของยุค",
+          "body": "บทสำรวจรุ่นเก่ามีประโยชน์ต่อการตามวิวัฒนาการแนวคิด แต่รายชื่อโมเดลสะท้อนช่วงเวลาที่เขียน หากต้องการการจัดหมวดและขอบเขตที่ขยายขึ้น ควรอ่านฉบับปี 2023 ต่อด้วย"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "process",
+      "en": {
+        "nodes": [
+          "Distant token",
+          "Information path",
+          "Attention or memory",
+          "Related token"
+        ],
+        "caption": "Trace how information travels before comparing the cost of architectural variants."
+      },
+      "th": {
+        "nodes": [
+          "โทเคนที่อยู่ไกล",
+          "เส้นทางข้อมูล",
+          "Attention หรือความจำ",
+          "โทเคนที่เกี่ยวข้อง"
+        ],
+        "caption": "ไล่เส้นทางข้อมูลก่อนเปรียบเทียบต้นทุนของสถาปัตยกรรมแต่ละแบบ"
+      }
     }
   },
   {
@@ -663,6 +2134,23 @@
       "points": [
         "A useful curriculum connects easier experience to the capabilities needed later.",
         "Automatic task selection must balance learning progress against task difficulty."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Training tasks can be sequenced",
+          "body": "A curriculum changes which experiences the learner encounters over time. It can begin with easier tasks, select tasks showing learning progress, or generate goals that expose the next missing capability."
+        },
+        {
+          "id": "example",
+          "title": "Example: gradually lengthen a route",
+          "body": "A navigation agent can first learn to reach nearby goals before attempting longer routes. Evaluate whether those easier tasks teach reusable navigation behavior rather than a shortcut specific to the early setting."
+        },
+        {
+          "id": "limits",
+          "title": "The easiest task may stop teaching",
+          "body": "Tasks that are already mastered contribute little progress, while impossible tasks provide weak feedback. A useful curriculum keeps adapting difficulty without permanently avoiding the actual target distribution."
+        }
       ]
     },
     "th": {
@@ -671,7 +2159,46 @@
       "points": [
         "บทเรียนที่ดีเชื่อมประสบการณ์ง่ายไปสู่ความสามารถที่ต้องใช้ในงานถัดไป",
         "การเลือกงานอัตโนมัติต้องพิจารณาทั้งความก้าวหน้าในการเรียนรู้และระดับความยาก"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "จัดลำดับงานฝึกได้",
+          "body": "Curriculum เปลี่ยนประสบการณ์ที่โมเดลได้รับตามช่วงเวลา อาจเริ่มจากงานง่าย เลือกงานที่ยังเห็นความก้าวหน้า หรือสร้างเป้าหมายที่เผยความสามารถส่วนถัดไปที่ยังขาด จุดสำคัญคือเชื่อมงานฝึกกับสิ่งที่ต้องเรียนรู้"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง ค่อย ๆ เพิ่มระยะทาง",
+          "body": "เอเจนต์นำทางอาจเริ่มจากเป้าหมายใกล้ก่อนลองเส้นทางไกลขึ้น ต้องตรวจว่างานง่ายสอนทักษะนำทางที่นำกลับมาใช้ได้ ไม่ใช่ทำให้จำทางลัดเฉพาะฉากแรกซึ่งไม่ช่วยแก้งานถัดไป"
+        },
+        {
+          "id": "limits",
+          "title": "งานง่ายที่สุดอาจไม่ช่วยให้เรียนเพิ่ม",
+          "body": "งานที่ทำได้แล้วอาจเพิ่มความรู้น้อย ส่วนงานที่ยากเกินไปให้ feedback ที่ใช้เรียนรู้ได้น้อย หลักสูตรที่ดีจึงปรับความยากต่อเนื่อง โดยไม่เลี่ยงงานเป้าหมายจริงไปตลอด"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "process",
+      "en": {
+        "nodes": [
+          "Nearby goals",
+          "Learn basic skill",
+          "Longer routes",
+          "Target task"
+        ],
+        "caption": "A curriculum should transfer useful skills rather than merely simplify the score."
+      },
+      "th": {
+        "nodes": [
+          "เป้าหมายใกล้",
+          "ฝึกทักษะพื้นฐาน",
+          "เส้นทางไกลขึ้น",
+          "งานเป้าหมาย"
+        ],
+        "caption": "หลักสูตรควรถ่ายโอนทักษะที่มีประโยชน์ ไม่ใช่แค่ทำให้โจทย์วัดคะแนนง่ายขึ้น"
+      }
     }
   },
   {
@@ -688,6 +2215,23 @@
       "points": [
         "The training task should encourage features that transfer to downstream work.",
         "Predicting missing or related information provides supervision without manual labels."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Create a target from the data itself",
+          "body": "Self-supervision hides, transforms, or relates parts of raw data to construct a prediction task. The learned representation is useful when the artificial task requires structure that also matters downstream."
+        },
+        {
+          "id": "example",
+          "title": "Example: predict a missing image region",
+          "body": "Mask part of an image and train a model to infer information about the missing area. Later, test whether its representation helps a labeled task, instead of treating reconstruction quality as the final objective."
+        },
+        {
+          "id": "limits",
+          "title": "Avoid solving the pretext by shortcuts",
+          "body": "A model can exploit accidental cues in a pretext task. Design augmentations and evaluation so success depends on meaningful structure rather than artifacts introduced by the data-preparation pipeline."
+        }
       ]
     },
     "th": {
@@ -696,7 +2240,46 @@
       "points": [
         "โจทย์ฝึกควรส่งเสริมคุณลักษณะที่นำไปใช้กับงานปลายทางได้",
         "การทำนายส่วนที่หายไปหรือข้อมูลที่สัมพันธ์กันสร้างสัญญาณสอนได้โดยไม่ต้องติดป้ายเอง"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "สร้างคำตอบสำหรับฝึกจากข้อมูลเอง",
+          "body": "Self-supervision ซ่อน แปลง หรือจับความสัมพันธ์บางส่วนของข้อมูลดิบเพื่อสร้างโจทย์ทำนาย representation ที่ได้จะมีประโยชน์เมื่อโจทย์ที่สร้างขึ้นบังคับให้เรียนรู้โครงสร้างซึ่งงานปลายทางต้องใช้ด้วย"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง ทำนายบริเวณภาพที่หายไป",
+          "body": "ลองปิดภาพบางส่วนแล้วฝึกให้โมเดลอนุมานบริเวณที่หายไป จากนั้นตรวจว่า representation ช่วยงานที่มีป้ายกำกับได้หรือไม่ แทนการถือว่าความสามารถสร้างภาพกลับมาเป็นเป้าหมายปลายทางเสมอ"
+        },
+        {
+          "id": "limits",
+          "title": "ระวังทางลัดที่ไม่สร้างความรู้ที่ต้องการ",
+          "body": "โมเดลอาจฉวยสัญญาณบังเอิญในโจทย์ฝึกเสริม ควรออกแบบ augmentation และการประเมินให้ความสำเร็จขึ้นอยู่กับโครงสร้างที่มีความหมาย ไม่ใช่ร่องรอยที่กระบวนการเตรียมข้อมูลเผลอสร้างขึ้น"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "process",
+      "en": {
+        "nodes": [
+          "Raw data",
+          "Create pretext task",
+          "Learn features",
+          "Transfer evaluation"
+        ],
+        "caption": "Pretext performance is a means to learn transferable features, not the final goal."
+      },
+      "th": {
+        "nodes": [
+          "ข้อมูลดิบ",
+          "สร้างโจทย์ฝึกเสริม",
+          "เรียนรู้ Feature",
+          "ประเมินงานใหม่"
+        ],
+        "caption": "คะแนนงานฝึกเสริมเป็นเครื่องมือสร้าง feature ที่ถ่ายโอนได้ ไม่ใช่เป้าหมายปลายทางเสมอไป"
+      }
     }
   },
   {
@@ -713,6 +2296,23 @@
       "points": [
         "Population-based evaluations can be distributed across workers.",
         "The sampling distribution and update rule determine how search progresses."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Optimize by evaluating variations",
+          "body": "Evolution strategies sample candidate parameter changes and use their scores to update a search distribution. The objective need only be evaluable, which makes the method applicable when direct differentiation is unavailable."
+        },
+        {
+          "id": "example",
+          "title": "Example: tune a simulator controller",
+          "body": "Run several slightly different controller settings in a simulator and compare returns. Use the aggregate evidence to move the search distribution, rather than selecting one lucky rollout as conclusive proof."
+        },
+        {
+          "id": "limits",
+          "title": "Parallel evaluations still cost samples",
+          "body": "Candidate evaluations can run independently, yet noisy scores and high-dimensional search may demand many trials. Compare wall-clock time, evaluation budget, and robustness rather than assuming parallelism removes the underlying cost."
+        }
       ]
     },
     "th": {
@@ -721,7 +2321,46 @@
       "points": [
         "การประเมินคำตอบหลายตัวในแต่ละรุ่นสามารถกระจายงานได้",
         "การแจกแจงที่ใช้สุ่มและกฎปรับค่ากำหนดทิศทางของการค้นหา"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "ค้นหาคำตอบจากการประเมินรูปแบบที่เปลี่ยนไป",
+          "body": "Evolution strategies สุ่มการเปลี่ยนพารามิเตอร์ ประเมินคะแนน แล้วใช้ผลปรับการแจกแจงสำหรับค้นหา เป้าหมายต้องประเมินค่าได้ แต่ไม่จำเป็นต้องหาอนุพันธ์โดยตรง จึงใช้กับระบบที่ differentiation ทำได้ยาก"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง ปรับตัวควบคุมใน Simulator",
+          "body": "ลองรันค่าควบคุมที่ต่างกันเล็กน้อยใน simulator แล้วเปรียบเทียบผลตอบแทน นำหลักฐานรวมไปปรับการแจกแจงค้นหา แทนการเลือกครั้งที่โชคดีเพียงครั้งเดียวแล้วถือว่าค่านั้นดีที่สุดแน่นอน"
+        },
+        {
+          "id": "limits",
+          "title": "ประเมินขนานได้แต่ยังใช้ตัวอย่างจำนวนมาก",
+          "body": "ผู้สมัครแต่ละตัวประเมินแยกกันได้ แต่คะแนนที่มี noise และพื้นที่พารามิเตอร์หลายมิติอาจต้องทดลองมาก ควรเปรียบเทียบทั้งเวลาจริง งบประเมิน และความทนทาน เพราะการทำขนานไม่ได้ลบต้นทุนพื้นฐาน"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "loop",
+      "en": {
+        "nodes": [
+          "Sample variations",
+          "Evaluate returns",
+          "Aggregate scores",
+          "Update distribution"
+        ],
+        "caption": "Black-box scores guide updates to a population-based search distribution."
+      },
+      "th": {
+        "nodes": [
+          "สุ่มรูปแบบ",
+          "ประเมินผลตอบแทน",
+          "รวมคะแนน",
+          "ปรับการแจกแจง"
+        ],
+        "caption": "คะแนน black-box ใช้นำทางการปรับการแจกแจงที่สุ่มผู้สมัครหลายตัว"
+      }
     }
   },
   {
@@ -738,6 +2377,23 @@
       "points": [
         "Success is measured by adaptation to new tasks, not only training-task performance.",
         "Recurrent memory and optimization-based adaptation provide different mechanisms for learning quickly."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Learn across a distribution of tasks",
+          "body": "Meta-RL distinguishes learning during training from adaptation inside a new task. A recurrent agent can encode recent experience in its hidden state, while other approaches explicitly update parameters or task representations."
+        },
+        {
+          "id": "example",
+          "title": "Example: identify a new reward location",
+          "body": "Imagine related mazes where the rewarding location changes between tasks. The agent must use early observations to infer the current task, then exploit that information within the remaining interaction budget."
+        },
+        {
+          "id": "limits",
+          "title": "Task diversity limits transfer",
+          "body": "Fast adaptation on familiar task variations is different from general intelligence. Evaluate held-out tasks that meaningfully change assumptions, and report how much interaction the agent needs before it performs well."
+        }
       ]
     },
     "th": {
@@ -746,7 +2402,46 @@
       "points": [
         "ต้องวัดความสามารถในการปรับตัวกับงานใหม่ ไม่ใช่ดูเฉพาะคะแนนงานที่ใช้ฝึก",
         "ความจำแบบ recurrent และการปรับด้วย optimization เป็นกลไกเรียนรู้เร็วที่ต่างกัน"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "เรียนรู้จากการกระจายของหลายงาน",
+          "body": "Meta-RL แยกการเรียนรู้ช่วงฝึกออกจากการปรับตัวภายในงานใหม่ เอเจนต์ recurrent อาจเก็บประสบการณ์ล่าสุดใน hidden state ส่วนแนวทางอื่นปรับพารามิเตอร์หรือ representation ของงานโดยตรง"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง หาเป้าหมายที่เปลี่ยนตำแหน่ง",
+          "body": "สมมติเขาวงกตคล้ายกันแต่ตำแหน่งรางวัลเปลี่ยนตามงาน เอเจนต์ต้องใช้การสังเกตช่วงต้นเพื่ออนุมานว่างานครั้งนี้ต่างอย่างไร แล้วใช้ข้อมูลนั้นให้เกิดประโยชน์ภายในจำนวนครั้งโต้ตอบที่เหลือ"
+        },
+        {
+          "id": "limits",
+          "title": "ความหลากหลายตอนฝึกจำกัดการถ่ายโอน",
+          "body": "การปรับตัวเร็วกับรูปแบบที่คุ้นเคยต่างจากความฉลาดทั่วไป ควรทดสอบงานที่กันไว้และเปลี่ยนข้อสมมติจริง พร้อมระบุว่าต้องโต้ตอบกับงานใหม่นานเท่าไรก่อนทำได้ดี"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "process",
+      "en": {
+        "nodes": [
+          "Task family",
+          "Meta-training",
+          "New-task experience",
+          "Adapted behavior"
+        ],
+        "caption": "Experience inside a new task drives adaptation after learning across tasks."
+      },
+      "th": {
+        "nodes": [
+          "กลุ่มงานฝึก",
+          "Meta-training",
+          "ประสบการณ์งานใหม่",
+          "พฤติกรรมที่ปรับแล้ว"
+        ],
+        "caption": "หลังฝึกข้ามหลายงาน ประสบการณ์ภายในงานใหม่เป็นตัวขับการปรับตัว"
+      }
     }
   },
   {
@@ -763,6 +2458,23 @@
       "points": [
         "Visual appearance and physical parameters are both candidates for randomization.",
         "Choosing the distribution of simulated conditions affects what transfers to reality."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Train over plausible variations",
+          "body": "A simulator is an approximation of the physical world. Randomizing appearance and dynamics encourages a policy to rely on behavior that works across conditions rather than exploiting one exact simulated configuration."
+        },
+        {
+          "id": "example",
+          "title": "Example: vary friction before deployment",
+          "body": "A grasping controller trained with one friction setting may fail on a different surface. Train over several plausible settings, then test on held-out physical conditions to examine whether the behavior transfers."
+        },
+        {
+          "id": "limits",
+          "title": "Randomization cannot fix every model error",
+          "body": "Varying parameters cannot necessarily represent missing physics. Ensure the simulated family includes relevant real-world behavior, and distinguish robust control under known variations from errors caused by an inadequate simulator."
+        }
       ]
     },
     "th": {
@@ -771,7 +2483,46 @@
       "points": [
         "ทั้งลักษณะภาพและพารามิเตอร์ทางฟิสิกส์สามารถนำมาสุ่มได้",
         "การเลือกช่วงและการแจกแจงของสภาพจำลองมีผลต่อความสามารถที่ถ่ายโอนสู่โลกจริง"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "ฝึกกับความแปรผันที่เป็นไปได้",
+          "body": "Simulator เป็นแบบจำลองคร่าว ๆ ของโลกจริง การสุ่มลักษณะภาพและพลวัตช่วยให้นโยบายพึ่งพฤติกรรมที่ใช้ได้ในหลายเงื่อนไข แทนการฉวยคุณสมบัติของฉากจำลองแบบเดียวที่กำหนดไว้ตายตัว"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง เปลี่ยนแรงเสียดทานระหว่างฝึก",
+          "body": "ตัวควบคุมการจับที่ฝึกด้วยค่าแรงเสียดทานเดียวอาจล้มเหลวเมื่อเปลี่ยนผิวสัมผัส ลองฝึกหลายค่าที่สมเหตุสมผล แล้วทดสอบกับเงื่อนไขจริงที่ไม่ได้ใช้เลือกค่าฝึก เพื่อดูว่าทักษะถ่ายโอนได้หรือไม่"
+        },
+        {
+          "id": "limits",
+          "title": "การสุ่มไม่ได้แก้ความผิดพลาดทุกแบบ",
+          "body": "การปรับพารามิเตอร์อาจแทนฟิสิกส์ที่แบบจำลองไม่มีไม่ได้ ต้องตรวจว่ากลุ่มสภาพจำลองครอบคลุมพฤติกรรมจริงที่สำคัญ และแยกความทนทานต่อค่าที่เปลี่ยนออกจากปัญหาที่ simulator อธิบายโลกผิดตั้งแต่แรก"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "process",
+      "en": {
+        "nodes": [
+          "Vary simulator",
+          "Train policy",
+          "Held-out conditions",
+          "Real-world test"
+        ],
+        "caption": "Randomized conditions help only if they cover relevant real-world variation."
+      },
+      "th": {
+        "nodes": [
+          "สุ่มสภาพจำลอง",
+          "ฝึกนโยบาย",
+          "เงื่อนไขที่กันไว้",
+          "ทดสอบโลกจริง"
+        ],
+        "caption": "เงื่อนไขสุ่มจะช่วยได้เมื่อครอบคลุมความแปรผันที่เกี่ยวข้องกับโลกจริง"
+      }
     }
   },
   {
@@ -788,6 +2539,23 @@
       "points": [
         "Parameter count alone does not explain a trained model's generalization.",
         "Training dynamics and the structure of useful subnetworks offer additional perspectives."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Fitting and generalizing ask different questions",
+          "body": "Training error measures fit to observed examples; test error measures performance elsewhere. A network's parameter count does not by itself identify which of many fitting solutions the optimization process will select."
+        },
+        {
+          "id": "example",
+          "title": "Example: fit clean and random labels",
+          "body": "A large network may fit both meaningful labels and shuffled labels. Compare held-out performance in these two settings to separate memorization capacity from learning structure that persists beyond the training examples."
+        },
+        {
+          "id": "limits",
+          "title": "Look beyond one scalar measure",
+          "body": "Optimization, data structure, regularization, and architecture all shape the learned function. Generalization explanations should specify their setting rather than treating every overparameterized network as if it behaved identically."
+        }
       ]
     },
     "th": {
@@ -796,7 +2564,46 @@
       "points": [
         "จำนวนพารามิเตอร์เพียงอย่างเดียวอธิบายการ generalize ไม่ได้ทั้งหมด",
         "พลวัตการฝึกและโครงสร้างโครงข่ายย่อยที่มีประโยชน์ให้มุมมองเพิ่มเติม"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "การจำข้อมูลฝึกกับการใช้ข้อมูลใหม่ต่างกัน",
+          "body": "Training error วัดการทำนายข้อมูลที่เห็น ส่วน test error วัดข้อมูลอื่น จำนวนพารามิเตอร์ไม่ได้ระบุเองว่ากระบวนการ optimization จะเลือกคำตอบแบบใดจากหลายแบบที่พอดีกับข้อมูลฝึก"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง เปรียบเทียบป้ายจริงกับป้ายสุ่ม",
+          "body": "โครงข่ายใหญ่อาจฝึกให้ตรงได้ทั้งป้ายจริงและป้ายที่สุ่มสลับ ลองดูผลกับข้อมูลกันไว้ในสองกรณีนี้ เพื่อแยกความสามารถในการจำออกจากการเรียนรู้โครงสร้างที่ยังใช้ได้เมื่อเปลี่ยนตัวอย่าง"
+        },
+        {
+          "id": "limits",
+          "title": "อย่าอธิบายทุกอย่างด้วยตัวเลขเดียว",
+          "body": "Optimization โครงสร้างข้อมูล regularization และสถาปัตยกรรมล้วนมีผลต่อฟังก์ชันที่เรียนรู้ คำอธิบายเรื่อง generalization จึงควรระบุเงื่อนไข ไม่ถือว่าโครงข่ายที่พารามิเตอร์มากทุกแบบมีพฤติกรรมเหมือนกัน"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "compare",
+      "en": {
+        "nodes": [
+          "Training fit",
+          "Observed examples",
+          "Generalization",
+          "Held-out examples"
+        ],
+        "caption": "Near-perfect training fit and useful generalization measure different properties."
+      },
+      "th": {
+        "nodes": [
+          "การพอดีข้อมูลฝึก",
+          "ตัวอย่างที่เคยเห็น",
+          "การ Generalize",
+          "ตัวอย่างที่กันไว้"
+        ],
+        "caption": "การพอดีกับข้อมูลฝึกเกือบสมบูรณ์กับการใช้ข้อมูลใหม่ได้ดีวัดคุณสมบัติต่างกัน"
+      }
     }
   },
   {
@@ -813,6 +2620,23 @@
       "points": [
         "Autoregressive and masked-language objectives expose different context during training.",
         "Adaptation can involve fine-tuning or presenting tasks through suitable inputs."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Pretraining learns reusable structure",
+          "body": "A language-modeling objective extracts patterns from large text collections before a specific downstream task is introduced. Different objectives expose different context and produce representations or generators suited to different adaptation methods."
+        },
+        {
+          "id": "example",
+          "title": "Example: reuse a model for classification",
+          "body": "A pretrained model can be adapted to categorize support messages rather than learning language entirely from that small labeled dataset. Evaluate the downstream labels separately from the model's original text-prediction objective."
+        },
+        {
+          "id": "limits",
+          "title": "Pretraining also transfers limitations",
+          "body": "Learned language patterns include biases, omissions, and outdated associations. Downstream adaptation does not automatically correct them, so assess the task-specific behavior instead of assuming a strong base model guarantees reliable deployment."
+        }
       ]
     },
     "th": {
@@ -821,7 +2645,46 @@
       "points": [
         "การทำนายตามลำดับกับการเติมคำที่ปิดไว้ใช้บริบทระหว่างฝึกต่างกัน",
         "การปรับใช้ทำได้ทั้ง fine-tuning และการนำเสนองานผ่านอินพุตที่เหมาะสม"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Pretraining เรียนรู้โครงสร้างที่นำกลับมาใช้ได้",
+          "body": "เป้าหมายฝึกภาษาเรียนรู้รูปแบบจากข้อความจำนวนมากก่อนมีงานปลายทางเฉพาะ วิธีฝึกต่างกันเปิดให้เห็นบริบทต่างกัน และได้ representation หรือตัวสร้างข้อความที่เหมาะกับวิธีปรับใช้ต่างกันด้วย"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง นำโมเดลไปจำแนกข้อความ",
+          "body": "โมเดลที่ pretrain แล้วอาจปรับมาจำแนกคำร้องลูกค้า โดยไม่ต้องเรียนภาษาทั้งหมดจากชุดติดป้ายเล็ก ๆ แต่ยังต้องประเมินการจำแนกจริงแยกจากความสามารถทำนายข้อความที่ใช้ฝึกเดิม"
+        },
+        {
+          "id": "limits",
+          "title": "ข้อจำกัดก็ถ่ายโอนตามมาด้วย",
+          "body": "รูปแบบภาษาที่เรียนมารวมทั้งอคติ สิ่งที่ขาด และความสัมพันธ์ที่เก่า การปรับงานปลายทางไม่ได้แก้ทั้งหมดโดยอัตโนมัติ ต้องตรวจพฤติกรรมเฉพาะงาน แทนการถือว่าโมเดลฐานเก่งแล้วใช้งานจริงได้แน่นอน"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "process",
+      "en": {
+        "nodes": [
+          "Unlabeled text",
+          "Pretraining",
+          "Task adaptation",
+          "Task evaluation"
+        ],
+        "caption": "Language pretraining supplies reusable structure, followed by task-specific evaluation."
+      },
+      "th": {
+        "nodes": [
+          "ข้อความไร้ป้าย",
+          "Pretraining",
+          "ปรับงานปลายทาง",
+          "ประเมินงานจริง"
+        ],
+        "caption": "Pretraining ภาษาให้โครงสร้างที่นำมาใช้ซ้ำได้ แล้วต้องตรวจงานปลายทางอีกครั้ง"
+      }
     }
   },
   {
@@ -838,6 +2701,23 @@
       "points": [
         "Multi-scale features help detect objects of different sizes.",
         "Focal loss addresses the imbalance between easy background examples and informative detections."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Predict boxes and classes in one pass",
+          "body": "One-stage detectors produce candidate boxes and class scores from image features without a separate region-proposal stage. Their design must still handle objects of different sizes and many background locations."
+        },
+        {
+          "id": "example",
+          "title": "Example: small objects on a shelf",
+          "body": "A shelf image may contain large packages and tiny labels. Features at different spatial scales help represent both, but localization and classification should be checked separately for the small-object subset."
+        },
+        {
+          "id": "limits",
+          "title": "Speed comparisons need a common setup",
+          "body": "Input resolution, confidence thresholds, post-processing, and hardware affect measured latency. Report them alongside accuracy so a faster result is not merely a different operating point that discards harder detections."
+        }
       ]
     },
     "th": {
@@ -846,7 +2726,46 @@
       "points": [
         "feature หลายระดับช่วยตรวจวัตถุที่มีขนาดต่างกัน",
         "focal loss ช่วยจัดการความไม่สมดุลระหว่างพื้นหลังที่ทำนายง่ายกับตัวอย่างที่สำคัญต่อการเรียนรู้"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "ทำนายกรอบกับประเภทในกระบวนการเดียว",
+          "body": "ตัวตรวจจับ one-stage ทำนายกรอบและคะแนนประเภทจาก feature ภาพโดยไม่แยกขั้นเสนอพื้นที่ แต่ยังต้องจัดการวัตถุหลายขนาดและตำแหน่งพื้นหลังจำนวนมาก ซึ่งมีผลต่อทั้งการฝึกและการเลือกผลลัพธ์"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง สินค้าชิ้นเล็กบนชั้นวาง",
+          "body": "ภาพชั้นวางอาจมีทั้งกล่องใหญ่และป้ายเล็ก feature หลายระดับช่วยแทนรายละเอียดทั้งสองแบบได้ แต่ควรตรวจความแม่นของตำแหน่งและประเภทแยกสำหรับวัตถุเล็ก ไม่ดูเฉพาะคะแนนรวมของภาพทั้งหมด"
+        },
+        {
+          "id": "limits",
+          "title": "เปรียบเทียบความเร็วด้วยเงื่อนไขเดียวกัน",
+          "body": "ความละเอียด เกณฑ์คะแนน การประมวลผลหลังทำนาย และฮาร์ดแวร์มีผลต่อ latency ควรรายงานร่วมกับความแม่นยำ เพื่อไม่ให้ผลที่เร็วขึ้นเกิดจากการเปลี่ยนเงื่อนไขจนตัดวัตถุที่ตรวจยากทิ้งไป"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "detector",
+      "en": {
+        "nodes": [
+          "Image features",
+          "Multi-scale outputs",
+          "Boxes + classes",
+          "Detection check"
+        ],
+        "caption": "One-stage detection still needs to balance scale, localization, and classification."
+      },
+      "th": {
+        "nodes": [
+          "Feature ภาพ",
+          "ผลหลายระดับ",
+          "กรอบและประเภท",
+          "ตรวจผลจับวัตถุ"
+        ],
+        "caption": "การตรวจจับ one-stage ยังต้องสมดุลขนาดวัตถุ ความแม่นกรอบ และการจำแนก"
+      }
     }
   },
   {
@@ -863,6 +2782,23 @@
       "points": [
         "Training episodes should reflect the limited-data conditions expected at evaluation.",
         "Metric-based and optimization-based methods solve adaptation in different ways."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Train for the way adaptation will happen",
+          "body": "Meta-learning often organizes training into episodes with a support set and a query set. This reproduces the need to learn from a few examples and then perform on different examples of that task."
+        },
+        {
+          "id": "example",
+          "title": "Example: recognize a new category",
+          "body": "Given a few labeled images of a new category, a metric-based method can compare queries to learned embeddings or prototypes. The training process must make those distances meaningful across previously unseen tasks."
+        },
+        {
+          "id": "limits",
+          "title": "Few-shot is a specific evaluation setting",
+          "body": "Performance depends on how classes, support examples, and query examples are sampled. Prevent overlap between training and evaluation tasks, and report the adaptation budget when comparing methods that update different amounts of state."
+        }
       ]
     },
     "th": {
@@ -871,7 +2807,46 @@
       "points": [
         "ตอนฝึกควรจัดงานย่อยให้คล้ายเงื่อนไขข้อมูลน้อยที่จะเจอเวลาประเมิน",
         "วิธีที่อาศัยระยะความคล้ายกับวิธีที่ปรับพารามิเตอร์จัดการการเรียนรู้งานใหม่ต่างกัน"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "ฝึกให้เหมือนวิธีปรับตัวที่จะใช้จริง",
+          "body": "Meta-learning มักจัดการฝึกเป็น episode ที่มี support set กับ query set เพื่อจำลองการเรียนรู้จากตัวอย่างน้อยแล้วทำนายตัวอย่างอื่นในงานเดียวกัน โครงสร้างการฝึกจึงสะท้อนเงื่อนไขที่ต้องเจอเวลาปรับตัว"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง จำแนกหมวดที่ไม่เคยเห็น",
+          "body": "เมื่อมีภาพติดป้ายของประเภทใหม่ไม่กี่ภาพ วิธี metric-based อาจเปรียบเทียบ query กับ embedding หรือ prototype การฝึกต้องทำให้ระยะดังกล่าวมีความหมายกับงานใหม่ ไม่ใช่แค่จำกลุ่มที่เคยเห็น"
+        },
+        {
+          "id": "limits",
+          "title": "Few-shot ต้องระบุเงื่อนไขการประเมิน",
+          "body": "ผลขึ้นอยู่กับวิธีสุ่มประเภท support และ query ต้องป้องกันงานฝึกกับงานประเมินทับกัน และระบุงบปรับตัวเมื่อเทียบวิธีที่เปลี่ยนสถานะหรือพารามิเตอร์ไม่เท่ากัน"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "compare",
+      "en": {
+        "nodes": [
+          "Support examples",
+          "Adapt or compare",
+          "Query examples",
+          "Evaluate new task"
+        ],
+        "caption": "Support and query sets play distinct roles within a few-shot task."
+      },
+      "th": {
+        "nodes": [
+          "ตัวอย่าง Support",
+          "ปรับตัวหรือเทียบ",
+          "ตัวอย่าง Query",
+          "ประเมินงานใหม่"
+        ],
+        "caption": "Support กับ query ทำหน้าที่ต่างกันภายในงานที่มีตัวอย่างจำนวนน้อย"
+      }
     }
   },
   {
@@ -888,6 +2863,23 @@
       "points": [
         "Invertibility connects data samples to latent variables in both directions.",
         "Tractable likelihood evaluation constrains which transformations are practical."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Invertibility makes density traceable",
+          "body": "A flow maps a simple latent distribution to complex data through reversible transformations. The change-of-variables rule tracks how probability density changes as those transformations stretch or compress space."
+        },
+        {
+          "id": "example",
+          "title": "Example: transform a simple cloud of points",
+          "body": "Start with a round Gaussian cloud and apply several reversible distortions to form a curved distribution. Reversing the transformations maps an observed point back to its latent coordinate and associated density."
+        },
+        {
+          "id": "limits",
+          "title": "Convenient likelihood constrains architecture",
+          "body": "Reversibility and tractable Jacobian determinants restrict the transformations used. Evaluate sample quality and computational behavior separately; an exactly computed likelihood is not a universal measure of perceptual usefulness."
+        }
       ]
     },
     "th": {
@@ -896,7 +2888,46 @@
       "points": [
         "การย้อนกลับได้เชื่อมข้อมูลกับตัวแปรแฝงในทั้งสองทิศทาง",
         "ข้อกำหนดให้คำนวณ likelihood ได้จำกัดรูปแบบการแปลงที่ใช้ได้สะดวก"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "การย้อนกลับได้ช่วยตามความหนาแน่น",
+          "body": "Flow แปลงการแจกแจงแฝงที่เรียบง่ายไปเป็นข้อมูลซับซ้อนผ่านฟังก์ชันย้อนกลับได้ กฎเปลี่ยนตัวแปรติดตามว่าความหนาแน่นเปลี่ยนอย่างไรเมื่อการแปลงยืดหรือบีบพื้นที่ จึงคำนวณ likelihood ได้ตามโครงสร้างที่ออกแบบ"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง แปลงกลุ่มจุดที่เรียบง่าย",
+          "body": "เริ่มจากกลุ่มจุด Gaussian ทรงกลม แล้วใช้การแปลงย้อนกลับได้หลายครั้งจนเป็นการแจกแจงโค้ง เมื่อย้อนขั้นตอน เราจะตามจุดที่สังเกตกลับไปยังพิกัดแฝงและคำนวณความหนาแน่นที่เกี่ยวข้องได้"
+        },
+        {
+          "id": "limits",
+          "title": "การคำนวณ Likelihood ได้สะดวกมีข้อแลกเปลี่ยน",
+          "body": "การย้อนกลับได้และการคำนวณ determinant ของ Jacobian จำกัดชนิดการแปลงที่เลือก ควรประเมินคุณภาพตัวอย่างกับต้นทุนแยกกัน เพราะ likelihood ที่คำนวณได้แน่นอนไม่ได้วัดความน่าใช้ของภาพได้ทุกกรณี"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "flow",
+      "en": {
+        "nodes": [
+          "Simple latent z",
+          "Forward transform f",
+          "Observed data x",
+          "Inverse transform f⁻¹"
+        ],
+        "caption": "Reversible transformations connect data and latent coordinates in both directions."
+      },
+      "th": {
+        "nodes": [
+          "ตัวแปรแฝง z",
+          "แปลงไปด้วย f",
+          "ข้อมูลสังเกต x",
+          "ย้อนกลับด้วย f⁻¹"
+        ],
+        "caption": "การแปลงย้อนกลับได้เชื่อมข้อมูลกับพิกัดแฝงทั้งสองทิศทาง"
+      }
     }
   },
   {
@@ -913,6 +2944,23 @@
       "points": [
         "A deterministic compressed representation is different from a learned latent distribution.",
         "Changing the regularization weight changes what information the latent code retains."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Compression differs from a generative distribution",
+          "body": "An autoencoder reconstructs an input through a latent representation. A VAE introduces a probabilistic latent model and balances reconstruction with a term encouraging its inferred latent distribution to match a prior."
+        },
+        {
+          "id": "example",
+          "title": "Example: adjust the bottleneck pressure",
+          "body": "Increasing the beta weight emphasizes latent regularization relative to reconstruction. Compare reconstructed details and the organization of latent variables, rather than expecting both to improve automatically as the weight increases."
+        },
+        {
+          "id": "limits",
+          "title": "A neat latent space is not guaranteed",
+          "body": "Disentangled factors depend on data and modeling assumptions, not only one coefficient. Inspect how controlled latent changes affect generated samples before assigning a semantic interpretation to a latent coordinate."
+        }
       ]
     },
     "th": {
@@ -921,7 +2969,51 @@
       "points": [
         "เวกเตอร์บีบอัดแบบกำหนดแน่นอนต่างจากการเรียนรู้การแจกแจงของตัวแปรแฝง",
         "น้ำหนัก regularization เปลี่ยนว่ารหัสแฝงจะเก็บข้อมูลแบบใดไว้"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "การบีบอัดต่างจากการเรียนรู้การแจกแจง",
+          "body": "Autoencoder สร้างอินพุตกลับผ่าน representation แฝง ส่วน VAE เพิ่มโมเดลตัวแปรแฝงเชิงความน่าจะเป็น โดยสมดุลระหว่างการสร้างข้อมูลคืนกับการทำให้การแจกแจงแฝงที่อนุมานใกล้กับ prior"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง ปรับแรงกดดันที่คอขวด",
+          "body": "การเพิ่มน้ำหนัก beta ทำให้ latent regularization สำคัญขึ้นเมื่อเทียบกับ reconstruction ลองดูรายละเอียดภาพที่สร้างคืนและการจัดระเบียบตัวแปรแฝงแยกกัน ไม่ควรคาดว่าทั้งสองอย่างจะดีขึ้นพร้อมกันทุกครั้ง"
+        },
+        {
+          "id": "limits",
+          "title": "Latent space ที่แยกปัจจัยสวยงามไม่ได้เกิดเสมอ",
+          "body": "การแยกปัจจัยความหมายขึ้นอยู่กับข้อมูลและข้อสมมติ ไม่ใช่สัมประสิทธิ์เพียงตัวเดียว ควรลองเปลี่ยนค่า latent อย่างมีการควบคุมแล้วดูผล ก่อนสรุปว่าพิกัดหนึ่งแทนคุณสมบัติทางความหมายใด"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "process",
+      "en": {
+        "nodes": [
+          "Input x",
+          "Latent distribution",
+          "Sample z",
+          "Reconstruction"
+        ],
+        "caption": "A VAE's latent distribution is regularized while reconstruction preserves information."
+      },
+      "th": {
+        "nodes": [
+          "อินพุต x",
+          "การแจกแจงแฝง",
+          "สุ่ม z",
+          "สร้างข้อมูลคืน"
+        ],
+        "caption": "การแจกแจงแฝงของ VAE ถูกกำกับควบคู่กับการรักษาข้อมูลที่ใช้สร้างคืน"
+      }
+    },
+    "formula": {
+      "expression": "L = reconstruction + β · KL(q(z | x) ‖ p(z))",
+      "en": "Schematic negative beta-VAE objective, omitting expectation notation.",
+      "th": "รูปย่อของเป้าหมายลดค่าใน beta-VAE โดยละสัญลักษณ์ค่าคาดหวัง"
     }
   },
   {
@@ -938,6 +3030,23 @@
       "points": [
         "Queries, keys, and values describe how information is selected and combined.",
         "Self-attention relates positions within a sequence without requiring recurrent processing."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Attention computes a weighted mixture",
+          "body": "A query is compared with keys to obtain weights, which combine associated values. This provides a flexible way to retrieve context instead of compressing every relevant detail into one fixed vector."
+        },
+        {
+          "id": "example",
+          "title": "Example: resolve a word from context",
+          "body": "When processing a pronoun, information from an earlier noun can influence its representation. Attention supplies weighted connections between positions, although a visible attention weight alone is not a complete explanation of a decision."
+        },
+        {
+          "id": "limits",
+          "title": "Information exchange still has a cost",
+          "body": "Dense self-attention forms pairwise relationships across positions, making long sequences expensive. Distinguish the mechanism's expressive flexibility from the computational and positional-design choices needed to use it effectively."
+        }
       ]
     },
     "th": {
@@ -946,7 +3055,46 @@
       "points": [
         "query, key และ value อธิบายวิธีเลือกและรวมข้อมูล",
         "self-attention เชื่อมตำแหน่งภายในลำดับได้โดยไม่ต้องประมวลผลแบบ recurrent"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Attention ผสมข้อมูลตามน้ำหนักความเกี่ยวข้อง",
+          "body": "Query ถูกเปรียบเทียบกับ key เพื่อหาน้ำหนัก แล้วใช้ผสม value ที่สัมพันธ์กัน วิธีนี้ช่วยดึงบริบทได้ยืดหยุ่น แทนการบีบรายละเอียดที่เกี่ยวข้องทั้งหมดไว้ในเวกเตอร์คงที่ตัวเดียว"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง ใช้บริบทช่วยเข้าใจคำ",
+          "body": "เมื่อประมวลผลคำสรรพนาม ข้อมูลจากคำนามก่อนหน้าอาจช่วยปรับ representation ได้ Attention สร้างการเชื่อมต่อที่มีน้ำหนักระหว่างตำแหน่ง แต่การเห็นค่าน้ำหนักเพียงอย่างเดียวยังไม่ใช่คำอธิบายการตัดสินใจทั้งหมด"
+        },
+        {
+          "id": "limits",
+          "title": "การแลกข้อมูลยังมีต้นทุน",
+          "body": "Dense self-attention สร้างความสัมพันธ์รายคู่ระหว่างตำแหน่ง ทำให้ลำดับยาวมีต้นทุนสูง ควรแยกความยืดหยุ่นของกลไกออกจากการออกแบบตำแหน่งและการคำนวณที่ต้องเลือกเพื่อใช้งานอย่างมีประสิทธิภาพ"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "attention",
+      "en": {
+        "nodes": [
+          "Query + keys",
+          "Similarity scores",
+          "Attention weights",
+          "Weighted values"
+        ],
+        "caption": "Attention selects and combines information through a weighted mixture of values."
+      },
+      "th": {
+        "nodes": [
+          "Query และ Key",
+          "คะแนนความคล้าย",
+          "น้ำหนัก Attention",
+          "Value ที่ถ่วงน้ำหนัก"
+        ],
+        "caption": "Attention เลือกและรวมข้อมูลผ่านการผสม value ตามน้ำหนักความเกี่ยวข้อง"
+      }
     }
   },
   {
@@ -963,6 +3111,23 @@
       "points": [
         "Environment interaction, experience collection, and parameter updates form the training loop.",
         "The code is historical; library interfaces and installation steps may have changed."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "A training loop connects algorithm and environment",
+          "body": "An RL implementation alternates collecting transitions and updating a learner. Correct handling of observations, rewards, episode boundaries, and target calculations matters as much as reproducing a published update equation."
+        },
+        {
+          "id": "example",
+          "title": "Example: distinguish ending from truncation",
+          "body": "A task reaching a terminal state differs from stopping because a time limit was reached. Check how the chosen environment API represents both cases before deciding whether to bootstrap a value estimate."
+        },
+        {
+          "id": "limits",
+          "title": "Historical code needs deliberate migration",
+          "body": "The original tutorial uses an older TensorFlow and Gym ecosystem. Preserve the algorithm's intended behavior when moving to current libraries rather than replacing function names without checking changed semantics."
+        }
       ]
     },
     "th": {
@@ -971,7 +3136,46 @@
       "points": [
         "วงจรฝึกประกอบด้วยการโต้ตอบกับ environment เก็บประสบการณ์ และปรับพารามิเตอร์",
         "โค้ดเป็นตัวอย่างตามยุคสมัย API และขั้นตอนติดตั้งไลบรารีอาจเปลี่ยนไปแล้ว"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "วงจรฝึกเชื่อมอัลกอริทึมกับสภาพแวดล้อม",
+          "body": "โค้ด RL สลับระหว่างเก็บ transition กับอัปเดตตัวเรียนรู้ การจัด observation รางวัล จุดจบ episode และการคำนวณเป้าหมายให้ถูกสำคัญพอ ๆ กับการเขียนสูตรอัปเดตตามงานวิจัย เพราะข้อผิดพลาดเล็ก ๆ ส่งผลต่อทั้งการฝึก"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง แยกการจบงานกับการตัดเวลา",
+          "body": "การถึง state สิ้นสุดของงานต่างจากการหยุดเพราะครบเวลา ต้องดูว่า API ของ environment แทนสองกรณีนี้อย่างไร ก่อนตัดสินใจว่าจะใช้ value ของ state ถัดไปคำนวณเป้าหมายต่อหรือไม่"
+        },
+        {
+          "id": "limits",
+          "title": "โค้ดตามยุคสมัยต้องปรับอย่างเข้าใจ",
+          "body": "บทสอนต้นฉบับใช้ TensorFlow และ Gym รุ่นเก่า เมื่อนำไปใช้กับไลบรารีปัจจุบัน ควรรักษาพฤติกรรมของอัลกอริทึมและตรวจความหมายที่เปลี่ยน ไม่ใช่เพียงเปลี่ยนชื่อฟังก์ชันให้โค้ดรันผ่าน"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "loop",
+      "en": {
+        "nodes": [
+          "Observe environment",
+          "Take action",
+          "Store transition",
+          "Update learner"
+        ],
+        "caption": "Episode boundaries and targets must be handled correctly throughout this loop."
+      },
+      "th": {
+        "nodes": [
+          "สังเกต Environment",
+          "เลือกการกระทำ",
+          "เก็บ Transition",
+          "อัปเดตตัวเรียนรู้"
+        ],
+        "caption": "ต้องจัดการขอบเขต episode และค่าคำตอบเป้าหมายให้ถูกต้องตลอดวงจรนี้"
+      }
     }
   },
   {
@@ -988,6 +3192,23 @@
       "points": [
         "Value estimates and baselines help reduce gradient variance.",
         "Algorithms differ in data reuse, update constraints, and exploration behavior."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Optimize the policy directly",
+          "body": "Policy-gradient methods adjust action probabilities using estimates of future return. An advantage compares an action's outcome with a baseline, helping distinguish a genuinely useful choice from an already favorable state."
+        },
+        {
+          "id": "example",
+          "title": "Example: reinforce a useful action",
+          "body": "In a navigation task, a turn that improves expected return relative to the baseline should become more probable. Multiple trajectories provide evidence because one successful episode can reflect luck rather than a better policy."
+        },
+        {
+          "id": "limits",
+          "title": "Control variance and update size",
+          "body": "Return estimates are noisy, and large policy changes can invalidate assumptions behind an update. Baselines, critics, and constrained or clipped objectives address different parts of this stability problem."
+        }
       ]
     },
     "th": {
@@ -996,7 +3217,46 @@
       "points": [
         "การประมาณ value และ baseline ช่วยลดความแปรปรวนของ gradient",
         "แต่ละอัลกอริทึมต่างกันด้านการใช้ข้อมูลซ้ำ ข้อจำกัดการอัปเดต และการสำรวจ"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "ปรับนโยบายโดยตรง",
+          "body": "Policy gradient ปรับความน่าจะเป็นของการกระทำจากค่าประมาณผลตอบแทนอนาคต ส่วน advantage เทียบผลของการกระทำกับ baseline เพื่อแยกว่าการเลือกนั้นมีประโยชน์จริงหรือเพียงเกิดใน state ที่ดีอยู่แล้ว"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง เพิ่มโอกาสของการกระทำที่มีประโยชน์",
+          "body": "ในงานนำทาง การเลี้ยวที่เพิ่มผลตอบแทนคาดหวังเหนือ baseline ควรมีโอกาสถูกเลือกมากขึ้น แต่ต้องอาศัยหลาย trajectory เพราะ episode ที่สำเร็จครั้งเดียวอาจเกิดจากโชค ไม่ได้แปลว่านโยบายดีกว่าเสมอ"
+        },
+        {
+          "id": "limits",
+          "title": "ควบคุมความแปรปรวนและขนาดการอัปเดต",
+          "body": "ค่าประมาณผลตอบแทนมี noise และการเปลี่ยนนโยบายมากอาจทำให้ข้อสมมติของการอัปเดตไม่ตรง Baseline, critic และเป้าหมายที่จำกัดหรือ clip การเปลี่ยนแปลงจึงแก้ปัญหาเสถียรภาพคนละส่วน"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "process",
+      "en": {
+        "nodes": [
+          "Policy action",
+          "Observed return",
+          "Estimate advantage",
+          "Update policy"
+        ],
+        "caption": "Advantage estimates distinguish useful actions from favorable starting conditions."
+      },
+      "th": {
+        "nodes": [
+          "การกระทำตาม Policy",
+          "ผลตอบแทนที่พบ",
+          "ประมาณ Advantage",
+          "อัปเดต Policy"
+        ],
+        "caption": "Advantage ช่วยแยกประโยชน์ของการกระทำออกจากสภาพเริ่มต้นที่ดีอยู่แล้ว"
+      }
     }
   },
   {
@@ -1013,6 +3273,23 @@
       "points": [
         "A policy selects actions, while a value function estimates future return.",
         "Model-based and model-free approaches differ in how they use environment dynamics."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Actions change future opportunities",
+          "body": "An RL state summarizes information used for a decision. A policy chooses an action, the environment changes, and a reward supplies feedback. The objective concerns accumulated return, not merely immediate approval."
+        },
+        {
+          "id": "example",
+          "title": "Example: take a detour for a key",
+          "body": "A shorter path may reach a locked door, while a detour collects the key needed to finish. A useful value estimate accounts for future consequences, so immediate distance reduction is not the only consideration."
+        },
+        {
+          "id": "limits",
+          "title": "Specify what the agent observes",
+          "body": "If the observation omits relevant history, it may not form a fully informative state. Clarify observability, discounting, and episode boundaries before choosing a learning algorithm or interpreting its performance."
+        }
       ]
     },
     "th": {
@@ -1021,7 +3298,51 @@
       "points": [
         "policy ใช้เลือกการกระทำ ส่วน value function ประมาณผลตอบแทนในอนาคต",
         "วิธี model-based กับ model-free ใช้ความรู้เรื่องพลวัตของ environment ต่างกัน"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "การกระทำเปลี่ยนทางเลือกในอนาคต",
+          "body": "State สรุปข้อมูลที่ใช้ตัดสินใจ policy เลือกการกระทำ environment เปลี่ยนตาม และ reward ให้ feedback เป้าหมายพิจารณาผลตอบแทนสะสม ไม่ใช่เลือกสิ่งที่ได้รางวัลทันทีมากที่สุดเท่านั้น"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง ยอมอ้อมไปหยิบกุญแจ",
+          "body": "เส้นทางสั้นอาจไปถึงประตูที่ล็อก ขณะที่การอ้อมช่วยเก็บกุญแจเพื่อจบงาน Value ที่ดีต้องคิดถึงผลต่อเนื่อง จึงไม่ควรตัดสินทุกการกระทำจากระยะที่ใกล้เป้าหมายขึ้นในทันทีเพียงอย่างเดียว"
+        },
+        {
+          "id": "limits",
+          "title": "ระบุให้ชัดว่าเอเจนต์เห็นอะไร",
+          "body": "หาก observation ขาดประวัติที่สำคัญ มันอาจไม่ใช่ state ที่บอกข้อมูลครบ ต้องกำหนดสิ่งที่เห็นได้ discount และขอบเขต episode ให้ชัด ก่อนเลือกอัลกอริทึมหรือตีความผลการฝึก"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "loop",
+      "en": {
+        "nodes": [
+          "State s",
+          "Action a",
+          "Next state",
+          "Reward r"
+        ],
+        "caption": "Actions influence future states, so immediate reward is only part of return."
+      },
+      "th": {
+        "nodes": [
+          "สถานะ s",
+          "การกระทำ a",
+          "สถานะถัดไป",
+          "รางวัล r"
+        ],
+        "caption": "การกระทำส่งผลต่อ state อนาคต รางวัลทันทีจึงเป็นเพียงส่วนหนึ่งของผลตอบแทน"
+      }
+    },
+    "formula": {
+      "expression": "Gₜ = rₜ₊₁ + γrₜ₊₂ + γ²rₜ₊₃ + …",
+      "en": "Return discounts future rewards by powers of gamma.",
+      "th": "ผลตอบแทนลดน้ำหนักรางวัลอนาคตด้วยกำลังของ gamma"
     }
   },
   {
@@ -1038,6 +3359,23 @@
       "points": [
         "Always choosing the current best estimate can miss better alternatives.",
         "Uncertainty-aware strategies use limited trials to improve cumulative reward."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Learn while choosing",
+          "body": "A bandit learner chooses one action and observes its reward, leaving other actions' outcomes unknown. Good decisions therefore weigh estimated payoff against the information that another trial could provide."
+        },
+        {
+          "id": "example",
+          "title": "Example: compare uncertain alternatives",
+          "body": "Imagine two options: one has many observations and a modest average, another has few observations and a promising estimate. Exploring the second can be worthwhile because its true payoff remains uncertain."
+        },
+        {
+          "id": "limits",
+          "title": "Keep the problem assumptions visible",
+          "body": "Basic bandit methods often assume stable reward distributions. If rewards drift or actions have delayed effects on future states, a stationary bandit formulation may no longer describe the decision problem adequately."
+        }
       ]
     },
     "th": {
@@ -1046,7 +3384,46 @@
       "points": [
         "การเลือกตัวที่ดูดีที่สุดเสมออาจทำให้พลาดตัวเลือกที่ดีกว่า",
         "กลยุทธ์ที่คำนึงถึงความไม่แน่นอนช่วยจัดสรรการทดลองเพื่อเพิ่มรางวัลสะสม"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "เรียนรู้ไปพร้อมกับเลือก",
+          "body": "ตัวเรียนรู้ bandit เลือกการกระทำหนึ่งแล้วเห็นรางวัลเฉพาะตัวนั้น โดยไม่รู้ผลของทางเลือกอื่น การตัดสินใจที่ดีต้องชั่งผลตอบแทนที่ประมาณไว้กับข้อมูลที่อาจได้จากการลองตัวเลือกอื่น"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง เปรียบเทียบตัวเลือกที่ความมั่นใจต่างกัน",
+          "body": "สมมติตัวเลือกหนึ่งมีข้อมูลมากและค่าเฉลี่ยปานกลาง อีกตัวมีข้อมูลน้อยแต่ดูมีแนวโน้มดี การลองตัวที่สองอาจคุ้มเพราะยังไม่รู้ผลตอบแทนจริง แม้คะแนนที่เห็นตอนนี้จะยังสรุปไม่ได้แน่นอน"
+        },
+        {
+          "id": "limits",
+          "title": "ระบุข้อสมมติของโจทย์ไว้เสมอ",
+          "body": "วิธี bandit พื้นฐานมักถือว่าการแจกแจงรางวัลคงที่ หากรางวัลเปลี่ยนตามเวลาหรือการกระทำมีผลต่อ state อนาคต แบบจำลอง bandit คงที่อาจอธิบายโจทย์ได้ไม่พอ"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "bandit",
+      "en": {
+        "nodes": [
+          "Choose option",
+          "Observe reward",
+          "Update belief",
+          "Balance uncertainty"
+        ],
+        "caption": "A bandit observes only the selected option's reward and must learn while choosing."
+      },
+      "th": {
+        "nodes": [
+          "เลือกตัวเลือก",
+          "เห็นรางวัล",
+          "ปรับความเชื่อ",
+          "ชั่งความไม่แน่นอน"
+        ],
+        "caption": "Bandit เห็นรางวัลเฉพาะตัวเลือกที่เลือก จึงต้องเรียนรู้ไปพร้อมการตัดสินใจ"
+      }
     }
   },
   {
@@ -1063,6 +3440,23 @@
       "points": [
         "Sharing convolutional computation reduces repeated work across candidate regions.",
         "Mask R-CNN adds instance segmentation to detection and classification."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Reuse computation across candidate regions",
+          "body": "Region-based detection first identifies candidate areas, then classifies and refines them. Sharing convolutional features avoids repeatedly processing overlapping image content, while learned proposals integrate more of the pipeline into the model."
+        },
+        {
+          "id": "example",
+          "title": "Example: separate nearby objects",
+          "body": "Two touching objects can share a bounding region but require distinct instances. Detection predicts boxes and categories; an instance mask adds a per-object pixel-level description of which visible area belongs to each object."
+        },
+        {
+          "id": "limits",
+          "title": "Proposals can become the bottleneck",
+          "body": "A later classifier cannot recover an object if no useful proposal reaches it. Inspect proposal recall and localization separately from classification when diagnosing missed objects in a two-stage detector."
+        }
       ]
     },
     "th": {
@@ -1071,7 +3465,46 @@
       "points": [
         "การแชร์ผล convolution ลดการคำนวณซ้ำระหว่างพื้นที่ผู้สมัคร",
         "Mask R-CNN เพิ่มการแยก mask ของวัตถุแต่ละชิ้นต่อจากการตรวจจับและจำแนกประเภท"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "ใช้การคำนวณร่วมกันระหว่างพื้นที่ผู้สมัคร",
+          "body": "การตรวจจับแบบ region-based หาเขตผู้สมัครก่อนจำแนกและปรับกรอบ การแชร์ convolutional feature ลดการประมวลผลภาพส่วนที่ทับกันซ้ำ ส่วนการเรียนรู้ region proposal ทำให้ขั้นตอนมากขึ้นอยู่ในโมเดลเดียวกัน"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง แยกวัตถุที่อยู่ใกล้กัน",
+          "body": "วัตถุสองชิ้นที่แตะกันอาจอยู่ในพื้นที่กรอบคล้ายกันแต่เป็นคนละ instance การตรวจจับบอกกรอบกับประเภท ส่วน instance mask เพิ่มคำตอบระดับพิกเซลว่าพื้นที่ที่เห็นส่วนใดเป็นของวัตถุแต่ละชิ้น"
+        },
+        {
+          "id": "limits",
+          "title": "พื้นที่ที่เสนออาจเป็นจุดจำกัด",
+          "body": "ตัวจำแนกขั้นหลังไม่สามารถกู้วัตถุที่ไม่มี proposal เหมาะสมส่งมาให้ได้ เมื่อหาสาเหตุการตรวจพลาดในระบบสองขั้น ควรดู recall ของ proposal และตำแหน่งกรอบแยกจากคะแนนจำแนก"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "process",
+      "en": {
+        "nodes": [
+          "Shared features",
+          "Region proposals",
+          "Classify + refine",
+          "Boxes or masks"
+        ],
+        "caption": "Region proposals determine which candidate objects reach the later prediction stages."
+      },
+      "th": {
+        "nodes": [
+          "Feature ที่แชร์",
+          "เสนอพื้นที่",
+          "จำแนกและปรับ",
+          "กรอบหรือ Mask"
+        ],
+        "caption": "พื้นที่ที่เสนอเป็นตัวกำหนดว่าผู้สมัครวัตถุใดจะถึงขั้นทำนายถัดไป"
+      }
     }
   },
   {
@@ -1088,6 +3521,23 @@
       "points": [
         "Classification predicts a category, while detection must also locate objects.",
         "Convolutional features became a shared foundation for both tasks."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Classification features can support localization",
+          "body": "Convolutions build features from local image patterns. Reusing those features across positions connects image classification with detection, where a system must additionally identify where each object is located."
+        },
+        {
+          "id": "example",
+          "title": "Example: a class is present somewhere",
+          "body": "A classifier can correctly report that an image contains a dog without identifying its boundaries. A detector needs spatial predictions and a matching evaluation rule, such as overlap between predicted and reference boxes."
+        },
+        {
+          "id": "limits",
+          "title": "Architecture history explains design choices",
+          "body": "Part-based models and early convolutional detectors represent different assumptions about object structure and feature reuse. Compare their mechanisms in context rather than treating older benchmark results as current deployment guidance."
+        }
       ]
     },
     "th": {
@@ -1096,7 +3546,46 @@
       "points": [
         "การจำแนกบอกประเภท ส่วนการตรวจจับต้องบอกตำแหน่งด้วย",
         "feature จาก convolution กลายเป็นพื้นฐานร่วมของทั้งสองงาน"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Feature จำแนกภาพนำมาช่วยหาตำแหน่งได้",
+          "body": "Convolution สร้าง feature จากรูปแบบย่อยในภาพ การนำ feature ไปใช้กับหลายตำแหน่งเชื่อมงานจำแนกภาพกับงานตรวจจับ ซึ่งต้องตอบเพิ่มด้วยว่าวัตถุแต่ละชิ้นอยู่ที่ไหน ไม่ใช่เพียงมีวัตถุประเภทใด"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง รู้ว่ามีวัตถุแต่ยังไม่รู้ตำแหน่ง",
+          "body": "ตัวจำแนกอาจบอกถูกว่าภาพมีสุนัขโดยยังไม่รู้ขอบเขต ตัวตรวจจับต้องทำนายตำแหน่งและมีเกณฑ์จับคู่ผล เช่น ความทับซ้อนของกรอบที่ทำนายกับกรอบอ้างอิง เพื่อวัดงานที่เพิ่มขึ้นนี้"
+        },
+        {
+          "id": "limits",
+          "title": "ประวัติสถาปัตยกรรมช่วยให้เข้าใจเหตุผล",
+          "body": "โมเดลที่อาศัยชิ้นส่วนกับตัวตรวจจับ convolution ยุคแรกตั้งข้อสมมติเรื่องโครงสร้างวัตถุและการใช้ feature ซ้ำต่างกัน ควรอ่านกลไกตามบริบท แทนนำคะแนนทดลองเก่ามาใช้เลือกวิธีใช้งานปัจจุบันตรง ๆ"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "compare",
+      "en": {
+        "nodes": [
+          "Classification",
+          "Category present",
+          "Detection",
+          "Category + position"
+        ],
+        "caption": "Localization adds a spatial prediction beyond identifying an image category."
+      },
+      "th": {
+        "nodes": [
+          "การจำแนก",
+          "บอกว่ามีประเภทใด",
+          "การตรวจจับ",
+          "ประเภทและตำแหน่ง"
+        ],
+        "caption": "การหาตำแหน่งเพิ่มคำตอบเชิงพื้นที่จากการบอกประเภทของภาพ"
+      }
     }
   },
   {
@@ -1113,6 +3602,23 @@
       "points": [
         "Gradient direction and magnitude describe local changes in image intensity.",
         "Region proposals narrow down where later recognition stages need to look."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Local gradients reveal image structure",
+          "body": "Image gradients measure local changes in intensity. Aggregating their orientations produces a descriptor such as HOG, emphasizing edge structure rather than retaining every raw pixel value as an independent feature."
+        },
+        {
+          "id": "example",
+          "title": "Example: describe a simple silhouette",
+          "body": "A rectangular silhouette creates gradients around its boundaries. Orientation histograms summarize those local edge directions; grouping neighboring image regions then proposes areas that might contain an object for later recognition."
+        },
+        {
+          "id": "limits",
+          "title": "A proposal is not a recognition result",
+          "body": "Selective search suggests regions without establishing an object's identity. Distinguish candidate generation from classification, and remember that hand-designed descriptors encode particular visual assumptions rather than learning all useful features from data."
+        }
       ]
     },
     "th": {
@@ -1121,7 +3627,46 @@
       "points": [
         "ทิศทางและขนาด gradient แสดงการเปลี่ยนแปลงความเข้มในบริเวณภาพ",
         "การเสนอพื้นที่ช่วยจำกัดตำแหน่งที่ขั้นจำแนกวัตถุต้องตรวจต่อ"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Gradient เผยโครงสร้างย่อยในภาพ",
+          "body": "Image gradient วัดการเปลี่ยนความเข้มในบริเวณภาพ เมื่อนำทิศทางมารวมเป็น descriptor อย่าง HOG จะเน้นโครงสร้างขอบ แทนการเก็บค่าพิกเซลดิบทุกตัวเป็น feature อิสระทั้งหมด"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง แทนเงารูปร่างด้วยทิศทางขอบ",
+          "body": "เงารูปสี่เหลี่ยมสร้าง gradient รอบขอบ Histogram ของทิศทางสรุปแนวขอบในพื้นที่ย่อย จากนั้นการรวมบริเวณภาพที่อยู่ใกล้กันอาจเสนอพื้นที่ที่น่ามีวัตถุ เพื่อส่งให้ขั้นจำแนกต่อไป"
+        },
+        {
+          "id": "limits",
+          "title": "พื้นที่ผู้สมัครยังไม่ใช่คำตอบการจำแนก",
+          "body": "Selective search เสนอพื้นที่โดยยังไม่ยืนยันว่าวัตถุคืออะไร ต้องแยกการสร้างผู้สมัครออกจากการจำแนก และจำว่า descriptor ที่ออกแบบด้วยมือกำหนดข้อสมมติด้านภาพไว้ ต่างจากการเรียนรู้ feature จากข้อมูลโดยตรง"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "process",
+      "en": {
+        "nodes": [
+          "Image gradients",
+          "Orientation bins",
+          "Region proposals",
+          "Later recognition"
+        ],
+        "caption": "Hand-designed image features and region proposals precede object recognition."
+      },
+      "th": {
+        "nodes": [
+          "Gradient ภาพ",
+          "รวมทิศทาง",
+          "เสนอพื้นที่",
+          "จำแนกภายหลัง"
+        ],
+        "caption": "Feature ภาพที่ออกแบบด้วยมือและการเสนอพื้นที่อยู่ก่อนขั้นจำแนกวัตถุ"
+      }
     }
   },
   {
@@ -1138,6 +3683,23 @@
       "points": [
         "One-hot encodings identify words but do not directly represent similarity.",
         "Skip-gram learns representations by predicting surrounding words."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Context provides a learning signal",
+          "body": "Words appearing in related contexts supply evidence about their relationships. Embedding methods compress this evidence into dense vectors, allowing some linguistic similarities to be reflected by vector proximity or direction."
+        },
+        {
+          "id": "example",
+          "title": "Example: learn from nearby words",
+          "body": "For a sentence about a train reaching a station, a context window creates word pairs used by a predictive objective. Across many sentences, recurring contextual patterns shape the learned word vectors."
+        },
+        {
+          "id": "limits",
+          "title": "One vector cannot express every context",
+          "body": "A static word embedding uses one representation for a word even when its meaning changes across sentences. Interpret similarity in light of that limitation, and distinguish it from context-dependent token representations."
+        }
       ]
     },
     "th": {
@@ -1146,7 +3708,46 @@
       "points": [
         "one-hot ระบุคำได้ แต่ไม่ได้แทนความคล้ายของคำโดยตรง",
         "skip-gram เรียนรู้เวกเตอร์ผ่านการทำนายคำที่ปรากฏรอบคำเป้าหมาย"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "บริบททำหน้าที่เป็นสัญญาณสอน",
+          "body": "คำที่ปรากฏในบริบทเกี่ยวข้องกันให้หลักฐานเรื่องความสัมพันธ์ วิธี embedding บีบอัดหลักฐานนี้เป็นเวกเตอร์หนาแน่น ทำให้ความคล้ายทางภาษาบางแบบสะท้อนผ่านระยะหรือทิศทางของเวกเตอร์ได้"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง เรียนรู้จากคำรอบข้าง",
+          "body": "ประโยคที่รถไฟถึงสถานีให้คู่คำจากหน้าต่างบริบทสำหรับฝึกการทำนาย เมื่อเห็นหลายประโยค รูปแบบคำรอบข้างที่เกิดซ้ำจะค่อย ๆ กำหนดเวกเตอร์ ไม่ใช่การใส่ความหมายของทุกคำด้วยมือ"
+        },
+        {
+          "id": "limits",
+          "title": "เวกเตอร์เดียวไม่ครอบคลุมทุกบริบท",
+          "body": "Static embedding ใช้ representation เดียวแม้คำมีความหมายต่างกันตามประโยค จึงควรตีความความคล้ายภายใต้ข้อจำกัดนี้ และแยกจาก token representation ที่เปลี่ยนตามบริบท"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "embedding",
+      "en": {
+        "nodes": [
+          "Context window",
+          "Word pairs",
+          "Prediction loss",
+          "Word vectors"
+        ],
+        "caption": "Recurring context relationships shape the learned geometry of word embeddings."
+      },
+      "th": {
+        "nodes": [
+          "หน้าต่างบริบท",
+          "คู่คำ",
+          "Loss การทำนาย",
+          "เวกเตอร์คำ"
+        ],
+        "caption": "ความสัมพันธ์ของบริบทที่พบซ้ำค่อย ๆ กำหนดรูปทรงของพื้นที่เวกเตอร์คำ"
+      }
     }
   },
   {
@@ -1163,6 +3764,23 @@
       "points": [
         "Mutual information describes statistical dependence between variables.",
         "The post presents an explanatory perspective, rather than a universal recipe for training networks."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Retain what predicts the target",
+          "body": "The information-bottleneck view seeks a representation that preserves target-relevant information while discarding other input detail. Mutual information provides the language for describing these statistical relationships between input, representation, and target."
+        },
+        {
+          "id": "example",
+          "title": "Example: ignore a nuisance background",
+          "body": "For recognizing a shape, background texture may be irrelevant. A useful representation could preserve shape information while becoming less sensitive to texture changes, provided the target truly does not depend on that texture."
+        },
+        {
+          "id": "limits",
+          "title": "Measuring information is difficult",
+          "body": "Information estimates depend on assumptions about noise, discretization, and distributions. A visualization of compression during training should not be interpreted without checking how the quantities were defined and estimated."
+        }
       ]
     },
     "th": {
@@ -1171,7 +3789,46 @@
       "points": [
         "mutual information ใช้อธิบายการพึ่งพากันทางสถิติของตัวแปร",
         "เนื้อหาเสนอกรอบทำความเข้าใจ ไม่ใช่สูตรฝึกโครงข่ายที่รับประกันผลกับทุกสถาปัตยกรรม"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "เก็บข้อมูลส่วนที่ช่วยทำนายเป้าหมาย",
+          "body": "มุมมอง information bottleneck มองหา representation ที่รักษาข้อมูลเกี่ยวกับเป้าหมายและลดรายละเอียดอินพุตส่วนอื่น Mutual information ใช้อธิบายความสัมพันธ์ทางสถิติระหว่างอินพุต representation และสิ่งที่จะทำนาย"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง ลดการพึ่งพื้นหลังที่ไม่เกี่ยวข้อง",
+          "body": "งานจำรูปทรงอาจไม่ต้องใช้ลายพื้นหลัง representation ที่ดีอาจเก็บรูปร่างและไวต่อการเปลี่ยนพื้นหลังน้อยลง แต่ต้องแน่ใจก่อนว่าเป้าหมายไม่ขึ้นกับลายนั้นจริง เพราะข้อมูลที่ควรทิ้งขึ้นอยู่กับงาน"
+        },
+        {
+          "id": "limits",
+          "title": "การวัดปริมาณสารสนเทศไม่ง่าย",
+          "body": "การประมาณสารสนเทศขึ้นอยู่กับข้อสมมติเรื่อง noise การแบ่งค่า และการแจกแจง จึงไม่ควรตีความกราฟการบีบอัดระหว่างฝึกโดยไม่ตรวจว่าปริมาณต่าง ๆ ถูกนิยามและประมาณอย่างไร"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "process",
+      "en": {
+        "nodes": [
+          "Input X",
+          "Representation T",
+          "Retain target signal",
+          "Predict Y"
+        ],
+        "caption": "A bottleneck seeks task-relevant information rather than retaining every input detail."
+      },
+      "th": {
+        "nodes": [
+          "อินพุต X",
+          "Representation T",
+          "เก็บข้อมูลเป้าหมาย",
+          "ทำนาย Y"
+        ],
+        "caption": "คอขวดมุ่งเก็บข้อมูลที่เกี่ยวกับงาน แทนการเก็บรายละเอียดอินพุตทั้งหมด"
+      }
     }
   },
   {
@@ -1188,6 +3845,23 @@
       "points": [
         "Poor overlap between distributions can make ordinary GAN gradients unhelpful.",
         "WGAN relies on a constrained critic to estimate its training objective."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "The critic shapes the generator's signal",
+          "body": "A generator produces samples and a critic evaluates differences from real data. The training signal depends on the objective used to compare distributions, making the critic's formulation central to optimization behavior."
+        },
+        {
+          "id": "example",
+          "title": "Example: distributions start far apart",
+          "body": "Imagine generated points concentrated away from the observed data. A useful learning signal should indicate how to move toward the data, rather than merely announcing that the two groups are easy to distinguish."
+        },
+        {
+          "id": "limits",
+          "title": "The Wasserstein objective has conditions",
+          "body": "Estimating the Wasserstein objective through a critic requires a Lipschitz constraint. How that condition is enforced affects training, so the change of distance should not be separated from the critic's implementation."
+        }
       ]
     },
     "th": {
@@ -1196,7 +3870,46 @@
       "points": [
         "เมื่อการแจกแจงแทบไม่ทับกัน gradient ของ GAN แบบเดิมอาจไม่ช่วยให้เรียนรู้",
         "WGAN ต้องกำกับเงื่อนไขของ critic เพื่อประมาณเป้าหมายการฝึก"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Critic กำหนดสัญญาณที่ Generator ได้รับ",
+          "body": "Generator สร้างตัวอย่าง ส่วน critic ประเมินความต่างจากข้อมูลจริง สัญญาณฝึกขึ้นอยู่กับเป้าหมายที่ใช้เปรียบเทียบการแจกแจง วิธีนิยาม critic จึงมีผลสำคัญต่อพฤติกรรม optimization"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง การแจกแจงเริ่มห่างกันมาก",
+          "body": "นึกถึงจุดที่สร้างขึ้นรวมอยู่ไกลจากข้อมูลจริง สัญญาณเรียนรู้ที่ดีควรช่วยบอกว่าจะเคลื่อนเข้าหาข้อมูลอย่างไร ไม่ใช่เพียงบอกว่าสองกลุ่มแยกจากกันได้ง่าย เพราะคำตอบแบบหลังอาจไม่ช่วยปรับ generator"
+        },
+        {
+          "id": "limits",
+          "title": "เป้าหมาย Wasserstein มีเงื่อนไขกำกับ",
+          "body": "การใช้ critic ประมาณเป้าหมาย Wasserstein ต้องมีเงื่อนไข Lipschitz วิธีบังคับเงื่อนไขส่งผลต่อการฝึก จึงควรพิจารณาการเปลี่ยนตัววัดระยะร่วมกับวิธีทำ critic ไม่มองสูตรเป้าหมายแยกจากการใช้งาน"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "loop",
+      "en": {
+        "nodes": [
+          "Generator",
+          "Generated samples",
+          "Critic signal",
+          "Parameter update"
+        ],
+        "caption": "The critic's objective and constraints determine the generator's learning signal."
+      },
+      "th": {
+        "nodes": [
+          "Generator",
+          "ตัวอย่างที่สร้าง",
+          "สัญญาณ Critic",
+          "ปรับพารามิเตอร์"
+        ],
+        "caption": "เป้าหมายและเงื่อนไขของ critic กำหนดสัญญาณที่ generator ใช้เรียนรู้"
+      }
     }
   },
   {
@@ -1213,6 +3926,23 @@
       "points": [
         "An explanation for one prediction need not describe the entire model.",
         "Readable explanations still need scrutiny about what they faithfully represent."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "An explanation answers a particular question",
+          "body": "A global description summarizes a model, while a local explanation concerns one prediction. Feature attribution, simple models, and surrogate approximations answer different questions and should not be treated as interchangeable evidence."
+        },
+        {
+          "id": "example",
+          "title": "Example: explain one rejected application",
+          "body": "A local surrogate approximates how predictions vary near one input. Its explanation may be useful there but fail elsewhere, especially if the sampled neighborhood does not reflect plausible real-world inputs."
+        },
+        {
+          "id": "limits",
+          "title": "Readability and faithfulness are separate",
+          "body": "A short explanation can be persuasive without accurately representing the model. Check its fidelity in the stated region, and avoid interpreting predictive associations as proof of a causal relationship."
+        }
       ]
     },
     "th": {
@@ -1221,7 +3951,46 @@
       "points": [
         "คำอธิบายของคำทำนายหนึ่งครั้งไม่จำเป็นต้องอธิบายโมเดลทั้งตัวได้",
         "คำอธิบายที่อ่านง่ายยังต้องตรวจว่าตรงกับพฤติกรรมจริงในขอบเขตใด"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "คำอธิบายตอบคำถามเฉพาะแบบ",
+          "body": "คำอธิบายระดับ global สรุปโมเดล ส่วน local สนใจคำทำนายหนึ่งครั้ง Attribution โมเดลที่อ่านได้ และ surrogate approximation ตอบคำถามต่างกัน จึงไม่ควรใช้แทนกันโดยไม่ระบุว่ากำลังอธิบายเรื่องใด"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง อธิบายการตัดสินใจหนึ่งครั้ง",
+          "body": "Local surrogate ประมาณว่าคำทำนายเปลี่ยนอย่างไรใกล้อินพุตหนึ่ง คำอธิบายอาจใช้ได้เฉพาะบริเวณนั้นและล้มเหลวที่อื่น โดยเฉพาะเมื่อข้อมูลที่สุ่มรอบ ๆ ไม่สอดคล้องกับสิ่งที่เกิดขึ้นจริง"
+        },
+        {
+          "id": "limits",
+          "title": "อ่านง่ายกับอธิบายตรงจริงเป็นคนละเรื่อง",
+          "body": "คำอธิบายสั้นอาจน่าเชื่อแต่ไม่ตรงกลไกโมเดล ควรตรวจ fidelity ในขอบเขตที่อ้าง และไม่ตีความความสัมพันธ์ที่ช่วยทำนายว่าเป็นหลักฐานของเหตุและผลโดยอัตโนมัติ"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "compare",
+      "en": {
+        "nodes": [
+          "Global explanation",
+          "Model-wide behavior",
+          "Local explanation",
+          "One input region"
+        ],
+        "caption": "A local explanation does not automatically describe the model everywhere else."
+      },
+      "th": {
+        "nodes": [
+          "อธิบาย Global",
+          "พฤติกรรมทั้งโมเดล",
+          "อธิบาย Local",
+          "บริเวณอินพุตหนึ่ง"
+        ],
+        "caption": "คำอธิบายเฉพาะจุดไม่ได้อธิบายพฤติกรรมโมเดลในทุกบริเวณโดยอัตโนมัติ"
+      }
     }
   },
   {
@@ -1238,6 +4007,23 @@
       "points": [
         "A symbol embedding conditions a shared model on which series it is processing.",
         "This historical tutorial demonstrates a modeling setup, not evidence of profitable trading."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "A shared model needs series identity",
+          "body": "A symbol embedding conditions shared sequence-processing parameters on the identity of a series. This lets the model represent recurring patterns alongside differences between series without building an entirely separate network for each one."
+        },
+        {
+          "id": "example",
+          "title": "Example: keep time splits intact",
+          "body": "When comparing several series, split training and evaluation by time before constructing overlapping windows. Otherwise, neighboring observations can leak across the split and make apparent forecasting performance misleading."
+        },
+        {
+          "id": "limits",
+          "title": "Prediction error is not trading value",
+          "body": "This example teaches sequence modeling, not an investment strategy. A forecasting loss omits transaction costs, decisions, and changing market conditions, so it cannot establish economic value by itself."
+        }
       ]
     },
     "th": {
@@ -1246,7 +4032,46 @@
       "points": [
         "embedding ของสัญลักษณ์หุ้นช่วยบอกโมเดลร่วมว่ากำลังประมวลผลอนุกรมชุดใด",
         "ตัวอย่างตามยุคสมัยนี้สาธิตการสร้างโมเดล ไม่ได้เป็นหลักฐานว่ากลยุทธ์ซื้อขายทำกำไรได้"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "โมเดลร่วมต้องรู้ว่ากำลังดูอนุกรมใด",
+          "body": "Symbol embedding บอกตัวตนของอนุกรมให้ส่วนประมวลผลลำดับที่แชร์กัน ช่วยให้โมเดลแทนรูปแบบร่วมและความแตกต่างระหว่างอนุกรมได้ โดยไม่ต้องสร้างโครงข่ายใหม่แยกทุกชุด"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง แบ่งข้อมูลตามเวลาให้ถูก",
+          "body": "เมื่อเทียบหลายอนุกรม ควรแบ่งช่วงฝึกกับประเมินตามเวลาก่อนสร้างหน้าต่างที่ทับกัน ไม่เช่นนั้นข้อมูลใกล้เคียงอาจรั่วข้ามชุด และทำให้ผลพยากรณ์ดูดีเกินความสามารถที่ใช้กับอนาคตจริง"
+        },
+        {
+          "id": "limits",
+          "title": "ทำนายคลาดเคลื่อนน้อยไม่เท่ากับซื้อขายคุ้ม",
+          "body": "ตัวอย่างนี้สอนการสร้างโมเดลลำดับ ไม่ใช่กลยุทธ์ลงทุน ค่า loss พยากรณ์ไม่ได้รวมต้นทุนธุรกรรม การตัดสินใจ หรือสภาพตลาดที่เปลี่ยน จึงใช้ยืนยันความคุ้มค่าทางเศรษฐกิจโดยลำพังไม่ได้"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "process",
+      "en": {
+        "nodes": [
+          "Series identity",
+          "Symbol embedding",
+          "Shared recurrent model",
+          "Series prediction"
+        ],
+        "caption": "An identity embedding conditions shared sequence processing on the current series."
+      },
+      "th": {
+        "nodes": [
+          "ตัวตนอนุกรม",
+          "Symbol embedding",
+          "โมเดล Recurrent ร่วม",
+          "คำทำนายอนุกรม"
+        ],
+        "caption": "Embedding ระบุตัวตนช่วยให้ส่วนประมวลผลลำดับร่วมรู้ว่ากำลังดูอนุกรมชุดใด"
+      }
     }
   },
   {
@@ -1263,6 +4088,23 @@
       "points": [
         "Sequence preparation and target alignment are central to the example.",
         "The author explicitly distinguishes an RNN demonstration from solving stock prediction."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Build input windows and future targets",
+          "body": "An RNN processes a sequence through recurrent state, producing predictions from information in its input window. Preparing that window and placing the target at the intended future time are essential parts of the model definition."
+        },
+        {
+          "id": "example",
+          "title": "Example: compare against persistence",
+          "body": "For a time-series exercise, compare an RNN with a baseline that repeats the latest observed value. Inspect chronological holdout error to see whether learned temporal processing adds value beyond that simple reference."
+        },
+        {
+          "id": "limits",
+          "title": "Normalization can leak future information",
+          "body": "Fit preprocessing parameters on training data only, then apply them to held-out periods. Using the entire timeline to choose normalization can expose future information even if the prediction windows themselves appear correctly separated."
+        }
       ]
     },
     "th": {
@@ -1271,7 +4113,46 @@
       "points": [
         "การเตรียมลำดับและจัดตำแหน่งข้อมูลเป้าหมายเป็นส่วนสำคัญของตัวอย่าง",
         "ผู้เขียนแยกชัดว่าการสาธิต RNN ไม่ได้เท่ากับแก้ปัญหาพยากรณ์หุ้นได้แล้ว"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "สร้างหน้าต่างอินพุตกับเป้าหมายอนาคต",
+          "body": "RNN ประมวลผลลำดับผ่าน recurrent state แล้วสร้างคำทำนายจากข้อมูลในหน้าต่างอินพุต การกำหนดหน้าต่างและวางเป้าหมายไว้ที่เวลาอนาคตที่ต้องการเป็นส่วนสำคัญของนิยามโมเดล ไม่ใช่แค่ขั้นเตรียมข้อมูลทั่วไป"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง เทียบกับการใช้ค่าล่าสุด",
+          "body": "ในแบบฝึกหัดอนุกรมเวลา ลองเทียบ RNN กับ baseline ที่ใช้ค่าล่าสุดเป็นคำตอบ แล้วดูข้อผิดพลาดบนข้อมูลอนาคตที่กันไว้ เพื่อรู้ว่าการเรียนรู้ลำดับเพิ่มประโยชน์เหนือวิธีง่ายนี้หรือไม่"
+        },
+        {
+          "id": "limits",
+          "title": "การปรับสเกลอาจทำข้อมูลอนาคตรั่ว",
+          "body": "ควรหาพารามิเตอร์ปรับสเกลจากข้อมูลฝึกเท่านั้นแล้วใช้กับช่วงที่กันไว้ หากใช้ทั้งเส้นเวลาหาค่าปรับ อาจเปิดเผยข้อมูลอนาคตโดยไม่ตั้งใจ แม้หน้าต่างสำหรับทำนายดูเหมือนแยกถูกต้องแล้ว"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "process",
+      "en": {
+        "nodes": [
+          "Past observations",
+          "Input window",
+          "Recurrent state",
+          "Future target"
+        ],
+        "caption": "Chronological preparation prevents the input from accidentally containing future information."
+      },
+      "th": {
+        "nodes": [
+          "ข้อมูลอดีต",
+          "หน้าต่างอินพุต",
+          "Recurrent state",
+          "เป้าหมายอนาคต"
+        ],
+        "caption": "การเตรียมข้อมูลตามเวลาช่วยป้องกันไม่ให้อินพุตเผลอมีข้อมูลอนาคต"
+      }
     }
   },
   {
@@ -1288,6 +4169,23 @@
       "points": [
         "Different model families encode assumptions suited to different kinds of data and tasks.",
         "The article provides a historical starting point for following the more specialized surveys."
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "Match a model's structure to the data",
+          "body": "Convolutions reuse local patterns across space, recurrent networks carry state across steps, and generative models learn to produce data. These families provide different assumptions rather than a single ranking of intelligence."
+        },
+        {
+          "id": "example",
+          "title": "Example: choose an initial baseline",
+          "body": "For an image task, begin by examining spatial structure; for a sequence task, examine which history matters. A simple baseline helps reveal whether a more complex architecture actually addresses the problem's needs."
+        },
+        {
+          "id": "limits",
+          "title": "Separate historical milestones from current choices",
+          "body": "An introductory overview explains why a field developed, but not necessarily which software or model to deploy today. Use the conceptual distinctions as foundations and evaluate practical choices against the current task."
+        }
       ]
     },
     "th": {
@@ -1296,7 +4194,46 @@
       "points": [
         "โมเดลแต่ละตระกูลมีข้อสมมติที่เหมาะกับข้อมูลและงานต่างกัน",
         "บทความเป็นจุดเริ่มต้นตามบริบทของยุคก่อนอ่านบทสำรวจเฉพาะทางที่ตามมา"
+      ],
+      "sections": [
+        {
+          "id": "mechanism",
+          "title": "จับโครงสร้างโมเดลให้เหมาะกับข้อมูล",
+          "body": "Convolution ใช้รูปแบบย่อยซ้ำตามตำแหน่ง recurrent network ส่งสถานะข้ามเวลา ส่วน generative model เรียนรู้สร้างข้อมูล โมเดลแต่ละตระกูลมีข้อสมมติคนละแบบ ไม่ใช่บันไดอันดับความฉลาดเส้นเดียว"
+        },
+        {
+          "id": "example",
+          "title": "ตัวอย่าง เลือก Baseline เริ่มต้น",
+          "body": "งานภาพควรเริ่มดูโครงสร้างเชิงพื้นที่ ส่วนงานลำดับดูว่าประวัติส่วนใดจำเป็น Baseline ที่เรียบง่ายช่วยแยกได้ว่าการเพิ่มสถาปัตยกรรมซับซ้อนแก้ความต้องการของโจทย์จริง หรือเพียงเพิ่มจำนวนส่วนประกอบ"
+        },
+        {
+          "id": "limits",
+          "title": "แยกเหตุการณ์สำคัญออกจากตัวเลือกปัจจุบัน",
+          "body": "บทภาพรวมช่วยอธิบายว่าศาสตร์เติบโตมาอย่างไร แต่ไม่ได้บอกเสมอว่าควรใช้ซอฟต์แวร์หรือโมเดลใดวันนี้ ใช้ความแตกต่างเชิงแนวคิดเป็นพื้นฐาน แล้วทดสอบตัวเลือกใช้งานกับโจทย์ปัจจุบัน"
+        }
       ]
+    },
+    "updatedAt": "2026-12-23",
+    "figure": {
+      "kind": "hub",
+      "en": {
+        "nodes": [
+          "Task structure",
+          "Spatial patterns",
+          "Sequential history",
+          "Data generation"
+        ],
+        "caption": "Different model families encode different assumptions about the task's structure."
+      },
+      "th": {
+        "nodes": [
+          "โครงสร้างโจทย์",
+          "รูปแบบเชิงพื้นที่",
+          "ประวัติตามลำดับ",
+          "การสร้างข้อมูล"
+        ],
+        "caption": "โมเดลต่างตระกูลกำหนดข้อสมมติเรื่องโครงสร้างงานต่างกัน"
+      }
     }
   }
 ]

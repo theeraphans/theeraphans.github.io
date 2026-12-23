@@ -43,6 +43,7 @@
  const requested = new URL(location.href).searchParams.get('lang');
  setLanguage(['en','th'].includes(requested) ? requested : ['en','th'].includes(saved) ? saved : 'th',false);
  for(const button of document.querySelectorAll('[data-set-lang]')) button.addEventListener('click',()=>setLanguage(button.dataset.setLang));
+ for(const anchor of document.querySelectorAll('.mobile-contents a')) anchor.addEventListener('click',()=>anchor.closest('details').removeAttribute('open'));
  search?.addEventListener('input',filter);
  category?.addEventListener('change',filter);
  document.querySelector('#clear')?.addEventListener('click',()=>{search.value='';category.value='all';filter();search.focus();});

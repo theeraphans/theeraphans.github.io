@@ -28,3 +28,23 @@ test('catalog exposes all summaries and accessible filtering controls', async ()
  assert.ok(html.includes('role="status"'));
  assert.ok(html.includes('lang="th"'));
 });
+
+test('every article has a linked explanation, worked example, limitations and bilingual original diagram', async () => {
+ const data = JSON.parse(await readFile(new URL('data/articles.json',root),'utf8'));
+ for(const article of data){
+  for(const lang of ['en','th']){
+   assert.equal(article[lang].sections?.length,3,`${article.slug}: ${lang} sections`);
+   for(const section of article[lang].sections){assert.ok(section.title.length>3);assert.ok(section.body.length>70);}
+   assert.ok(article.figure[lang].caption.length>30);
+   const svg=await readFile(new URL(`images/${article.slug}-${lang}.svg`,root),'utf8');
+   assert.ok(svg.includes('<svg'));assert.ok(svg.includes('<title>'));
+  }
+  const html=await readFile(new URL(`${article.slug}.html`,root),'utf8');
+  for(const id of ['mechanism','example','limits','takeaways']){
+   assert.ok(html.includes(`id="${id}"`));assert.ok(html.includes(`href="#${id}"`));
+  }
+  assert.ok(html.includes('<figure'));
+  assert.ok(html.includes(`${article.slug}-th.svg`));
+  assert.ok(html.includes(`${article.slug}-en.svg`));
+ }
+});
