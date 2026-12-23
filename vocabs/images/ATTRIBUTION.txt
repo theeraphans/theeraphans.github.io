@@ -1,0 +1,28 @@
+Twemoji graphics by Twitter, Inc and other contributors, licensed under CC BY 4.0.
+https://github.com/twitter/twemoji/tree/v14.0.2
+https://creativecommons.org/licenses/by/4.0/
+SVG artwork is unmodified; displayed against app backgrounds.
+apple: 1f34e.svg
+banana: 1f34c.svg
+orange: 1f34a.svg
+cat: 1f408.svg
+dog: 1f415.svg
+fish: 1f41f.svg
+bird: 1f426.svg
+tree: 1f333.svg
+flower: 1f33c.svg
+book: 1f4d6.svg
+car: 1f697.svg
+bicycle: 1f6b2.svg
+house: 1f3e0.svg
+chair: 1fa91.svg
+bed: 1f6cf.svg
+cup: 2615.svg
+clock: 1f552.svg
+key: 1f511.svg
+umbrella: 2602.svg
+moon: 1f319.svg
+star: 2b50.svg
+sun: 2600.svg
+mountain: 26f0.svg
+elephant: 1f418.svg

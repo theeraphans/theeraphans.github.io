@@ -6735,14 +6735,23 @@
     {
       "word": "apple",
       "pos": "n.",
-      "ipa": "",
-      "meaning": "",
-      "syn": "",
-      "ant": "",
-      "coll": "",
-      "examples": [],
-      "tip": "",
-      "entryType": "reference",
+      "ipa": "/ˈæpl/",
+      "meaning": "แอปเปิล",
+      "syn": "ไม่ระบุ",
+      "ant": "ไม่ระบุ",
+      "coll": "a red apple, apple juice",
+      "examples": [
+        {
+          "en": "Would you like an apple?",
+          "th": "คุณอยากได้แอปเปิลไหม"
+        },
+        {
+          "en": "I put an apple in my bag.",
+          "th": "ฉันใส่แอปเปิลไว้ในกระเป๋า"
+        }
+      ],
+      "tip": "จำภาพผลแอปเปิลสีแดงกับเสียง แอพเพิล",
+      "entryType": "complete",
       "oxford": {
         "display": "apple",
         "levels": [
@@ -6759,6 +6768,11 @@
       "source": {
         "label": "The Oxford 3000 · A1",
         "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf#page=1"
+      },
+      "image": {
+        "file": "apple.svg",
+        "alt": "แอปเปิล",
+        "codepoint": "1f34e"
       }
     },
     {
@@ -7362,14 +7376,23 @@
     {
       "word": "banana",
       "pos": "n.",
-      "ipa": "",
-      "meaning": "",
-      "syn": "",
-      "ant": "",
-      "coll": "",
-      "examples": [],
-      "tip": "",
-      "entryType": "reference",
+      "ipa": "/bəˈnɑːnə/",
+      "meaning": "กล้วย",
+      "syn": "ไม่ระบุ",
+      "ant": "ไม่ระบุ",
+      "coll": "a ripe banana, banana bread",
+      "examples": [
+        {
+          "en": "I usually eat a banana after lunch.",
+          "th": "ฉันมักกินกล้วยหลังมื้อกลางวัน"
+        },
+        {
+          "en": "This banana is not ripe yet.",
+          "th": "กล้วยลูกนี้ยังไม่สุก"
+        }
+      ],
+      "tip": "เน้นเสียงกลางว่า บะ-นา-นะ และนึกถึงกล้วยโค้งสีเหลือง",
+      "entryType": "complete",
       "oxford": {
         "display": "banana",
         "levels": [
@@ -7386,6 +7409,11 @@
       "source": {
         "label": "The Oxford 3000 · A1",
         "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf#page=1"
+      },
+      "image": {
+        "file": "banana.svg",
+        "alt": "กล้วย",
+        "codepoint": "1f34c"
       }
     },
     {
@@ -7695,14 +7723,23 @@
     {
       "word": "bed",
       "pos": "n.",
-      "ipa": "",
-      "meaning": "",
-      "syn": "",
-      "ant": "",
-      "coll": "",
-      "examples": [],
-      "tip": "",
-      "entryType": "reference",
+      "ipa": "/bed/",
+      "meaning": "เตียง",
+      "syn": "ไม่ระบุ",
+      "ant": "ไม่ระบุ",
+      "coll": "go to bed, make the bed",
+      "examples": [
+        {
+          "en": "I am going to bed early tonight.",
+          "th": "คืนนี้ฉันจะเข้านอนเร็ว"
+        },
+        {
+          "en": "The cat is under the bed.",
+          "th": "แมวอยู่ใต้เตียง"
+        }
+      ],
+      "tip": "go to bed แปลว่าเข้านอน ไม่จำเป็นต้องมี the",
+      "entryType": "complete",
       "oxford": {
         "display": "bed",
         "levels": [
@@ -7719,6 +7756,11 @@
       "source": {
         "label": "The Oxford 3000 · A1",
         "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf#page=1"
+      },
+      "image": {
+        "file": "bed.svg",
+        "alt": "เตียง",
+        "codepoint": "1f6cf"
       }
     },
     {
@@ -8073,14 +8115,23 @@
     {
       "word": "bicycle",
       "pos": "n.",
-      "ipa": "",
-      "meaning": "",
-      "syn": "",
-      "ant": "",
-      "coll": "",
-      "examples": [],
-      "tip": "",
-      "entryType": "reference",
+      "ipa": "/ˈbaɪsɪkl/",
+      "meaning": "จักรยาน",
+      "syn": "ไม่ระบุ",
+      "ant": "ไม่ระบุ",
+      "coll": "ride a bicycle, a bicycle helmet",
+      "examples": [
+        {
+          "en": "I ride my bicycle to work.",
+          "th": "ฉันขี่จักรยานไปทำงาน"
+        },
+        {
+          "en": "Can I leave my bicycle here?",
+          "th": "ฉันจอดจักรยานไว้ที่นี่ได้ไหม"
+        }
+      ],
+      "tip": "bi- คือสอง ให้นึกถึงจักรยานสองล้อ",
+      "entryType": "complete",
       "oxford": {
         "display": "bicycle",
         "levels": [
@@ -8097,6 +8148,11 @@
       "source": {
         "label": "The Oxford 3000 · A1",
         "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf#page=1"
+      },
+      "image": {
+        "file": "bicycle.svg",
+        "alt": "จักรยาน",
+        "codepoint": "1f6b2"
       }
     },
     {
@@ -8195,14 +8251,23 @@
     {
       "word": "bird",
       "pos": "n.",
-      "ipa": "",
-      "meaning": "",
-      "syn": "",
-      "ant": "",
-      "coll": "",
-      "examples": [],
-      "tip": "",
-      "entryType": "reference",
+      "ipa": "/bɜːd/",
+      "meaning": "นก",
+      "syn": "ไม่ระบุ",
+      "ant": "ไม่ระบุ",
+      "coll": "a small bird, bird watching",
+      "examples": [
+        {
+          "en": "A bird is sitting in the tree.",
+          "th": "นกตัวหนึ่งเกาะอยู่บนต้นไม้"
+        },
+        {
+          "en": "I heard a bird outside my window.",
+          "th": "ฉันได้ยินเสียงนกนอกหน้าต่าง"
+        }
+      ],
+      "tip": "จับคู่ภาพนกกับเสียงเบิร์ด และ bird watching คือการดูนก",
+      "entryType": "complete",
       "oxford": {
         "display": "bird",
         "levels": [
@@ -8219,6 +8284,11 @@
       "source": {
         "label": "The Oxford 3000 · A1",
         "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf#page=1"
+      },
+      "image": {
+        "file": "bird.svg",
+        "alt": "นก",
+        "codepoint": "1f426"
       }
     },
     {
@@ -8426,15 +8496,24 @@
     },
     {
       "word": "book",
-      "pos": "n. / v.",
-      "ipa": "",
-      "meaning": "",
-      "syn": "",
-      "ant": "",
-      "coll": "",
-      "examples": [],
-      "tip": "",
-      "entryType": "reference",
+      "pos": "n.",
+      "ipa": "/bʊk/",
+      "meaning": "หนังสือ",
+      "syn": "ไม่ระบุ",
+      "ant": "ไม่ระบุ",
+      "coll": "read a book, a library book",
+      "examples": [
+        {
+          "en": "Can I borrow your book?",
+          "th": "ฉันยืมหนังสือคุณได้ไหม"
+        },
+        {
+          "en": "This book is easy to read.",
+          "th": "หนังสือเล่มนี้อ่านง่าย"
+        }
+      ],
+      "tip": "ในเกมภาพ book เป็นคำนามหนังสือ ต่างจากกริยา book ที่แปลว่าจอง",
+      "entryType": "complete",
       "oxford": {
         "display": "book",
         "levels": [
@@ -8457,6 +8536,11 @@
       "source": {
         "label": "The Oxford 3000 · A1, A2",
         "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf#page=1"
+      },
+      "image": {
+        "file": "book.svg",
+        "alt": "หนังสือ",
+        "codepoint": "1f4d6"
       }
     },
     {
@@ -9408,14 +9492,23 @@
     {
       "word": "car",
       "pos": "n.",
-      "ipa": "",
-      "meaning": "",
-      "syn": "",
-      "ant": "",
-      "coll": "",
-      "examples": [],
-      "tip": "",
-      "entryType": "reference",
+      "ipa": "/kɑː/",
+      "meaning": "รถยนต์",
+      "syn": "ไม่ระบุ",
+      "ant": "ไม่ระบุ",
+      "coll": "drive a car, park the car",
+      "examples": [
+        {
+          "en": "Where did you park the car?",
+          "th": "คุณจอดรถไว้ที่ไหน"
+        },
+        {
+          "en": "We can go in my car.",
+          "th": "เราไปรถฉันได้"
+        }
+      ],
+      "tip": "จำเป็นกลุ่ม drive a car ว่าขับรถยนต์",
+      "entryType": "complete",
       "oxford": {
         "display": "car",
         "levels": [
@@ -9432,6 +9525,11 @@
       "source": {
         "label": "The Oxford 3000 · A1",
         "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf#page=1"
+      },
+      "image": {
+        "file": "car.svg",
+        "alt": "รถยนต์",
+        "codepoint": "1f697"
       }
     },
     {
@@ -9553,14 +9651,23 @@
     {
       "word": "cat",
       "pos": "n.",
-      "ipa": "",
-      "meaning": "",
-      "syn": "",
-      "ant": "",
-      "coll": "",
-      "examples": [],
-      "tip": "",
-      "entryType": "reference",
+      "ipa": "/kæt/",
+      "meaning": "แมว",
+      "syn": "ไม่ระบุ",
+      "ant": "ไม่ระบุ",
+      "coll": "a pet cat, a black cat",
+      "examples": [
+        {
+          "en": "My cat is sleeping on the sofa.",
+          "th": "แมวของฉันกำลังนอนบนโซฟา"
+        },
+        {
+          "en": "Is that your cat?",
+          "th": "นั่นแมวของคุณหรือเปล่า"
+        }
+      ],
+      "tip": "จำภาพแมวกับเสียงแค็ทที่สั้นชัด",
+      "entryType": "complete",
       "oxford": {
         "display": "cat",
         "levels": [
@@ -9577,6 +9684,11 @@
       "source": {
         "label": "The Oxford 3000 · A1",
         "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf#page=1"
+      },
+      "image": {
+        "file": "cat.svg",
+        "alt": "แมว",
+        "codepoint": "1f408"
       }
     },
     {
@@ -9674,15 +9786,24 @@
     },
     {
       "word": "chair",
-      "pos": "n. / v.",
-      "ipa": "",
-      "meaning": "",
-      "syn": "",
-      "ant": "",
-      "coll": "",
-      "examples": [],
-      "tip": "",
-      "entryType": "reference",
+      "pos": "n.",
+      "ipa": "/tʃeə/",
+      "meaning": "เก้าอี้",
+      "syn": "ไม่ระบุ",
+      "ant": "ไม่ระบุ",
+      "coll": "a comfortable chair, pull up a chair",
+      "examples": [
+        {
+          "en": "Please take this chair.",
+          "th": "เชิญนั่งเก้าอี้ตัวนี้"
+        },
+        {
+          "en": "This chair is very comfortable.",
+          "th": "เก้าอี้ตัวนี้นั่งสบายมาก"
+        }
+      ],
+      "tip": "จำ chair กับภาพเก้าอี้หนึ่งตัวที่มีพนักพิง",
+      "entryType": "complete",
       "oxford": {
         "display": "chair",
         "levels": [
@@ -9705,6 +9826,11 @@
       "source": {
         "label": "The Oxford 3000 · A1, B2",
         "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf#page=1"
+      },
+      "image": {
+        "file": "chair.svg",
+        "alt": "เก้าอี้",
+        "codepoint": "1fa91"
       }
     },
     {
@@ -10169,14 +10295,23 @@
     {
       "word": "clock",
       "pos": "n.",
-      "ipa": "",
-      "meaning": "",
-      "syn": "",
-      "ant": "",
-      "coll": "",
-      "examples": [],
-      "tip": "",
-      "entryType": "reference",
+      "ipa": "/klɒk/",
+      "meaning": "นาฬิกาตั้งโต๊ะหรือติดผนัง",
+      "syn": "ไม่ระบุ",
+      "ant": "ไม่ระบุ",
+      "coll": "a wall clock, an alarm clock",
+      "examples": [
+        {
+          "en": "The clock on the wall is slow.",
+          "th": "นาฬิกาบนผนังเดินช้า"
+        },
+        {
+          "en": "I need a new alarm clock.",
+          "th": "ฉันต้องการนาฬิกาปลุกใหม่"
+        }
+      ],
+      "tip": "clock มักตั้งหรือแขวน ส่วน watch ใช้สวมข้อมือ",
+      "entryType": "complete",
       "oxford": {
         "display": "clock",
         "levels": [
@@ -10193,6 +10328,11 @@
       "source": {
         "label": "The Oxford 3000 · A1",
         "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf#page=1"
+      },
+      "image": {
+        "file": "clock.svg",
+        "alt": "นาฬิกาตั้งโต๊ะหรือติดผนัง",
+        "codepoint": "1f552"
       }
     },
     {
@@ -11075,14 +11215,23 @@
     {
       "word": "cup",
       "pos": "n.",
-      "ipa": "",
-      "meaning": "",
-      "syn": "",
-      "ant": "",
-      "coll": "",
-      "examples": [],
-      "tip": "",
-      "entryType": "reference",
+      "ipa": "/kʌp/",
+      "meaning": "ถ้วย",
+      "syn": "ไม่ระบุ",
+      "ant": "ไม่ระบุ",
+      "coll": "a cup of tea, a coffee cup",
+      "examples": [
+        {
+          "en": "Would you like a cup of tea?",
+          "th": "คุณอยากได้ชาสักถ้วยไหม"
+        },
+        {
+          "en": "Please put the cup on the table.",
+          "th": "กรุณาวางถ้วยบนโต๊ะ"
+        }
+      ],
+      "tip": "จำ a cup of ตามด้วยเครื่องดื่ม เช่น a cup of tea",
+      "entryType": "complete",
       "oxford": {
         "display": "cup",
         "levels": [
@@ -11099,6 +11248,11 @@
       "source": {
         "label": "The Oxford 3000 · A1",
         "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf#page=1"
+      },
+      "image": {
+        "file": "cup.svg",
+        "alt": "ถ้วย",
+        "codepoint": "2615"
       }
     },
     {
@@ -12091,14 +12245,23 @@
     {
       "word": "dog",
       "pos": "n.",
-      "ipa": "",
-      "meaning": "",
-      "syn": "",
-      "ant": "",
-      "coll": "",
-      "examples": [],
-      "tip": "",
-      "entryType": "reference",
+      "ipa": "/dɒɡ/",
+      "meaning": "สุนัข",
+      "syn": "ไม่ระบุ",
+      "ant": "ไม่ระบุ",
+      "coll": "walk the dog, a friendly dog",
+      "examples": [
+        {
+          "en": "I take my dog for a walk every morning.",
+          "th": "ฉันพาสุนัขไปเดินเล่นทุกเช้า"
+        },
+        {
+          "en": "Your dog is very friendly.",
+          "th": "สุนัขของคุณเป็นมิตรมาก"
+        }
+      ],
+      "tip": "จำ walk the dog ว่าพาสุนัขไปเดินเล่น",
+      "entryType": "complete",
       "oxford": {
         "display": "dog",
         "levels": [
@@ -12115,6 +12278,11 @@
       "source": {
         "label": "The Oxford 3000 · A1",
         "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf#page=1"
+      },
+      "image": {
+        "file": "dog.svg",
+        "alt": "สุนัข",
+        "codepoint": "1f415"
       }
     },
     {
@@ -12712,14 +12880,23 @@
     {
       "word": "elephant",
       "pos": "n.",
-      "ipa": "",
-      "meaning": "",
-      "syn": "",
-      "ant": "",
-      "coll": "",
-      "examples": [],
-      "tip": "",
-      "entryType": "reference",
+      "ipa": "/ˈelɪfənt/",
+      "meaning": "ช้าง",
+      "syn": "ไม่ระบุ",
+      "ant": "ไม่ระบุ",
+      "coll": "an elephant calf, a wild elephant",
+      "examples": [
+        {
+          "en": "The elephant is standing by the river.",
+          "th": "ช้างยืนอยู่ริมแม่น้ำ"
+        },
+        {
+          "en": "Have you ever seen a wild elephant?",
+          "th": "คุณเคยเห็นช้างป่าไหม"
+        }
+      ],
+      "tip": "เริ่มด้วยเสียงสระจึงใช้ an elephant และ calf คือลูกช้าง",
+      "entryType": "complete",
       "oxford": {
         "display": "elephant",
         "levels": [
@@ -12736,6 +12913,11 @@
       "source": {
         "label": "The Oxford 3000 · A1",
         "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf#page=1"
+      },
+      "image": {
+        "file": "elephant.svg",
+        "alt": "ช้าง",
+        "codepoint": "1f418"
       }
     },
     {
@@ -14384,15 +14566,24 @@
     },
     {
       "word": "fish",
-      "pos": "n. / v.",
-      "ipa": "",
-      "meaning": "",
-      "syn": "",
-      "ant": "",
-      "coll": "",
-      "examples": [],
-      "tip": "",
-      "entryType": "reference",
+      "pos": "n.",
+      "ipa": "/fɪʃ/",
+      "meaning": "ปลา",
+      "syn": "ไม่ระบุ",
+      "ant": "ไม่ระบุ",
+      "coll": "a small fish, tropical fish",
+      "examples": [
+        {
+          "en": "There is a fish in the pond.",
+          "th": "มีปลาอยู่ในบ่อ"
+        },
+        {
+          "en": "Can you see that colourful fish?",
+          "th": "คุณเห็นปลาสีสดตัวนั้นไหม"
+        }
+      ],
+      "tip": "เสียงท้าย fish คือ ช ไม่ใช่เสียง ส",
+      "entryType": "complete",
       "oxford": {
         "display": "fish",
         "levels": [
@@ -14415,6 +14606,11 @@
       "source": {
         "label": "The Oxford 3000 · A1, A2",
         "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf#page=2"
+      },
+      "image": {
+        "file": "fish.svg",
+        "alt": "ปลา",
+        "codepoint": "1f41f"
       }
     },
     {
@@ -14542,14 +14738,23 @@
     {
       "word": "flower",
       "pos": "n.",
-      "ipa": "",
-      "meaning": "",
-      "syn": "",
-      "ant": "",
-      "coll": "",
-      "examples": [],
-      "tip": "",
-      "entryType": "reference",
+      "ipa": "/ˈflaʊə/",
+      "meaning": "ดอกไม้",
+      "syn": "ไม่ระบุ",
+      "ant": "ไม่ระบุ",
+      "coll": "a beautiful flower, a flower garden",
+      "examples": [
+        {
+          "en": "This flower smells lovely.",
+          "th": "ดอกไม้นี้หอมมาก"
+        },
+        {
+          "en": "What is the name of this flower?",
+          "th": "ดอกไม้นี้ชื่ออะไร"
+        }
+      ],
+      "tip": "flower ออกเสียงเหมือน flour ที่แปลว่าแป้ง แต่ความหมายต่างกัน",
+      "entryType": "complete",
       "oxford": {
         "display": "flower",
         "levels": [
@@ -14566,6 +14771,11 @@
       "source": {
         "label": "The Oxford 3000 · A1",
         "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf#page=2"
+      },
+      "image": {
+        "file": "flower.svg",
+        "alt": "ดอกไม้",
+        "codepoint": "1f33c"
       }
     },
     {
@@ -16992,15 +17202,24 @@
     },
     {
       "word": "house",
-      "pos": "n. / v.",
-      "ipa": "",
-      "meaning": "",
-      "syn": "",
-      "ant": "",
-      "coll": "",
-      "examples": [],
-      "tip": "",
-      "entryType": "reference",
+      "pos": "n.",
+      "ipa": "/haʊs/",
+      "meaning": "บ้านที่เป็นตัวอาคาร",
+      "syn": "ไม่ระบุ",
+      "ant": "ไม่ระบุ",
+      "coll": "a small house, buy a house",
+      "examples": [
+        {
+          "en": "Their house is near the station.",
+          "th": "บ้านของพวกเขาอยู่ใกล้สถานี"
+        },
+        {
+          "en": "We are looking for a house with a garden.",
+          "th": "เรากำลังหาบ้านที่มีสวน"
+        }
+      ],
+      "tip": "house เน้นตัวบ้าน ส่วน home เน้นสถานที่ที่รู้สึกว่าเป็นบ้าน",
+      "entryType": "complete",
       "oxford": {
         "display": "house",
         "levels": [
@@ -17023,6 +17242,11 @@
       "source": {
         "label": "The Oxford 3000 · A1, B2",
         "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf#page=2"
+      },
+      "image": {
+        "file": "house.svg",
+        "alt": "บ้านที่เป็นตัวอาคาร",
+        "codepoint": "1f3e0"
       }
     },
     {
@@ -18112,15 +18336,24 @@
     },
     {
       "word": "key",
-      "pos": "n., adj. / v.",
-      "ipa": "",
-      "meaning": "",
-      "syn": "",
-      "ant": "",
-      "coll": "",
-      "examples": [],
-      "tip": "",
-      "entryType": "reference",
+      "pos": "n.",
+      "ipa": "/kiː/",
+      "meaning": "กุญแจ",
+      "syn": "ไม่ระบุ",
+      "ant": "ไม่ระบุ",
+      "coll": "a house key, a spare key",
+      "examples": [
+        {
+          "en": "Have you seen my key?",
+          "th": "คุณเห็นกุญแจของฉันไหม"
+        },
+        {
+          "en": "Keep a spare key somewhere safe.",
+          "th": "เก็บกุญแจสำรองไว้ในที่ปลอดภัย"
+        }
+      ],
+      "tip": "เสียง key เหมือน คีย์ และ a spare key คือกุญแจสำรอง",
+      "entryType": "complete",
       "oxford": {
         "display": "key",
         "levels": [
@@ -18143,6 +18376,11 @@
       "source": {
         "label": "The Oxford 3000 · A1, B1",
         "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf#page=2"
+      },
+      "image": {
+        "file": "key.svg",
+        "alt": "กุญแจ",
+        "codepoint": "1f511"
       }
     },
     {
@@ -20523,14 +20761,23 @@
     {
       "word": "mountain",
       "pos": "n.",
-      "ipa": "",
-      "meaning": "",
-      "syn": "",
-      "ant": "",
-      "coll": "",
-      "examples": [],
-      "tip": "",
-      "entryType": "reference",
+      "ipa": "/ˈmaʊntən/",
+      "meaning": "ภูเขา",
+      "syn": "ไม่ระบุ",
+      "ant": "ไม่ระบุ",
+      "coll": "climb a mountain, a mountain range",
+      "examples": [
+        {
+          "en": "We could see a mountain in the distance.",
+          "th": "เรามองเห็นภูเขาอยู่ไกล ๆ"
+        },
+        {
+          "en": "Have you ever climbed a mountain?",
+          "th": "คุณเคยปีนภูเขาไหม"
+        }
+      ],
+      "tip": "นึกถึงยอดสูงใหญ่ mountain มักสูงและใหญ่กว่า hill",
+      "entryType": "complete",
       "oxford": {
         "display": "mountain",
         "levels": [
@@ -20547,6 +20794,11 @@
       "source": {
         "label": "The Oxford 3000 · A1",
         "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf#page=2"
+      },
+      "image": {
+        "file": "mountain.svg",
+        "alt": "ภูเขา",
+        "codepoint": "26f0"
       }
     },
     {
@@ -22322,15 +22574,24 @@
     },
     {
       "word": "orange",
-      "pos": "n., adj.",
-      "ipa": "",
-      "meaning": "",
-      "syn": "",
-      "ant": "",
-      "coll": "",
-      "examples": [],
-      "tip": "",
-      "entryType": "reference",
+      "pos": "n.",
+      "ipa": "/ˈɒrɪndʒ/",
+      "meaning": "ส้ม",
+      "syn": "ไม่ระบุ",
+      "ant": "ไม่ระบุ",
+      "coll": "peel an orange, orange juice",
+      "examples": [
+        {
+          "en": "Would you like an orange?",
+          "th": "คุณอยากได้ส้มไหม"
+        },
+        {
+          "en": "I peeled an orange for you.",
+          "th": "ฉันปอกส้มให้คุณแล้ว"
+        }
+      ],
+      "tip": "ผลส้มและสีส้มใช้คำว่า orange เหมือนกัน",
+      "entryType": "complete",
       "oxford": {
         "display": "orange",
         "levels": [
@@ -22347,6 +22608,11 @@
       "source": {
         "label": "The Oxford 3000 · A1",
         "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf#page=3"
+      },
+      "image": {
+        "file": "orange.svg",
+        "alt": "ส้ม",
+        "codepoint": "1f34a"
       }
     },
     {
@@ -27579,15 +27845,24 @@
     },
     {
       "word": "star",
-      "pos": "n. / v.",
-      "ipa": "",
-      "meaning": "",
-      "syn": "",
-      "ant": "",
-      "coll": "",
-      "examples": [],
-      "tip": "",
-      "entryType": "reference",
+      "pos": "n.",
+      "ipa": "/stɑː/",
+      "meaning": "ดาว",
+      "syn": "ไม่ระบุ",
+      "ant": "ไม่ระบุ",
+      "coll": "a bright star, a shooting star",
+      "examples": [
+        {
+          "en": "Look at that bright star.",
+          "th": "ดูดาวสว่างดวงนั้นสิ"
+        },
+        {
+          "en": "I saw a shooting star last night.",
+          "th": "เมื่อคืนฉันเห็นดาวตก"
+        }
+      ],
+      "tip": "shooting star ใช้เรียกดาวตก แต่ไม่ได้หมายถึงดาวฤกษ์ที่กำลังร่วง",
+      "entryType": "complete",
       "oxford": {
         "display": "star",
         "levels": [
@@ -27610,6 +27885,11 @@
       "source": {
         "label": "The Oxford 3000 · A1, A2",
         "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf#page=3"
+      },
+      "image": {
+        "file": "star.svg",
+        "alt": "ดาว",
+        "codepoint": "2b50"
       }
     },
     {
@@ -28103,14 +28383,23 @@
     {
       "word": "sun",
       "pos": "n.",
-      "ipa": "",
-      "meaning": "",
-      "syn": "",
-      "ant": "",
-      "coll": "",
-      "examples": [],
-      "tip": "",
-      "entryType": "reference",
+      "ipa": "/sʌn/",
+      "meaning": "ดวงอาทิตย์",
+      "syn": "ไม่ระบุ",
+      "ant": "ไม่ระบุ",
+      "coll": "the rising sun, sit in the sun",
+      "examples": [
+        {
+          "en": "The sun is coming out.",
+          "th": "ดวงอาทิตย์กำลังโผล่ออกมา"
+        },
+        {
+          "en": "Let's sit out of the sun.",
+          "th": "ไปนั่งในที่ไม่โดนแดดกัน"
+        }
+      ],
+      "tip": "sun ออกเสียงเหมือน son ที่แปลว่าลูกชาย",
+      "entryType": "complete",
       "oxford": {
         "display": "sun",
         "levels": [
@@ -28127,6 +28416,11 @@
       "source": {
         "label": "The Oxford 3000 · A1",
         "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf#page=3"
+      },
+      "image": {
+        "file": "sun.svg",
+        "alt": "ดวงอาทิตย์",
+        "codepoint": "2600"
       }
     },
     {
@@ -30100,14 +30394,23 @@
     {
       "word": "tree",
       "pos": "n.",
-      "ipa": "",
-      "meaning": "",
-      "syn": "",
-      "ant": "",
-      "coll": "",
-      "examples": [],
-      "tip": "",
-      "entryType": "reference",
+      "ipa": "/triː/",
+      "meaning": "ต้นไม้",
+      "syn": "ไม่ระบุ",
+      "ant": "ไม่ระบุ",
+      "coll": "plant a tree, a tall tree",
+      "examples": [
+        {
+          "en": "We planted a tree in the garden.",
+          "th": "เราปลูกต้นไม้ในสวน"
+        },
+        {
+          "en": "Let's sit under that tree.",
+          "th": "ไปนั่งใต้ต้นไม้ต้นนั้นกัน"
+        }
+      ],
+      "tip": "ลากเสียง อี ใน tree ให้นึกถึงต้นไม้ที่ยืดสูง",
+      "entryType": "complete",
       "oxford": {
         "display": "tree",
         "levels": [
@@ -30124,6 +30427,11 @@
       "source": {
         "label": "The Oxford 3000 · A1",
         "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf#page=4"
+      },
+      "image": {
+        "file": "tree.svg",
+        "alt": "ต้นไม้",
+        "codepoint": "1f333"
       }
     },
     {
@@ -30524,14 +30832,23 @@
     {
       "word": "umbrella",
       "pos": "n.",
-      "ipa": "",
-      "meaning": "",
-      "syn": "",
-      "ant": "",
-      "coll": "",
-      "examples": [],
-      "tip": "",
-      "entryType": "reference",
+      "ipa": "/ʌmˈbrelə/",
+      "meaning": "ร่ม",
+      "syn": "ไม่ระบุ",
+      "ant": "ไม่ระบุ",
+      "coll": "open an umbrella, carry an umbrella",
+      "examples": [
+        {
+          "en": "Take an umbrella in case it rains.",
+          "th": "พกร่มไปเผื่อฝนตก"
+        },
+        {
+          "en": "Can we share your umbrella?",
+          "th": "เราขอใช้ร่มกับคุณด้วยได้ไหม"
+        }
+      ],
+      "tip": "ขึ้นต้นด้วยเสียงสระจึงใช้ an umbrella",
+      "entryType": "complete",
       "oxford": {
         "display": "umbrella",
         "levels": [
@@ -30548,6 +30865,11 @@
       "source": {
         "label": "The Oxford 3000 · A1",
         "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf#page=4"
+      },
+      "image": {
+        "file": "umbrella.svg",
+        "alt": "ร่ม",
+        "codepoint": "2602"
       }
     },
     {
@@ -45934,14 +46256,23 @@
     {
       "word": "moon",
       "pos": "n.",
-      "ipa": "",
-      "meaning": "",
-      "syn": "",
-      "ant": "",
-      "coll": "",
-      "examples": [],
-      "tip": "",
-      "entryType": "reference",
+      "ipa": "/muːn/",
+      "meaning": "ดวงจันทร์",
+      "syn": "ไม่ระบุ",
+      "ant": "ไม่ระบุ",
+      "coll": "the full moon, moonlight",
+      "examples": [
+        {
+          "en": "The moon looks bright tonight.",
+          "th": "คืนนี้ดวงจันทร์ดูสว่าง"
+        },
+        {
+          "en": "Can you see the moon from here?",
+          "th": "คุณเห็นดวงจันทร์จากตรงนี้ไหม"
+        }
+      ],
+      "tip": "นึกถึงดวงจันทร์แล้วลากเสียง อู ยาวใน moon",
+      "entryType": "complete",
       "oxford": {
         "display": "moon",
         "levels": [
@@ -45958,6 +46289,11 @@
       "source": {
         "label": "The Oxford 3000 · A2",
         "url": "https://www.oxfordlearnersdictionaries.com/external/pdf/wordlists/oxford-3000-5000/The_Oxford_3000_by_CEFR_level.pdf#page=6"
+      },
+      "image": {
+        "file": "moon.svg",
+        "alt": "ดวงจันทร์",
+        "codepoint": "1f319"
       }
     },
     {

@@ -1,0 +1,98 @@
+[
+  {
+    "word": "apple",
+    "codepoint": "1f34e"
+  },
+  {
+    "word": "banana",
+    "codepoint": "1f34c"
+  },
+  {
+    "word": "orange",
+    "codepoint": "1f34a"
+  },
+  {
+    "word": "cat",
+    "codepoint": "1f408"
+  },
+  {
+    "word": "dog",
+    "codepoint": "1f415"
+  },
+  {
+    "word": "fish",
+    "codepoint": "1f41f"
+  },
+  {
+    "word": "bird",
+    "codepoint": "1f426"
+  },
+  {
+    "word": "tree",
+    "codepoint": "1f333"
+  },
+  {
+    "word": "flower",
+    "codepoint": "1f33c"
+  },
+  {
+    "word": "book",
+    "codepoint": "1f4d6"
+  },
+  {
+    "word": "car",
+    "codepoint": "1f697"
+  },
+  {
+    "word": "bicycle",
+    "codepoint": "1f6b2"
+  },
+  {
+    "word": "house",
+    "codepoint": "1f3e0"
+  },
+  {
+    "word": "chair",
+    "codepoint": "1fa91"
+  },
+  {
+    "word": "bed",
+    "codepoint": "1f6cf"
+  },
+  {
+    "word": "cup",
+    "codepoint": "2615"
+  },
+  {
+    "word": "clock",
+    "codepoint": "1f552"
+  },
+  {
+    "word": "key",
+    "codepoint": "1f511"
+  },
+  {
+    "word": "umbrella",
+    "codepoint": "2602"
+  },
+  {
+    "word": "moon",
+    "codepoint": "1f319"
+  },
+  {
+    "word": "star",
+    "codepoint": "2b50"
+  },
+  {
+    "word": "sun",
+    "codepoint": "2600"
+  },
+  {
+    "word": "mountain",
+    "codepoint": "26f0"
+  },
+  {
+    "word": "elephant",
+    "codepoint": "1f418"
+  }
+]
