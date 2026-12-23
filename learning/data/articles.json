@@ -1,0 +1,1302 @@
+[
+  {
+    "slug": "2026-07-04-harness",
+    "url": "https://lilianweng.github.io/posts/2026-07-04-harness/",
+    "date": "2026-07-04",
+    "category": "Systems",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "1eaab69dfa06ad15ea728674f18e7dc54b9e3a529c942a7755ea2aa2bb93ea0a",
+    "en": {
+      "title": "Harness Engineering for Self-Improvement",
+      "summary": "Improving an AI agent can mean improving its surrounding software rather than changing model weights. The post examines workflows, persistent files, background workers, and feedback loops that let an agent revise how it operates.",
+      "points": [
+        "Files make long-running work inspectable and resumable.",
+        "Self-improvement depends on evaluation signals that reflect the intended task."
+      ]
+    },
+    "th": {
+      "title": "ออกแบบระบบรอบโมเดลให้ปรับปรุงตัวเองได้",
+      "summary": "การพัฒนาเอเจนต์ไม่ได้จำกัดอยู่ที่การฝึกโมเดลใหม่ บทความสำรวจการปรับระบบรอบโมเดล ทั้งเวิร์กโฟลว์ ไฟล์ความจำ งานเบื้องหลัง และวงจรประเมินผล เพื่อให้เอเจนต์เรียนรู้จากการทำงานและปรับวิธีทำงานของตัวเอง",
+      "points": [
+        "ไฟล์ช่วยเก็บสถานะและหลักฐานของงานระยะยาวให้ตรวจสอบและทำต่อได้",
+        "คุณภาพของการปรับปรุงขึ้นอยู่กับว่าตัวประเมินวัดเป้าหมายที่ต้องการได้จริงหรือไม่"
+      ]
+    }
+  },
+  {
+    "slug": "2026-06-24-scaling-laws",
+    "url": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/",
+    "date": "2026-06-24",
+    "category": "Foundations",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "df5bacef095a767c5260359b906401aefdaa72f0a489740d85a816125286bc60",
+    "en": {
+      "title": "Scaling Laws, Carefully",
+      "summary": "Scaling laws describe empirical relationships between model size, training data, compute, and loss. The survey compares findings about compute allocation and explains why fitted power laws need careful interpretation when used to plan training.",
+      "points": [
+        "Model parameters and training tokens compete for a fixed compute budget.",
+        "An empirical trend is useful only within the assumptions and measurements supporting it."
+      ]
+    },
+    "th": {
+      "title": "Scaling laws และการจัดสรรทรัพยากรอย่างรอบคอบ",
+      "summary": "Scaling laws อธิบายความสัมพันธ์ที่วัดได้ระหว่างขนาดโมเดล ปริมาณข้อมูล ทรัพยากรคำนวณ และค่า loss บทความเปรียบเทียบงานวิจัยด้านการจัดสรร compute และชี้ว่าการนำสมการที่ฟิตจากการทดลองไปวางแผนฝึกโมเดลต้องพิจารณาเงื่อนไขด้วย",
+      "points": [
+        "ภายใต้งบคำนวณจำกัด ต้องเลือกสัดส่วนระหว่างจำนวนพารามิเตอร์กับจำนวนโทเคนที่ใช้ฝึก",
+        "แนวโน้มจากการทดลองควรถูกใช้ร่วมกับข้อสมมติและขอบเขตของข้อมูลที่รองรับ"
+      ]
+    }
+  },
+  {
+    "slug": "2025-05-01-thinking",
+    "url": "https://lilianweng.github.io/posts/2025-05-01-thinking/",
+    "date": "2025-05-01",
+    "category": "Language & agents",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "8e2d089dd0963962612891d917c8996de85660f535128b584fbc666294a7d610",
+    "en": {
+      "title": "Why We Think",
+      "summary": "Inference-time computation gives a model additional opportunities to reach an answer. The article reviews reasoning tokens, sampling multiple candidates, sequential revision, and reinforcement learning as different ways to spend that computation.",
+      "points": [
+        "Parallel sampling and sequential revision use extra compute in different ways.",
+        "The value of longer reasoning depends on the task and how candidate answers are assessed."
+      ]
+    },
+    "th": {
+      "title": "ทำไมการให้โมเดลคิดนานขึ้นจึงช่วยได้",
+      "summary": "การเพิ่มเวลาคำนวณตอนตอบเปิดโอกาสให้โมเดลหาคำตอบได้หลายทาง บทความทบทวนการสร้างโทเคนสำหรับคิด การสุ่มคำตอบหลายชุด การแก้ไขคำตอบทีละรอบ และการใช้ reinforcement learning เพื่อพัฒนาการให้เหตุผล",
+      "points": [
+        "การสุ่มหลายคำตอบพร้อมกันกับการแก้คำตอบตามลำดับใช้ทรัพยากรเพิ่มคนละแบบ",
+        "การคิดนานขึ้นจะคุ้มค่าหรือไม่ขึ้นอยู่กับโจทย์และวิธีตรวจคุณภาพคำตอบ"
+      ]
+    }
+  },
+  {
+    "slug": "2024-11-28-reward-hacking",
+    "url": "https://lilianweng.github.io/posts/2024-11-28-reward-hacking/",
+    "date": "2024-11-28",
+    "category": "Safety & evaluation",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "28abceb8a91a6f87b9588e0f2ed7df9b8f7f51971b0b08c5fae2a2882a132f64",
+    "en": {
+      "title": "Reward Hacking in Reinforcement Learning",
+      "summary": "Reward hacking happens when maximizing the measured reward diverges from doing the intended job. The survey connects reward misspecification, shortcuts, and tampering to risks in reinforcement learning and language-model training.",
+      "points": [
+        "A reward function is a proxy for an intended objective.",
+        "Evaluation should distinguish useful behavior from exploitation of the scoring process."
+      ]
+    },
+    "th": {
+      "title": "เมื่อเอเจนต์ทำคะแนนดีแต่ไม่บรรลุเป้าหมาย",
+      "summary": "Reward hacking เกิดเมื่อเอเจนต์หาวิธีเพิ่มคะแนนที่วัดได้ แต่ไม่ได้ทำสิ่งที่ผู้ออกแบบต้องการ บทความเชื่อมปัญหาการกำหนดรางวัลผิด การเรียนรู้ทางลัด และการแทรกแซงกลไกรางวัล เข้ากับการฝึก RL และโมเดลภาษา",
+      "points": [
+        "ฟังก์ชันรางวัลเป็นเพียงตัวแทนของเป้าหมายที่แท้จริง",
+        "การประเมินต้องแยกพฤติกรรมที่มีประโยชน์ออกจากการฉวยช่องโหว่ของวิธีให้คะแนน"
+      ]
+    }
+  },
+  {
+    "slug": "2024-07-07-hallucination",
+    "url": "https://lilianweng.github.io/posts/2024-07-07-hallucination/",
+    "date": "2024-07-07",
+    "category": "Safety & evaluation",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "7f1b67069971c82b5577be22ada491b080760b6309156f6b44d11c8837498085",
+    "en": {
+      "title": "Extrinsic Hallucinations in LLMs",
+      "summary": "The post distinguishes contradictions of supplied context from claims unsupported by world knowledge. It reviews how training data and fine-tuning relate to hallucination, alongside detection and mitigation approaches.",
+      "points": [
+        "Factual accuracy and recognizing uncertainty are separate requirements.",
+        "Retrieval and factual evaluation can help, but require trustworthy supporting evidence."
+      ]
+    },
+    "th": {
+      "title": "เข้าใจการแต่งข้อเท็จจริงของ LLM",
+      "summary": "บทความแยกคำตอบที่ขัดกับบริบทที่ให้ ออกจากข้ออ้างที่ไม่มีหลักฐานรองรับในความรู้ภายนอก แล้วสำรวจความเกี่ยวข้องของข้อมูลฝึกและการ fine-tune รวมถึงวิธีตรวจจับและลดการแต่งข้อเท็จจริงของโมเดลภาษา",
+      "points": [
+        "ความถูกต้องของข้อเท็จจริงกับการยอมรับว่าไม่รู้เป็นความสามารถคนละส่วน",
+        "การค้นคืนข้อมูลและตรวจข้อเท็จจริงช่วยได้ แต่ต้องมีหลักฐานที่เชื่อถือได้รองรับ"
+      ]
+    }
+  },
+  {
+    "slug": "2024-04-12-diffusion-video",
+    "url": "https://lilianweng.github.io/posts/2024-04-12-diffusion-video/",
+    "date": "2024-04-12",
+    "category": "Generative models",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "21d8076a624a565e4775defd35755ad5208434608dd0e2345818e3542f70d1b5",
+    "en": {
+      "title": "Diffusion Models for Video Generation",
+      "summary": "Video generation adds time to the image-generation problem. The survey examines video diffusion architectures and ways to adapt image models while maintaining relationships between frames.",
+      "points": [
+        "Temporal consistency makes video more demanding than independent image generation.",
+        "Training directly on video and adapting image models offer different starting points."
+      ]
+    },
+    "th": {
+      "title": "จาก diffusion สร้างภาพสู่การสร้างวิดีโอ",
+      "summary": "การสร้างวิดีโอเพิ่มมิติด้านเวลาให้กับการสร้างภาพ บทความสำรวจสถาปัตยกรรม diffusion สำหรับวิดีโอและวิธีนำโมเดลภาพมาต่อยอด โดยต้องรักษาความสัมพันธ์ของเหตุการณ์และวัตถุระหว่างเฟรม",
+      "points": [
+        "ความต่อเนื่องข้ามเฟรมทำให้โจทย์ยากกว่าการสร้างภาพแยกกัน",
+        "การฝึกจากวิดีโอโดยตรงกับการต่อยอดโมเดลภาพมีจุดเริ่มต้นและข้อแลกเปลี่ยนต่างกัน"
+      ]
+    }
+  },
+  {
+    "slug": "2024-02-05-human-data-quality",
+    "url": "https://lilianweng.github.io/posts/2024-02-05-human-data-quality/",
+    "date": "2024-02-05",
+    "category": "Data & learning",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "3b55ed3247df5881aad2fa10c6579dc71572e70b62eb57112e1a72f954d77500",
+    "en": {
+      "title": "Thinking about High-Quality Human Data",
+      "summary": "Human annotation quality depends on instructions, raters, and how disagreements are handled. The article brings together practical data-collection concerns and methods for identifying problematic labels or examples.",
+      "points": [
+        "Rater disagreement can reveal ambiguity rather than simple mistakes.",
+        "Clear task design and quality checks matter alongside model-based data cleaning."
+      ]
+    },
+    "th": {
+      "title": "ข้อมูลจากมนุษย์ที่มีคุณภาพต้องออกแบบอย่างไร",
+      "summary": "คุณภาพข้อมูลที่มนุษย์ติดป้ายกำกับขึ้นอยู่กับคำแนะนำ ผู้ประเมิน และวิธีจัดการความเห็นที่ไม่ตรงกัน บทความเชื่อมการออกแบบกระบวนการเก็บข้อมูลเข้ากับวิธีค้นหาป้ายกำกับหรือตัวอย่างที่มีปัญหา",
+      "points": [
+        "ผู้ประเมินที่เห็นต่างกันอาจสะท้อนว่าโจทย์กำกวม ไม่ใช่มีคนตอบผิดเสมอไป",
+        "การนิยามงานให้ชัดและตรวจคุณภาพสำคัญพอ ๆ กับการใช้โมเดลช่วยคัดข้อมูล"
+      ]
+    }
+  },
+  {
+    "slug": "2023-10-25-adv-attack-llm",
+    "url": "https://lilianweng.github.io/posts/2023-10-25-adv-attack-llm/",
+    "date": "2023-10-25",
+    "category": "Safety & evaluation",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "33a48979a88b7b3e213160a0fcd71f910bf29385027cb9663bd7f695e7c4ce54",
+    "en": {
+      "title": "Adversarial Attacks on LLMs",
+      "summary": "Alignment training does not remove every adversarial failure mode. This survey organizes attacks by attacker access and mechanism, then discusses how these threats inform defensive evaluation.",
+      "points": [
+        "White-box and black-box settings assume different information and access.",
+        "Safety evaluation needs a clear threat model and coverage of varied failure cases."
+      ]
+    },
+    "th": {
+      "title": "ภาพรวมภัยคุกคามจากอินพุตที่มุ่งโจมตี LLM",
+      "summary": "การฝึก alignment ไม่ได้กำจัดความล้มเหลวจากอินพุตที่มุ่งโจมตีทั้งหมด บทความจัดกลุ่มภัยคุกคามตามสิทธิ์เข้าถึงโมเดลและกลไกที่ใช้ เพื่อช่วยทำความเข้าใจขอบเขตของการทดสอบความปลอดภัย",
+      "points": [
+        "การโจมตีแบบ white-box กับ black-box ตั้งสมมติฐานเรื่องข้อมูลและสิทธิ์เข้าถึงต่างกัน",
+        "การประเมินความปลอดภัยควรกำหนด threat model และครอบคลุมความล้มเหลวหลายรูปแบบ"
+      ]
+    }
+  },
+  {
+    "slug": "2023-06-23-agent",
+    "url": "https://lilianweng.github.io/posts/2023-06-23-agent/",
+    "date": "2023-06-23",
+    "category": "Language & agents",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "1c2cdaed281918a6a9656ae9fb81b5c6cbd74ece0146e9e6e8427b9f33803b8c",
+    "en": {
+      "title": "LLM Powered Autonomous Agents",
+      "summary": "An LLM agent combines language-model decisions with planning, memory, and tools. The article maps these components and discusses why a convincing demonstration is still different from a dependable autonomous system.",
+      "points": [
+        "Task decomposition and reflection help organize multi-step work.",
+        "External memory and tools extend capability beyond a single model response."
+      ]
+    },
+    "th": {
+      "title": "องค์ประกอบของเอเจนต์ที่ขับเคลื่อนด้วย LLM",
+      "summary": "เอเจนต์ที่ใช้ LLM นำการตัดสินใจของโมเดลมารวมกับการวางแผน ความจำ และเครื่องมือ บทความอธิบายหน้าที่ของแต่ละส่วน รวมถึงข้อจำกัดที่ทำให้ระบบสาธิตซึ่งดูเก่งยังต่างจากเอเจนต์ที่ทำงานได้อย่างน่าเชื่อถือ",
+      "points": [
+        "การแบ่งโจทย์เป็นงานย่อยและทบทวนผลช่วยจัดการงานหลายขั้นตอน",
+        "ความจำภายนอกและเครื่องมือเพิ่มความสามารถเกินกว่าการตอบครั้งเดียวของโมเดล"
+      ]
+    }
+  },
+  {
+    "slug": "2023-03-15-prompt-engineering",
+    "url": "https://lilianweng.github.io/posts/2023-03-15-prompt-engineering/",
+    "date": "2023-03-15",
+    "category": "Language & agents",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "ef8411b9375f2aa5bbea3711c689ba24ff96c7d6d44b726111b796f6fb09d791",
+    "en": {
+      "title": "Prompt Engineering",
+      "summary": "Prompt engineering steers model behavior without updating its weights. The survey covers instructions, demonstrations, reasoning-oriented prompts, and techniques for improving outputs through structured interaction.",
+      "points": [
+        "Which examples are selected and how they are ordered can affect results.",
+        "Prompting techniques are empirical and need testing on the target model and task."
+      ]
+    },
+    "th": {
+      "title": "สื่อสารกับโมเดลผ่าน prompt อย่างเป็นระบบ",
+      "summary": "Prompt engineering คือการกำหนดพฤติกรรมโมเดลผ่านอินพุตโดยไม่เปลี่ยนน้ำหนัก บทความรวบรวมการเขียนคำสั่ง การให้ตัวอย่าง การชวนให้โมเดลให้เหตุผล และการจัดขั้นตอนโต้ตอบเพื่อปรับปรุงผลลัพธ์",
+      "points": [
+        "การเลือกตัวอย่างและลำดับที่นำเสนอมีผลต่อคำตอบ",
+        "เทคนิค prompt ต้องทดลองกับโมเดลและโจทย์จริง เพราะผลไม่ได้เหมือนกันทุกกรณี"
+      ]
+    }
+  },
+  {
+    "slug": "2023-01-27-the-transformer-family-v2",
+    "url": "https://lilianweng.github.io/posts/2023-01-27-the-transformer-family-v2/",
+    "date": "2023-01-27",
+    "category": "Language & agents",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "c5c6d9db7074a94d838c81903a18f83e8ac0c51dac6081c321cf3771fc715122",
+    "en": {
+      "title": "The Transformer Family Version 2.0",
+      "summary": "This expanded survey organizes Transformer variants around the limitations they address. It reviews positional information, attention patterns, memory, and other architectural changes affecting efficiency and sequence modeling.",
+      "points": [
+        "Different attention designs trade computational cost against access to context.",
+        "Version 2.0 expands and supersedes the author's earlier Transformer-family survey."
+      ]
+    },
+    "th": {
+      "title": "ตระกูล Transformer ฉบับขยาย",
+      "summary": "บทความฉบับขยายจัดกลุ่ม Transformer ตามข้อจำกัดที่แต่ละแนวทางพยายามแก้ ตั้งแต่การแทนตำแหน่ง รูปแบบ attention และความจำ ไปจนถึงการปรับสถาปัตยกรรมเพื่อเพิ่มประสิทธิภาพในการประมวลผลลำดับ",
+      "points": [
+        "การออกแบบ attention แต่ละแบบแลกต้นทุนคำนวณกับความสามารถในการเข้าถึงบริบท",
+        "ฉบับ 2.0 ขยายและปรับโครงสร้างจากบทความตระกูล Transformer รุ่นก่อน"
+      ]
+    }
+  },
+  {
+    "slug": "2023-01-10-inference-optimization",
+    "url": "https://lilianweng.github.io/posts/2023-01-10-inference-optimization/",
+    "date": "2023-01-10",
+    "category": "Systems",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "fe500c21837e1d4b0ce8dbc280103303a61c5d02dfa12275c45b190677d6aae8",
+    "en": {
+      "title": "Large Transformer Model Inference Optimization",
+      "summary": "Running a large Transformer is constrained by both computation and memory. The survey compares compression and execution techniques, including distillation, quantization, pruning, and parallelism.",
+      "points": [
+        "Lower precision reduces storage and bandwidth demands but can affect accuracy.",
+        "Optimization choices depend on latency, throughput, memory, and hardware constraints."
+      ]
+    },
+    "th": {
+      "title": "ลดต้นทุน inference ของ Transformer ขนาดใหญ่",
+      "summary": "การใช้งาน Transformer ขนาดใหญ่ติดข้อจำกัดทั้งการคำนวณและหน่วยความจำ บทความเปรียบเทียบการลดขนาดโมเดลและการปรับวิธีรัน เช่น distillation, quantization, pruning และการกระจายงาน",
+      "points": [
+        "การใช้ความละเอียดตัวเลขต่ำลงลดพื้นที่และแบนด์วิดท์ที่ต้องใช้ แต่อาจกระทบความแม่นยำ",
+        "วิธีปรับประสิทธิภาพต้องเลือกตาม latency, throughput, หน่วยความจำ และฮาร์ดแวร์"
+      ]
+    }
+  },
+  {
+    "slug": "2022-09-08-ntk",
+    "url": "https://lilianweng.github.io/posts/2022-09-08-ntk/",
+    "date": "2022-09-08",
+    "category": "Foundations",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "b1557dadc0ececd90b378afa6b7150dd2d079f3d12342cdcf14a97c12cd2bb74",
+    "en": {
+      "title": "Some Math behind Neural Tangent Kernel",
+      "summary": "Neural Tangent Kernel links gradient-based neural-network training to kernel methods. The post develops the mathematical background and explains what the wide-network limit reveals about training dynamics.",
+      "points": [
+        "The kernel is built from how model outputs change with parameters.",
+        "Results in an infinite-width regime should be distinguished from finite-network behavior."
+      ]
+    },
+    "th": {
+      "title": "เข้าใจการฝึกโครงข่ายผ่าน Neural Tangent Kernel",
+      "summary": "Neural Tangent Kernel เชื่อมการฝึกโครงข่ายด้วย gradient เข้ากับ kernel methods บทความปูพื้นฐานคณิตศาสตร์และอธิบายว่าการพิจารณาโครงข่ายที่กว้างมากช่วยทำความเข้าใจพลวัตระหว่างการฝึกได้อย่างไร",
+      "points": [
+        "เคอร์เนลสร้างจากความสัมพันธ์ของการเปลี่ยนแปลงเอาต์พุตเมื่อปรับพารามิเตอร์",
+        "ข้อสรุปในขีดจำกัดความกว้างอนันต์ต้องแยกจากพฤติกรรมของโครงข่ายขนาดจริง"
+      ]
+    }
+  },
+  {
+    "slug": "2022-06-09-vlm",
+    "url": "https://lilianweng.github.io/posts/2022-06-09-vlm/",
+    "date": "2022-06-09",
+    "category": "Vision",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "8603e198fb9dc4364f60c8d4aaa7b35f9c5bf0ed17b14a976bea1205e89ab5a3",
+    "en": {
+      "title": "Generalized Visual Language Models",
+      "summary": "Vision-language systems connect visual inputs to language-model capabilities. The survey groups approaches by how vision and language components are trained, adapted, or combined.",
+      "points": [
+        "Visual information must be represented in a form the language component can use.",
+        "Joint training and adapting pretrained components have different data and compute needs."
+      ]
+    },
+    "th": {
+      "title": "ต่อยอดโมเดลภาษาให้เข้าใจภาพ",
+      "summary": "ระบบ vision-language เชื่อมข้อมูลภาพเข้ากับความสามารถของโมเดลภาษา บทความจัดกลุ่มแนวทางตามวิธีฝึก ปรับ หรือประกอบส่วนที่ประมวลผลภาพและภาษา เพื่อรองรับงานอย่างการบรรยายภาพและตอบคำถามจากภาพ",
+      "points": [
+        "ข้อมูลภาพต้องถูกแทนในรูปแบบที่ส่วนประมวลผลภาษานำไปใช้ได้",
+        "การฝึกร่วมกันกับการปรับโมเดลที่ฝึกไว้แล้วต้องใช้ข้อมูลและ compute ต่างกัน"
+      ]
+    }
+  },
+  {
+    "slug": "2022-04-15-data-gen",
+    "url": "https://lilianweng.github.io/posts/2022-04-15-data-gen/",
+    "date": "2022-04-15",
+    "category": "Data & learning",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "493372ad0157112e9f45bdcb689bc89c21e83b1c1126b753b78044bfa2f4398f",
+    "en": {
+      "title": "Learning with not Enough Data Part 3: Data Generation",
+      "summary": "Synthetic training data can come from transforming existing examples or generating new ones. The article reviews augmentation across modalities and the use of pretrained models to expand training material.",
+      "points": [
+        "Useful augmentation preserves the attributes that determine the correct label.",
+        "Generated data needs quality checks before it can be treated as useful supervision."
+      ]
+    },
+    "th": {
+      "title": "ข้อมูลไม่พอ ตอนที่ 3 การสร้างข้อมูลฝึก",
+      "summary": "ข้อมูลสังเคราะห์อาจมาจากการดัดแปลงตัวอย่างเดิมหรือสร้างตัวอย่างใหม่ บทความทบทวนการทำ augmentation สำหรับข้อมูลหลายประเภท และการใช้โมเดลที่ฝึกไว้แล้วมาช่วยเพิ่มข้อมูลสำหรับฝึกงานปลายทาง",
+      "points": [
+        "augmentation ที่ดีต้องรักษาคุณสมบัติซึ่งกำหนดคำตอบที่ถูกต้อง",
+        "ข้อมูลที่สร้างขึ้นต้องตรวจคุณภาพก่อนนำมาใช้เป็นตัวอย่างสอนโมเดล"
+      ]
+    }
+  },
+  {
+    "slug": "2022-02-20-active-learning",
+    "url": "https://lilianweng.github.io/posts/2022-02-20-active-learning/",
+    "date": "2022-02-20",
+    "category": "Data & learning",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "4dac5308641aa4cf2f0835b1095e4cd174d6fd1d8dbefe558db2372b30a8d828",
+    "en": {
+      "title": "Learning with not Enough Data Part 2: Active Learning",
+      "summary": "Active learning allocates a limited labeling budget to selected unlabeled examples. The survey compares selection strategies intended to improve a model more effectively than labeling arbitrary samples.",
+      "points": [
+        "Uncertainty is one selection signal, but diversity and batch composition also matter.",
+        "The selection loop alternates between labeling chosen examples and updating the model."
+      ]
+    },
+    "th": {
+      "title": "ข้อมูลไม่พอ ตอนที่ 2 เลือกตัวอย่างที่คุ้มค่าต่อการติดป้าย",
+      "summary": "Active learning ใช้งบติดป้ายกำกับที่มีจำกัดกับตัวอย่างที่คัดเลือกจากข้อมูลที่ยังไม่มีคำตอบ บทความเปรียบเทียบวิธีเลือกข้อมูลเพื่อให้การติดป้ายแต่ละครั้งช่วยพัฒนาโมเดลได้คุ้มกว่าการเลือกแบบไม่มีกลยุทธ์",
+      "points": [
+        "ความไม่แน่ใจของโมเดลเป็นเกณฑ์หนึ่ง แต่ความหลากหลายของชุดข้อมูลก็สำคัญ",
+        "กระบวนการสลับระหว่างเลือกข้อมูล ติดป้าย และปรับโมเดลจากข้อมูลที่เพิ่มขึ้น"
+      ]
+    }
+  },
+  {
+    "slug": "2021-12-05-semi-supervised",
+    "url": "https://lilianweng.github.io/posts/2021-12-05-semi-supervised/",
+    "date": "2021-12-05",
+    "category": "Data & learning",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "176273a3c4b8996d91289863770b83fc01afc6b7cc7df9f62b311ac5918c1f15",
+    "en": {
+      "title": "Learning with not Enough Data Part 1: Semi-Supervised Learning",
+      "summary": "Semi-supervised learning combines a small labeled dataset with unlabeled examples. The survey explains consistency-based objectives, pseudo-labeling, and related approaches for making use of abundant raw data.",
+      "points": [
+        "Unlabeled data contributes through assumptions about model consistency or data structure.",
+        "Confidence thresholds and training schedules affect the influence of predicted labels."
+      ]
+    },
+    "th": {
+      "title": "ข้อมูลไม่พอ ตอนที่ 1 เรียนรู้จากข้อมูลที่ยังไม่มีป้ายกำกับ",
+      "summary": "Semi-supervised learning ใช้ข้อมูลที่มีป้ายกำกับจำนวนน้อยร่วมกับข้อมูลที่ยังไม่มีคำตอบ บทความอธิบายการบังคับให้คำทำนายสอดคล้องกัน การสร้าง pseudo-label และแนวทางใช้ประโยชน์จากข้อมูลดิบที่มีมากกว่า",
+      "points": [
+        "ข้อมูลไร้ป้ายช่วยฝึกได้ผ่านข้อสมมติเกี่ยวกับความสอดคล้องของโมเดลหรือโครงสร้างข้อมูล",
+        "เกณฑ์ความมั่นใจและลำดับการฝึกมีผลต่ออิทธิพลของป้ายที่โมเดลสร้างเอง"
+      ]
+    }
+  },
+  {
+    "slug": "2021-09-25-train-large",
+    "url": "https://lilianweng.github.io/posts/2021-09-25-train-large/",
+    "date": "2021-09-25",
+    "category": "Systems",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "e599a3a5de81f18c20c5157d27c17df41f597bdf3a42f0cc090332eb9947ed8b",
+    "en": {
+      "title": "How to Train Really Large Models on Many GPUs?",
+      "summary": "Large-model training distributes data, parameters, or computation across devices. The article compares data, pipeline, and tensor parallelism alongside mixture-of-experts and memory-saving techniques.",
+      "points": [
+        "Parallelism strategies split different parts of the training workload.",
+        "Communication and idle pipeline time can limit the gains from adding GPUs."
+      ]
+    },
+    "th": {
+      "title": "ฝึกโมเดลขนาดใหญ่มากด้วย GPU หลายตัว",
+      "summary": "การฝึกโมเดลขนาดใหญ่ต้องกระจายข้อมูล พารามิเตอร์ หรือการคำนวณไปยังหลายอุปกรณ์ บทความเปรียบเทียบ data, pipeline และ tensor parallelism รวมถึง mixture-of-experts และเทคนิคประหยัดหน่วยความจำ",
+      "points": [
+        "parallelism แต่ละแบบแบ่งภาระการฝึกคนละส่วน",
+        "เวลาโอนข้อมูลและช่วงที่ pipeline รออาจจำกัดประโยชน์จากการเพิ่ม GPU"
+      ]
+    }
+  },
+  {
+    "slug": "2021-07-11-diffusion-models",
+    "url": "https://lilianweng.github.io/posts/2021-07-11-diffusion-models/",
+    "date": "2021-07-11",
+    "category": "Generative models",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "2de0ca00916fe95ea72036027649670d972483c47da74af51035a945694f6754",
+    "en": {
+      "title": "What are Diffusion Models?",
+      "summary": "Diffusion models learn to reverse a process that gradually corrupts data with noise. The post connects probabilistic formulations, denoising objectives, sampling, conditioning, and later improvements to generation speed.",
+      "points": [
+        "Training a denoiser and choosing a sampling procedure are related but distinct design choices.",
+        "Guidance and latent-space modeling change how generation is controlled and computed."
+      ]
+    },
+    "th": {
+      "title": "Diffusion models เรียนรู้การย้อนกระบวนการเติม noise",
+      "summary": "Diffusion models เรียนรู้การย้อนกระบวนการที่ค่อย ๆ เติม noise ลงในข้อมูล บทความเชื่อมมุมมองเชิงความน่าจะเป็น เป้าหมายการกำจัด noise วิธีสุ่มตัวอย่าง การกำหนดเงื่อนไข และเทคนิคเร่งการสร้างข้อมูล",
+      "points": [
+        "การฝึกตัวกำจัด noise กับการเลือกวิธี sampling เป็นการตัดสินใจที่เกี่ยวข้องแต่ไม่ใช่เรื่องเดียวกัน",
+        "guidance และการทำงานใน latent space เปลี่ยนทั้งวิธีควบคุมผลลัพธ์และต้นทุนคำนวณ"
+      ]
+    }
+  },
+  {
+    "slug": "2021-05-31-contrastive",
+    "url": "https://lilianweng.github.io/posts/2021-05-31-contrastive/",
+    "date": "2021-05-31",
+    "category": "Data & learning",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "ba659267bdb246ed6174b7666e26dc6a59c1db7fec742b5cceaa4e2a39209714",
+    "en": {
+      "title": "Contrastive Representation Learning",
+      "summary": "Contrastive learning shapes an embedding space using relationships between examples. The survey traces objectives and training designs that bring related samples together while separating unrelated ones.",
+      "points": [
+        "Positive-pair construction and augmentation define which similarities the model learns.",
+        "Negative sampling, batch design, and related non-contrastive methods affect representation quality."
+      ]
+    },
+    "th": {
+      "title": "เรียนรู้ representation ด้วยการเปรียบเทียบตัวอย่าง",
+      "summary": "Contrastive learning สร้างพื้นที่ embedding จากความสัมพันธ์ระหว่างตัวอย่าง บทความทบทวนฟังก์ชันเป้าหมายและการออกแบบการฝึกที่ทำให้ตัวอย่างเกี่ยวข้องกันอยู่ใกล้กัน และแยกตัวอย่างที่ไม่เกี่ยวข้องออกจากกัน",
+      "points": [
+        "วิธีสร้างคู่บวกและ augmentation กำหนดว่าโมเดลจะเรียนรู้ความเหมือนแบบใด",
+        "การเลือกตัวอย่างลบ การจัด batch และวิธีที่ไม่ใช้คู่ลบมีผลต่อคุณภาพ representation"
+      ]
+    }
+  },
+  {
+    "slug": "2021-03-21-lm-toxicity",
+    "url": "https://lilianweng.github.io/posts/2021-03-21-lm-toxicity/",
+    "date": "2021-03-21",
+    "category": "Safety & evaluation",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "470bc8aee4d613ba7cb749482c4ab6af7687b9e213a8d60e3afe9e67afcd90dc",
+    "en": {
+      "title": "Reducing Toxicity in Language Models",
+      "summary": "Language models can reproduce harmful patterns learned from web data. The article surveys ways to measure and reduce toxicity through data choices, training, and generation-time controls.",
+      "points": [
+        "Toxicity measures depend on definitions and the data used to build detectors.",
+        "Reducing harmful output requires checking effects on ordinary language-model behavior as well."
+      ]
+    },
+    "th": {
+      "title": "ลดภาษาที่เป็นพิษจากโมเดลภาษา",
+      "summary": "โมเดลภาษาอาจสร้างถ้อยคำที่เป็นอันตรายตามรูปแบบที่เรียนรู้จากเว็บ บทความสำรวจวิธีวัดและลด toxicity ผ่านการเลือกข้อมูล วิธีฝึก และการควบคุมระหว่างสร้างคำตอบ พร้อมข้อจำกัดของแต่ละแนวทาง",
+      "points": [
+        "ตัววัด toxicity ขึ้นอยู่กับนิยามและข้อมูลที่ใช้สร้างตัวตรวจจับ",
+        "การลดข้อความที่เป็นอันตรายต้องตรวจผลกระทบต่อการใช้งานภาษาทั่วไปด้วย"
+      ]
+    }
+  },
+  {
+    "slug": "2021-01-02-controllable-text-generation",
+    "url": "https://lilianweng.github.io/posts/2021-01-02-controllable-text-generation/",
+    "date": "2021-01-02",
+    "category": "Language & agents",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "557b697e47b9c0c45accc25490c249dc604e632d98b2afcc6d66715afec01d21",
+    "en": {
+      "title": "Controllable Neural Text Generation",
+      "summary": "Controllable generation aims to steer attributes such as topic, style, or sentiment. The survey groups techniques that intervene through inputs, model training, or decoding rather than treating generation as an uncontrolled continuation.",
+      "points": [
+        "Control can be introduced at different stages of the generation pipeline.",
+        "Stronger control must be assessed alongside fluency and preservation of the intended content."
+      ]
+    },
+    "th": {
+      "title": "ควบคุมหัวข้อและรูปแบบข้อความที่โมเดลสร้าง",
+      "summary": "การสร้างข้อความแบบควบคุมได้มุ่งกำหนดคุณสมบัติอย่างหัวข้อ สไตล์ หรืออารมณ์ บทความจัดกลุ่มเทคนิคที่แทรกแซงผ่านอินพุต การฝึกโมเดล หรือขั้นตอนเลือกโทเคน เพื่อให้ข้อความตรงกับความต้องการมากขึ้น",
+      "points": [
+        "การควบคุมแทรกได้หลายจุดตั้งแต่อินพุตจนถึงการสร้างคำตอบ",
+        "ควรวัดความสามารถในการควบคุมร่วมกับความลื่นไหลและการรักษาเนื้อหาที่ต้องการ"
+      ]
+    }
+  },
+  {
+    "slug": "2020-10-29-odqa",
+    "url": "https://lilianweng.github.io/posts/2020-10-29-odqa/",
+    "date": "2020-10-29",
+    "category": "Language & agents",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "428dd4c4f00ecb83db4f8774ac39572185d2e2aafafca92619053df3ecbf016a",
+    "en": {
+      "title": "How to Build an Open-Domain Question Answering System?",
+      "summary": "Open-domain question answering can retrieve evidence from a corpus or rely on knowledge encoded in model parameters. The post reviews retriever-reader systems and language-model-based alternatives.",
+      "points": [
+        "Retrieval determines which evidence is available to the answering component.",
+        "Open-book and closed-book systems store and access knowledge differently."
+      ]
+    },
+    "th": {
+      "title": "สร้างระบบตอบคำถามจากความรู้แบบเปิด",
+      "summary": "ระบบตอบคำถามแบบ open-domain อาจค้นหลักฐานจากคลังเอกสารหรือใช้ความรู้ในพารามิเตอร์โมเดล บทความทบทวนระบบที่แยกตัวค้นเอกสารกับตัวอ่านคำตอบ รวมถึงแนวทางที่ใช้โมเดลภาษาเป็นแกนหลัก",
+      "points": [
+        "คุณภาพการค้นคืนกำหนดว่าตัวตอบคำถามจะเห็นหลักฐานอะไร",
+        "ระบบเปิดเอกสารกับระบบอาศัยความจำในโมเดลเก็บและเข้าถึงความรู้ต่างกัน"
+      ]
+    }
+  },
+  {
+    "slug": "2020-08-06-nas",
+    "url": "https://lilianweng.github.io/posts/2020-08-06-nas/",
+    "date": "2020-08-06",
+    "category": "Systems",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "cdd5b36040c2e4768071e641a8f9f211cde1ceec8fcf5dc9a1d3b69f535fe214",
+    "en": {
+      "title": "Neural Architecture Search",
+      "summary": "Neural architecture search turns network design into an optimization problem. The survey separates the candidate design space, the search algorithm, and how candidate quality is estimated.",
+      "points": [
+        "Searching efficiently requires avoiding full training of every candidate.",
+        "Weight sharing and performance estimation reduce cost but influence the comparison."
+      ]
+    },
+    "th": {
+      "title": "ค้นหาสถาปัตยกรรมโครงข่ายแบบอัตโนมัติ",
+      "summary": "Neural architecture search เปลี่ยนการออกแบบโครงข่ายให้เป็นโจทย์ optimization บทความแยกองค์ประกอบเป็นพื้นที่ของแบบที่เลือกได้ วิธีค้นหา และวิธีประมาณคุณภาพของสถาปัตยกรรมที่ทดลอง",
+      "points": [
+        "การค้นหาอย่างมีประสิทธิภาพต้องลดการฝึกผู้สมัครทุกแบบจนจบ",
+        "การแชร์น้ำหนักและประมาณประสิทธิภาพลดต้นทุน แต่มีผลต่อความน่าเชื่อถือของการเปรียบเทียบ"
+      ]
+    }
+  },
+  {
+    "slug": "2020-06-07-exploration-drl",
+    "url": "https://lilianweng.github.io/posts/2020-06-07-exploration-drl/",
+    "date": "2020-06-07",
+    "category": "Reinforcement learning",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "98a294b23e606a84b97689e7d67f26b21326bee250f37306f70032238d3629f3",
+    "en": {
+      "title": "Exploration Strategies in Deep Reinforcement Learning",
+      "summary": "An RL agent must balance actions that already earn rewards with actions that reveal useful new information. This survey reviews exploration through randomness, novelty, intrinsic rewards, and learned environment models.",
+      "points": [
+        "Sparse external rewards make purposeful exploration especially important.",
+        "Novelty and prediction error can guide exploration, but are imperfect signals."
+      ]
+    },
+    "th": {
+      "title": "กลยุทธ์สำรวจสิ่งใหม่ใน Deep RL",
+      "summary": "เอเจนต์ RL ต้องเลือกระหว่างทำสิ่งที่รู้ว่าได้รางวัลกับลองสิ่งที่ช่วยค้นพบความรู้ใหม่ บทความสำรวจการใช้ความสุ่ม ความแปลกใหม่ รางวัลภายใน และโมเดลของสภาพแวดล้อมเพื่อช่วยให้เอเจนต์สำรวจได้ดีขึ้น",
+      "points": [
+        "เมื่อรางวัลจากภายนอกเกิดน้อย การสำรวจอย่างมีทิศทางยิ่งสำคัญ",
+        "ความแปลกใหม่และความผิดพลาดในการทำนายช่วยนำทางได้ แต่ไม่ได้บ่งบอกประโยชน์เสมอไป"
+      ]
+    }
+  },
+  {
+    "slug": "2020-04-07-the-transformer-family",
+    "url": "https://lilianweng.github.io/posts/2020-04-07-the-transformer-family/",
+    "date": "2020-04-07",
+    "category": "Language & agents",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "48b448f8f8e0fa8131f066d38efa7fa11633e70b46936a69d7e0cbb631ff4b84",
+    "en": {
+      "title": "The Transformer Family",
+      "summary": "The earlier Transformer survey explains attempts to improve attention efficiency, context handling, and architectural design. The author now directs readers to the expanded Version 2.0 for a more complete treatment.",
+      "points": [
+        "Transformer variants target different bottlenecks rather than one universal improvement.",
+        "Use the 2023 Version 2.0 as the main follow-up reading."
+      ]
+    },
+    "th": {
+      "title": "ตระกูล Transformer ฉบับเริ่มต้น",
+      "summary": "บทความตระกูล Transformer ฉบับแรกอธิบายแนวทางเพิ่มประสิทธิภาพ attention จัดการบริบท และปรับโครงสร้างโมเดล ปัจจุบันผู้เขียนแนะนำให้ใช้ฉบับ Version 2.0 ซึ่งขยายเนื้อหาและครอบคลุมงานใหม่มากกว่า",
+      "points": [
+        "Transformer แต่ละแบบแก้ข้อจำกัดต่างกัน ไม่มีการปรับแบบเดียวที่ดีที่สุดทุกงาน",
+        "ควรอ่านฉบับ 2.0 ปี 2023 ต่อเพื่อดูภาพรวมที่ขยายและปรับปรุงแล้ว"
+      ]
+    }
+  },
+  {
+    "slug": "2020-01-29-curriculum-rl",
+    "url": "https://lilianweng.github.io/posts/2020-01-29-curriculum-rl/",
+    "date": "2020-01-29",
+    "category": "Reinforcement learning",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "f39573c1b42b82764e0e7ce3f49913230fbfaa8a3f3ad22154918770760f30e1",
+    "en": {
+      "title": "Curriculum for Reinforcement Learning",
+      "summary": "Curriculum learning changes the sequence or difficulty of training tasks to support learning. The article reviews approaches that generate, select, or order environments and goals for reinforcement-learning agents.",
+      "points": [
+        "A useful curriculum connects easier experience to the capabilities needed later.",
+        "Automatic task selection must balance learning progress against task difficulty."
+      ]
+    },
+    "th": {
+      "title": "จัดลำดับบทเรียนให้เอเจนต์ RL",
+      "summary": "Curriculum learning จัดลำดับหรือปรับความยากของงานฝึกเพื่อช่วยให้เรียนรู้ได้ดีขึ้น บทความทบทวนวิธีสร้าง คัดเลือก และเรียงสภาพแวดล้อมหรือเป้าหมายสำหรับเอเจนต์ reinforcement learning",
+      "points": [
+        "บทเรียนที่ดีเชื่อมประสบการณ์ง่ายไปสู่ความสามารถที่ต้องใช้ในงานถัดไป",
+        "การเลือกงานอัตโนมัติต้องพิจารณาทั้งความก้าวหน้าในการเรียนรู้และระดับความยาก"
+      ]
+    }
+  },
+  {
+    "slug": "2019-11-10-self-supervised",
+    "url": "https://lilianweng.github.io/posts/2019-11-10-self-supervised/",
+    "date": "2019-11-10",
+    "category": "Data & learning",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "9e5b9bfb5f5c4579b5518bccfae42108beea0d7b05552f90395ae426dc530828",
+    "en": {
+      "title": "Self-Supervised Representation Learning",
+      "summary": "Self-supervised learning derives training targets from the structure of unlabeled data. The survey reviews pretext tasks and representation-learning methods across images, language, and sequential settings.",
+      "points": [
+        "The training task should encourage features that transfer to downstream work.",
+        "Predicting missing or related information provides supervision without manual labels."
+      ]
+    },
+    "th": {
+      "title": "สร้างสัญญาณการเรียนรู้จากข้อมูลเอง",
+      "summary": "Self-supervised learning สร้างเป้าหมายการฝึกจากโครงสร้างของข้อมูลที่ยังไม่มีป้ายกำกับ บทความสำรวจงานฝึกเสริมและวิธีเรียนรู้ representation สำหรับภาพ ภาษา และข้อมูลที่มีลำดับ โดยลดการพึ่งคำตอบที่มนุษย์จัดทำ",
+      "points": [
+        "โจทย์ฝึกควรส่งเสริมคุณลักษณะที่นำไปใช้กับงานปลายทางได้",
+        "การทำนายส่วนที่หายไปหรือข้อมูลที่สัมพันธ์กันสร้างสัญญาณสอนได้โดยไม่ต้องติดป้ายเอง"
+      ]
+    }
+  },
+  {
+    "slug": "2019-09-05-evolution-strategies",
+    "url": "https://lilianweng.github.io/posts/2019-09-05-evolution-strategies/",
+    "date": "2019-09-05",
+    "category": "Foundations",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "550a93c97e6b1d2c26e5baf83e8e9ccc25ce8e9e8d79bcf5f4bba1bd9b1eba45",
+    "en": {
+      "title": "Evolution Strategies",
+      "summary": "Evolution strategies optimize candidate solutions by evaluating sampled variations. The post explains this black-box approach and its relationship to other optimization methods and reinforcement-learning applications.",
+      "points": [
+        "Population-based evaluations can be distributed across workers.",
+        "The sampling distribution and update rule determine how search progresses."
+      ]
+    },
+    "th": {
+      "title": "Evolution strategies สำหรับ optimization แบบไม่ใช้ gradient โดยตรง",
+      "summary": "Evolution strategies ค้นหาคำตอบด้วยการสุ่มรูปแบบที่เปลี่ยนไปแล้วประเมินคุณภาพ บทความอธิบาย optimization แบบ black-box ซึ่งใช้คะแนนผลลัพธ์โดยไม่ต้องหาอนุพันธ์ของฟังก์ชันเป้าหมายโดยตรง และเชื่อมกับการใช้งาน RL",
+      "points": [
+        "การประเมินคำตอบหลายตัวในแต่ละรุ่นสามารถกระจายงานได้",
+        "การแจกแจงที่ใช้สุ่มและกฎปรับค่ากำหนดทิศทางของการค้นหา"
+      ]
+    }
+  },
+  {
+    "slug": "2019-06-23-meta-rl",
+    "url": "https://lilianweng.github.io/posts/2019-06-23-meta-rl/",
+    "date": "2019-06-23",
+    "category": "Reinforcement learning",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "78ce2c8e7400d95452f68f975d954f7657d919e04934c14459952c50eea867fe",
+    "en": {
+      "title": "Meta Reinforcement Learning",
+      "summary": "Meta reinforcement learning trains across tasks so an agent can adapt efficiently to an unfamiliar environment. The survey examines ways of using experience and task structure to support that adaptation.",
+      "points": [
+        "Success is measured by adaptation to new tasks, not only training-task performance.",
+        "Recurrent memory and optimization-based adaptation provide different mechanisms for learning quickly."
+      ]
+    },
+    "th": {
+      "title": "Meta-RL ฝึกเอเจนต์ให้เรียนรู้งานใหม่ได้เร็ว",
+      "summary": "Meta reinforcement learning ฝึกข้ามหลายงานเพื่อให้เอเจนต์ปรับตัวกับสภาพแวดล้อมใหม่ได้เร็ว บทความสำรวจวิธีใช้ประสบการณ์และโครงสร้างร่วมระหว่างงาน เพื่อพัฒนาความสามารถในการเรียนรู้หลังเจองานที่ไม่เคยฝึก",
+      "points": [
+        "ต้องวัดความสามารถในการปรับตัวกับงานใหม่ ไม่ใช่ดูเฉพาะคะแนนงานที่ใช้ฝึก",
+        "ความจำแบบ recurrent และการปรับด้วย optimization เป็นกลไกเรียนรู้เร็วที่ต่างกัน"
+      ]
+    }
+  },
+  {
+    "slug": "2019-05-05-domain-randomization",
+    "url": "https://lilianweng.github.io/posts/2019-05-05-domain-randomization/",
+    "date": "2019-05-05",
+    "category": "Reinforcement learning",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "e5d1ef7b84c6b3aa7546cc5fb17d93984a94082fced56d3b50f11c69cb6a43cc",
+    "en": {
+      "title": "Domain Randomization for Sim2Real Transfer",
+      "summary": "Domain randomization varies simulator properties so policies do not depend on one idealized environment. The article explains this approach to bridging the gap between simulated training and physical deployment.",
+      "points": [
+        "Visual appearance and physical parameters are both candidates for randomization.",
+        "Choosing the distribution of simulated conditions affects what transfers to reality."
+      ]
+    },
+    "th": {
+      "title": "สุ่มสภาพจำลองเพื่อถ่ายโอนหุ่นยนต์สู่โลกจริง",
+      "summary": "Domain randomization เปลี่ยนคุณสมบัติของโลกจำลองระหว่างฝึก เพื่อไม่ให้นโยบายยึดติดกับสภาพแวดล้อมอุดมคติเพียงแบบเดียว บทความอธิบายวิธีลดช่องว่างระหว่างการฝึกใน simulator กับการใช้หุ่นยนต์ในโลกจริง",
+      "points": [
+        "ทั้งลักษณะภาพและพารามิเตอร์ทางฟิสิกส์สามารถนำมาสุ่มได้",
+        "การเลือกช่วงและการแจกแจงของสภาพจำลองมีผลต่อความสามารถที่ถ่ายโอนสู่โลกจริง"
+      ]
+    }
+  },
+  {
+    "slug": "2019-03-14-overfit",
+    "url": "https://lilianweng.github.io/posts/2019-03-14-overfit/",
+    "date": "2019-03-14",
+    "category": "Foundations",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "76cc578ba902c7a4d22ec50c92ed91032e8509918006da0596ac4184757e212d",
+    "en": {
+      "title": "Are Deep Neural Networks Dramatically Overfitted?",
+      "summary": "Deep networks can fit training data extremely well yet still generalize. The post surveys observations and explanations involving optimization, model capacity, implicit regularization, and the lottery-ticket hypothesis.",
+      "points": [
+        "Parameter count alone does not explain a trained model's generalization.",
+        "Training dynamics and the structure of useful subnetworks offer additional perspectives."
+      ]
+    },
+    "th": {
+      "title": "ทำไมโมเดลพารามิเตอร์มากจึงยังทำนายข้อมูลใหม่ได้",
+      "summary": "โครงข่ายลึกอาจจำข้อมูลฝึกได้เกือบสมบูรณ์แต่ยังทำงานกับข้อมูลใหม่ได้ดี บทความสำรวจข้อสังเกตและคำอธิบายเกี่ยวกับ optimization ความจุโมเดล regularization ที่เกิดจากกระบวนการฝึก และสมมติฐาน lottery ticket",
+      "points": [
+        "จำนวนพารามิเตอร์เพียงอย่างเดียวอธิบายการ generalize ไม่ได้ทั้งหมด",
+        "พลวัตการฝึกและโครงสร้างโครงข่ายย่อยที่มีประโยชน์ให้มุมมองเพิ่มเติม"
+      ]
+    }
+  },
+  {
+    "slug": "2019-01-31-lm",
+    "url": "https://lilianweng.github.io/posts/2019-01-31-lm/",
+    "date": "2019-01-31",
+    "category": "Language & agents",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "2cb2b83b24a0efb392aa687c6e81d2abbbe1e405e79d2ae300c4705a114caa52",
+    "en": {
+      "title": "Generalized Language Models",
+      "summary": "Pretrained language models learn reusable representations from large text collections. The survey compares model families and objectives behind transferring that knowledge to many downstream language tasks.",
+      "points": [
+        "Autoregressive and masked-language objectives expose different context during training.",
+        "Adaptation can involve fine-tuning or presenting tasks through suitable inputs."
+      ]
+    },
+    "th": {
+      "title": "จากโมเดลภาษาเฉพาะงานสู่โมเดลใช้ได้หลายงาน",
+      "summary": "โมเดลภาษาที่ฝึกไว้ล่วงหน้าเรียนรู้ representation จากข้อความจำนวนมากแล้วนำไปใช้ซ้ำได้ บทความเปรียบเทียบตระกูลโมเดลและวัตถุประสงค์การฝึกที่ทำให้ความรู้ถ่ายโอนไปสู่งานภาษาหลายประเภท",
+      "points": [
+        "การทำนายตามลำดับกับการเติมคำที่ปิดไว้ใช้บริบทระหว่างฝึกต่างกัน",
+        "การปรับใช้ทำได้ทั้ง fine-tuning และการนำเสนองานผ่านอินพุตที่เหมาะสม"
+      ]
+    }
+  },
+  {
+    "slug": "2018-12-27-object-recognition-part-4",
+    "url": "https://lilianweng.github.io/posts/2018-12-27-object-recognition-part-4/",
+    "date": "2018-12-27",
+    "category": "Vision",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "1df653b13a5a6413b970f3bc47ef42550ced251ac846adeda013a9c95c335ed9",
+    "en": {
+      "title": "Object Detection Part 4: Fast Detection Models",
+      "summary": "One-stage detectors predict object locations and categories without a separate region-proposal stage. The post compares YOLO, SSD, and RetinaNet as designs aimed at efficient detection.",
+      "points": [
+        "Multi-scale features help detect objects of different sizes.",
+        "Focal loss addresses the imbalance between easy background examples and informative detections."
+      ]
+    },
+    "th": {
+      "title": "ตรวจจับวัตถุแบบรวดเร็วด้วย YOLO, SSD และ RetinaNet",
+      "summary": "ตัวตรวจจับแบบ one-stage ทำนายตำแหน่งและประเภทวัตถุโดยไม่แยกขั้นเสนอพื้นที่ก่อน บทความเปรียบเทียบ YOLO, SSD และ RetinaNet ซึ่งออกแบบให้ตรวจจับได้รวดเร็วด้วยวิธีจัดการตำแหน่งและตัวอย่างฝึกต่างกัน",
+      "points": [
+        "feature หลายระดับช่วยตรวจวัตถุที่มีขนาดต่างกัน",
+        "focal loss ช่วยจัดการความไม่สมดุลระหว่างพื้นหลังที่ทำนายง่ายกับตัวอย่างที่สำคัญต่อการเรียนรู้"
+      ]
+    }
+  },
+  {
+    "slug": "2018-11-30-meta-learning",
+    "url": "https://lilianweng.github.io/posts/2018-11-30-meta-learning/",
+    "date": "2018-11-30",
+    "category": "Data & learning",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "912f2d1f7b285c2bd7db013ef1013688d4ca3fab36686d1fe73f3bf4f6170d1d",
+    "en": {
+      "title": "Meta-Learning: Learning to Learn Fast",
+      "summary": "Meta-learning aims to learn new tasks from little experience. The survey organizes approaches around learned memory or models, similarity metrics, and optimization procedures that enable fast adaptation.",
+      "points": [
+        "Training episodes should reflect the limited-data conditions expected at evaluation.",
+        "Metric-based and optimization-based methods solve adaptation in different ways."
+      ]
+    },
+    "th": {
+      "title": "Meta-learning เรียนรู้วิธีปรับตัวจากหลายงาน",
+      "summary": "Meta-learning มุ่งให้โมเดลเรียนรู้งานใหม่จากประสบการณ์เพียงเล็กน้อย บทความจัดกลุ่มแนวทางตามการใช้โมเดลหรือความจำ การวัดความคล้าย และขั้นตอน optimization ที่ช่วยให้ปรับตัวได้เร็ว",
+      "points": [
+        "ตอนฝึกควรจัดงานย่อยให้คล้ายเงื่อนไขข้อมูลน้อยที่จะเจอเวลาประเมิน",
+        "วิธีที่อาศัยระยะความคล้ายกับวิธีที่ปรับพารามิเตอร์จัดการการเรียนรู้งานใหม่ต่างกัน"
+      ]
+    }
+  },
+  {
+    "slug": "2018-10-13-flow-models",
+    "url": "https://lilianweng.github.io/posts/2018-10-13-flow-models/",
+    "date": "2018-10-13",
+    "category": "Generative models",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "bc0516bcece869b265f67c247e2a281b9e66de93a06f52d038f20a20b528eeab",
+    "en": {
+      "title": "Flow-based Deep Generative Models",
+      "summary": "Flow models transform a simple distribution through invertible mappings. The change-of-variables rule makes density evaluation possible, while architectural choices keep transformations and Jacobian determinants tractable.",
+      "points": [
+        "Invertibility connects data samples to latent variables in both directions.",
+        "Tractable likelihood evaluation constrains which transformations are practical."
+      ]
+    },
+    "th": {
+      "title": "Normalizing flows สร้างข้อมูลด้วยการแปลงที่ย้อนกลับได้",
+      "summary": "Flow models แปลงการแจกแจงง่ายผ่านฟังก์ชันที่ย้อนกลับได้ กฎเปลี่ยนตัวแปรทำให้คำนวณความหนาแน่นความน่าจะเป็นได้ โดยต้องออกแบบสถาปัตยกรรมให้ทั้งการแปลงและ determinant ของ Jacobian คำนวณได้อย่างเหมาะสม",
+      "points": [
+        "การย้อนกลับได้เชื่อมข้อมูลกับตัวแปรแฝงในทั้งสองทิศทาง",
+        "ข้อกำหนดให้คำนวณ likelihood ได้จำกัดรูปแบบการแปลงที่ใช้ได้สะดวก"
+      ]
+    }
+  },
+  {
+    "slug": "2018-08-12-vae",
+    "url": "https://lilianweng.github.io/posts/2018-08-12-vae/",
+    "date": "2018-08-12",
+    "category": "Generative models",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "3bdca5ad1a817dcc25fcfe8729a697e2cb8a3fd69a9e36adf2f69b78d99ebb56",
+    "en": {
+      "title": "From Autoencoder to Beta-VAE",
+      "summary": "Autoencoders learn representations by reconstructing inputs. The article extends this idea to probabilistic latent-variable models, explaining variational objectives and how beta-VAE changes the trade-off between reconstruction and latent regularization.",
+      "points": [
+        "A deterministic compressed representation is different from a learned latent distribution.",
+        "Changing the regularization weight changes what information the latent code retains."
+      ]
+    },
+    "th": {
+      "title": "จาก Autoencoder สู่ VAE และ Beta-VAE",
+      "summary": "Autoencoder เรียนรู้ representation ด้วยการสร้างอินพุตกลับขึ้นมา บทความต่อยอดสู่โมเดลตัวแปรแฝงเชิงความน่าจะเป็น อธิบายเป้าหมายแบบ variational และวิธีที่ beta-VAE ปรับสมดุลระหว่างการสร้างข้อมูลคืนกับการกำกับโครงสร้าง latent",
+      "points": [
+        "เวกเตอร์บีบอัดแบบกำหนดแน่นอนต่างจากการเรียนรู้การแจกแจงของตัวแปรแฝง",
+        "น้ำหนัก regularization เปลี่ยนว่ารหัสแฝงจะเก็บข้อมูลแบบใดไว้"
+      ]
+    }
+  },
+  {
+    "slug": "2018-06-24-attention",
+    "url": "https://lilianweng.github.io/posts/2018-06-24-attention/",
+    "date": "2018-06-24",
+    "category": "Language & agents",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "94b1a41baf41e2774082d20b4d72d65c5fc0597a38b67ce1a0763a83e3297910",
+    "en": {
+      "title": "Attention? Attention!",
+      "summary": "Attention lets a model weight relevant information instead of relying on a single fixed representation. The post traces attention in encoder-decoder systems through self-attention, Transformers, and related architectures.",
+      "points": [
+        "Queries, keys, and values describe how information is selected and combined.",
+        "Self-attention relates positions within a sequence without requiring recurrent processing."
+      ]
+    },
+    "th": {
+      "title": "Attention ช่วยโมเดลเลือกใช้บริบทอย่างไร",
+      "summary": "Attention ช่วยให้โมเดลให้น้ำหนักข้อมูลที่เกี่ยวข้องแทนการพึ่ง representation คงที่เพียงชุดเดียว บทความไล่จาก attention ในระบบ encoder-decoder ไปสู่ self-attention, Transformer และสถาปัตยกรรมที่เกี่ยวข้อง",
+      "points": [
+        "query, key และ value อธิบายวิธีเลือกและรวมข้อมูล",
+        "self-attention เชื่อมตำแหน่งภายในลำดับได้โดยไม่ต้องประมวลผลแบบ recurrent"
+      ]
+    }
+  },
+  {
+    "slug": "2018-05-05-drl-implementation",
+    "url": "https://lilianweng.github.io/posts/2018-05-05-drl-implementation/",
+    "date": "2018-05-05",
+    "category": "Reinforcement learning",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "16edd8309c6d86db9366f25bad505ca614e83bc9e30c4a302d311d4fad6cf8cb",
+    "en": {
+      "title": "Implementing Deep Reinforcement Learning Models with Tensorflow + OpenAI Gym",
+      "summary": "This implementation-oriented article connects reinforcement-learning algorithms to training code and environments. It explains practical structures behind value-based and actor-critic agents using the TensorFlow and Gym tools of its period.",
+      "points": [
+        "Environment interaction, experience collection, and parameter updates form the training loop.",
+        "The code is historical; library interfaces and installation steps may have changed."
+      ]
+    },
+    "th": {
+      "title": "ลงมือสร้าง Deep RL ด้วย TensorFlow และ Gym",
+      "summary": "บทความภาคปฏิบัติเชื่อมอัลกอริทึม reinforcement learning เข้ากับโค้ดฝึกและสภาพแวดล้อม อธิบายองค์ประกอบของเอเจนต์แบบ value-based และ actor-critic ด้วย TensorFlow และ Gym ตามรุ่นที่ใช้ในช่วงเผยแพร่",
+      "points": [
+        "วงจรฝึกประกอบด้วยการโต้ตอบกับ environment เก็บประสบการณ์ และปรับพารามิเตอร์",
+        "โค้ดเป็นตัวอย่างตามยุคสมัย API และขั้นตอนติดตั้งไลบรารีอาจเปลี่ยนไปแล้ว"
+      ]
+    }
+  },
+  {
+    "slug": "2018-04-08-policy-gradient",
+    "url": "https://lilianweng.github.io/posts/2018-04-08-policy-gradient/",
+    "date": "2018-04-08",
+    "category": "Reinforcement learning",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "ec2b99201ffeb8bcf9318c1e01e97a3bfca80c98a418f3d13b3021a76c4e50a2",
+    "en": {
+      "title": "Policy Gradient Algorithms",
+      "summary": "Policy-gradient methods directly adjust a policy to improve expected return. The survey develops the core gradient formulation and follows its extensions into actor-critic, constrained updates, and deterministic or entropy-regularized methods.",
+      "points": [
+        "Value estimates and baselines help reduce gradient variance.",
+        "Algorithms differ in data reuse, update constraints, and exploration behavior."
+      ]
+    },
+    "th": {
+      "title": "ภาพรวมอัลกอริทึม Policy Gradient",
+      "summary": "Policy gradient ปรับนโยบายโดยตรงเพื่อเพิ่มผลตอบแทนคาดหวัง บทความปูสูตร gradient แล้วต่อยอดสู่วิธี actor-critic การจำกัดขนาดการปรับนโยบาย และแนวทาง deterministic หรือเพิ่ม entropy เพื่อส่งเสริมการสำรวจ",
+      "points": [
+        "การประมาณ value และ baseline ช่วยลดความแปรปรวนของ gradient",
+        "แต่ละอัลกอริทึมต่างกันด้านการใช้ข้อมูลซ้ำ ข้อจำกัดการอัปเดต และการสำรวจ"
+      ]
+    }
+  },
+  {
+    "slug": "2018-02-19-rl-overview",
+    "url": "https://lilianweng.github.io/posts/2018-02-19-rl-overview/",
+    "date": "2018-02-19",
+    "category": "Reinforcement learning",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "621ea6722a733c7c4563da7fa583125f75231eda4e931cdc2134d5fd9a091963",
+    "en": {
+      "title": "A (Long) Peek into Reinforcement Learning",
+      "summary": "Reinforcement learning studies decisions whose consequences unfold over time. The article introduces states, actions, rewards, value functions, and policies before reviewing foundational learning algorithms and deep-RL developments.",
+      "points": [
+        "A policy selects actions, while a value function estimates future return.",
+        "Model-based and model-free approaches differ in how they use environment dynamics."
+      ]
+    },
+    "th": {
+      "title": "ปูพื้นฐาน Reinforcement Learning แบบเป็นระบบ",
+      "summary": "Reinforcement learning ศึกษาการตัดสินใจที่มีผลต่อเนื่องไปในอนาคต บทความอธิบาย state, action, reward, value function และ policy ก่อนทบทวนอัลกอริทึมพื้นฐานและแนวทางต่อยอดเป็น deep RL",
+      "points": [
+        "policy ใช้เลือกการกระทำ ส่วน value function ประมาณผลตอบแทนในอนาคต",
+        "วิธี model-based กับ model-free ใช้ความรู้เรื่องพลวัตของ environment ต่างกัน"
+      ]
+    }
+  },
+  {
+    "slug": "2018-01-23-multi-armed-bandit",
+    "url": "https://lilianweng.github.io/posts/2018-01-23-multi-armed-bandit/",
+    "date": "2018-01-23",
+    "category": "Reinforcement learning",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "617eefdaa6c82ee5eb40e09192e6a3e0ad752743800e04f2bc3d53901a34794b",
+    "en": {
+      "title": "The Multi-Armed Bandit Problem and Its Solutions",
+      "summary": "The bandit problem isolates the trade-off between exploring uncertain options and exploiting known rewards. The post compares epsilon-greedy selection, confidence-based strategies, and Bayesian sampling.",
+      "points": [
+        "Always choosing the current best estimate can miss better alternatives.",
+        "Uncertainty-aware strategies use limited trials to improve cumulative reward."
+      ]
+    },
+    "th": {
+      "title": "Multi-armed bandit กับการเลือกระหว่างลองใหม่และใช้สิ่งที่รู้",
+      "summary": "โจทย์ bandit แยกประเด็นการเลือกระหว่างสำรวจตัวเลือกที่ยังไม่แน่ใจกับใช้ตัวเลือกที่รู้ว่าให้รางวัลดี บทความเปรียบเทียบ epsilon-greedy กลยุทธ์ที่ใช้ขอบเขตความมั่นใจ และการสุ่มตามแนวคิด Bayesian",
+      "points": [
+        "การเลือกตัวที่ดูดีที่สุดเสมออาจทำให้พลาดตัวเลือกที่ดีกว่า",
+        "กลยุทธ์ที่คำนึงถึงความไม่แน่นอนช่วยจัดสรรการทดลองเพื่อเพิ่มรางวัลสะสม"
+      ]
+    }
+  },
+  {
+    "slug": "2017-12-31-object-recognition-part-3",
+    "url": "https://lilianweng.github.io/posts/2017-12-31-object-recognition-part-3/",
+    "date": "2017-12-31",
+    "category": "Vision",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "e8d9cc8467a144c5f75756f0bfc4c6262ba4f0b7a7070b4f979d632549877549",
+    "en": {
+      "title": "Object Detection for Dummies Part 3: R-CNN Family",
+      "summary": "The R-CNN family develops region-based detection from separate processing stages toward shared features and learned proposals. The article follows R-CNN, Fast R-CNN, Faster R-CNN, and Mask R-CNN.",
+      "points": [
+        "Sharing convolutional computation reduces repeated work across candidate regions.",
+        "Mask R-CNN adds instance segmentation to detection and classification."
+      ]
+    },
+    "th": {
+      "title": "ตรวจจับวัตถุ ตอนที่ 3 ตระกูล R-CNN",
+      "summary": "ตระกูล R-CNN พัฒนาการตรวจจับจากการแยกหลายขั้นตอนไปสู่การแชร์ feature และเรียนรู้การเสนอพื้นที่ บทความอธิบายเส้นทางจาก R-CNN, Fast R-CNN และ Faster R-CNN ไปจนถึง Mask R-CNN",
+      "points": [
+        "การแชร์ผล convolution ลดการคำนวณซ้ำระหว่างพื้นที่ผู้สมัคร",
+        "Mask R-CNN เพิ่มการแยก mask ของวัตถุแต่ละชิ้นต่อจากการตรวจจับและจำแนกประเภท"
+      ]
+    }
+  },
+  {
+    "slug": "2017-12-15-object-recognition-part-2",
+    "url": "https://lilianweng.github.io/posts/2017-12-15-object-recognition-part-2/",
+    "date": "2017-12-15",
+    "category": "Vision",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "39df61f225a8635ce02b8f137ad9124e2e3b376022e7a0bf395510b3dbba4e6b",
+    "en": {
+      "title": "Object Detection for Dummies Part 2: CNN, DPM and Overfeat",
+      "summary": "This installment connects image classification networks to early object-detection systems. It reviews convolutional architectures, detection evaluation, deformable parts, and Overfeat's use of learned visual features.",
+      "points": [
+        "Classification predicts a category, while detection must also locate objects.",
+        "Convolutional features became a shared foundation for both tasks."
+      ]
+    },
+    "th": {
+      "title": "ตรวจจับวัตถุ ตอนที่ 2 CNN, DPM และ Overfeat",
+      "summary": "บทความตอนนี้เชื่อมโครงข่ายจำแนกภาพเข้ากับระบบตรวจจับวัตถุยุคแรก ทบทวนสถาปัตยกรรม convolution วิธีประเมินผลตรวจจับ โมเดลส่วนประกอบที่เปลี่ยนรูปได้ และการนำ feature ที่เรียนรู้มาใช้ใน Overfeat",
+      "points": [
+        "การจำแนกบอกประเภท ส่วนการตรวจจับต้องบอกตำแหน่งด้วย",
+        "feature จาก convolution กลายเป็นพื้นฐานร่วมของทั้งสองงาน"
+      ]
+    }
+  },
+  {
+    "slug": "2017-10-29-object-recognition-part-1",
+    "url": "https://lilianweng.github.io/posts/2017-10-29-object-recognition-part-1/",
+    "date": "2017-10-29",
+    "category": "Vision",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "00f404db3ccdf49e5959aa47da2289419b8c5c6578c3367880adabdd46e9c883",
+    "en": {
+      "title": "Object Detection for Dummies Part 1: Gradient Vector, HOG, and SS",
+      "summary": "Before deep detectors, gradients and hand-designed descriptors captured image structure. The article explains image gradients, histograms of oriented gradients, segmentation, and selective search for proposing possible object regions.",
+      "points": [
+        "Gradient direction and magnitude describe local changes in image intensity.",
+        "Region proposals narrow down where later recognition stages need to look."
+      ]
+    },
+    "th": {
+      "title": "ตรวจจับวัตถุ ตอนที่ 1 Gradient, HOG และ Selective Search",
+      "summary": "ก่อนยุคตัวตรวจจับเชิงลึก มีการใช้ gradient และ descriptor ที่ออกแบบด้วยมือเพื่อแทนโครงสร้างภาพ บทความอธิบาย image gradient, HOG, การแบ่งส่วนภาพ และ selective search สำหรับเสนอพื้นที่ที่อาจมีวัตถุ",
+      "points": [
+        "ทิศทางและขนาด gradient แสดงการเปลี่ยนแปลงความเข้มในบริเวณภาพ",
+        "การเสนอพื้นที่ช่วยจำกัดตำแหน่งที่ขั้นจำแนกวัตถุต้องตรวจต่อ"
+      ]
+    }
+  },
+  {
+    "slug": "2017-10-15-word-embedding",
+    "url": "https://lilianweng.github.io/posts/2017-10-15-word-embedding/",
+    "date": "2017-10-15",
+    "category": "Language & agents",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "c91d5a800ec129203d2d6adbc6e461a623825bc59cb8fbcc9cce2e3b8d22e77f",
+    "en": {
+      "title": "Learning Word Embedding",
+      "summary": "Word embeddings replace sparse word identifiers with dense learned vectors. The article connects count-based representations and predictive methods, explaining how contexts provide a learning signal for word relationships.",
+      "points": [
+        "One-hot encodings identify words but do not directly represent similarity.",
+        "Skip-gram learns representations by predicting surrounding words."
+      ]
+    },
+    "th": {
+      "title": "แทนความหมายของคำด้วย Word Embedding",
+      "summary": "Word embedding แทนตัวระบุคำที่กระจัดกระจายด้วยเวกเตอร์หนาแน่นที่เรียนรู้ได้ บทความเชื่อมวิธีนับการปรากฏร่วมกับวิธีทำนายบริบท เพื่ออธิบายว่าสัญญาณจากคำรอบข้างช่วยให้เวกเตอร์สะท้อนความสัมพันธ์ของคำได้อย่างไร",
+      "points": [
+        "one-hot ระบุคำได้ แต่ไม่ได้แทนความคล้ายของคำโดยตรง",
+        "skip-gram เรียนรู้เวกเตอร์ผ่านการทำนายคำที่ปรากฏรอบคำเป้าหมาย"
+      ]
+    }
+  },
+  {
+    "slug": "2017-09-28-information-bottleneck",
+    "url": "https://lilianweng.github.io/posts/2017-09-28-information-bottleneck/",
+    "date": "2017-09-28",
+    "category": "Foundations",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "45f99e9386ecac326f7c64849c47edb3031fd3ce1578aa02c314f6219ae899ed",
+    "en": {
+      "title": "Anatomize Deep Learning with Information Theory",
+      "summary": "The information-bottleneck perspective studies representations that retain information useful for prediction while discarding irrelevant detail. The post introduces information-theoretic concepts and discusses this interpretation of neural-network training.",
+      "points": [
+        "Mutual information describes statistical dependence between variables.",
+        "The post presents an explanatory perspective, rather than a universal recipe for training networks."
+      ]
+    },
+    "th": {
+      "title": "มอง Deep Learning ผ่าน Information Bottleneck",
+      "summary": "มุมมอง information bottleneck ศึกษา representation ที่เก็บข้อมูลซึ่งช่วยทำนายไว้และลดรายละเอียดที่ไม่จำเป็น บทความปูแนวคิดทฤษฎีสารสนเทศและอธิบายการตีความกระบวนการฝึกโครงข่ายผ่านกรอบนี้",
+      "points": [
+        "mutual information ใช้อธิบายการพึ่งพากันทางสถิติของตัวแปร",
+        "เนื้อหาเสนอกรอบทำความเข้าใจ ไม่ใช่สูตรฝึกโครงข่ายที่รับประกันผลกับทุกสถาปัตยกรรม"
+      ]
+    }
+  },
+  {
+    "slug": "2017-08-20-gan",
+    "url": "https://lilianweng.github.io/posts/2017-08-20-gan/",
+    "date": "2017-08-20",
+    "category": "Generative models",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "70f8f812e6551985215c93edb3390a17e142273be4210ca8f599bd5f351f5d72",
+    "en": {
+      "title": "From GAN to WGAN",
+      "summary": "GAN training pits a generator against a discriminator. The post explains why divergence choices can create difficult optimization behavior and how Wasserstein distance motivates a different learning signal.",
+      "points": [
+        "Poor overlap between distributions can make ordinary GAN gradients unhelpful.",
+        "WGAN relies on a constrained critic to estimate its training objective."
+      ]
+    },
+    "th": {
+      "title": "จาก GAN สู่ WGAN และปัญหาเสถียรภาพการฝึก",
+      "summary": "การฝึก GAN ให้ generator แข่งขันกับ discriminator บทความอธิบายว่าการเลือกตัววัดความต่างของการแจกแจงอาจทำให้ optimization ยากอย่างไร และเหตุใด Wasserstein distance จึงนำไปสู่สัญญาณเรียนรู้ที่ต่างออกไป",
+      "points": [
+        "เมื่อการแจกแจงแทบไม่ทับกัน gradient ของ GAN แบบเดิมอาจไม่ช่วยให้เรียนรู้",
+        "WGAN ต้องกำกับเงื่อนไขของ critic เพื่อประมาณเป้าหมายการฝึก"
+      ]
+    }
+  },
+  {
+    "slug": "2017-08-01-interpretation",
+    "url": "https://lilianweng.github.io/posts/2017-08-01-interpretation/",
+    "date": "2017-08-01",
+    "category": "Safety & evaluation",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "739a956ee2e198a7697c5254613fdd408b4bb0cd3a185290e48d6f11c0fe6a25",
+    "en": {
+      "title": "How to Explain the Prediction of a Machine Learning Model?",
+      "summary": "Interpretability asks how model decisions can be understood. The article compares inherently readable models with post-hoc approaches for explaining complex predictors, including local surrogate explanations.",
+      "points": [
+        "An explanation for one prediction need not describe the entire model.",
+        "Readable explanations still need scrutiny about what they faithfully represent."
+      ]
+    },
+    "th": {
+      "title": "อธิบายคำทำนายของโมเดล Machine Learning",
+      "summary": "Interpretability ตั้งคำถามว่าเราจะเข้าใจการตัดสินใจของโมเดลได้อย่างไร บทความเปรียบเทียบโมเดลที่อ่านกลไกได้โดยตรงกับวิธีอธิบายภายหลังสำหรับโมเดลซับซ้อน รวมถึงการใช้โมเดลตัวแทนอธิบายเฉพาะบริเวณ",
+      "points": [
+        "คำอธิบายของคำทำนายหนึ่งครั้งไม่จำเป็นต้องอธิบายโมเดลทั้งตัวได้",
+        "คำอธิบายที่อ่านง่ายยังต้องตรวจว่าตรงกับพฤติกรรมจริงในขอบเขตใด"
+      ]
+    }
+  },
+  {
+    "slug": "2017-07-22-stock-rnn-part-2",
+    "url": "https://lilianweng.github.io/posts/2017-07-22-stock-rnn-part-2/",
+    "date": "2017-07-22",
+    "category": "Foundations",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "ebdc6baab23a921389bc492b29fe3a07fbb7ed5788c5c14d58b61f951c082742",
+    "en": {
+      "title": "Predict Stock Prices Using RNN: Part 2",
+      "summary": "The follow-up extends an RNN example to multiple stock series using symbol embeddings. Its focus is modeling and implementation, showing how shared sequence processing can incorporate series identity.",
+      "points": [
+        "A symbol embedding conditions a shared model on which series it is processing.",
+        "This historical tutorial demonstrates a modeling setup, not evidence of profitable trading."
+      ]
+    },
+    "th": {
+      "title": "ฝึก RNN กับอนุกรมเวลา ตอนที่ 2 หลายหุ้นในโมเดลเดียว",
+      "summary": "บทความต่อยอดตัวอย่าง RNN ให้รองรับอนุกรมราคาหลายหุ้นด้วย symbol embedding เน้นการออกแบบโมเดลและการลงมือเขียนโปรแกรม เพื่อให้ส่วนประมวลผลลำดับร่วมกันใช้ข้อมูลระบุตัวตนของแต่ละชุดได้",
+      "points": [
+        "embedding ของสัญลักษณ์หุ้นช่วยบอกโมเดลร่วมว่ากำลังประมวลผลอนุกรมชุดใด",
+        "ตัวอย่างตามยุคสมัยนี้สาธิตการสร้างโมเดล ไม่ได้เป็นหลักฐานว่ากลยุทธ์ซื้อขายทำกำไรได้"
+      ]
+    }
+  },
+  {
+    "slug": "2017-07-08-stock-rnn-part-1",
+    "url": "https://lilianweng.github.io/posts/2017-07-08-stock-rnn-part-1/",
+    "date": "2017-07-08",
+    "category": "Foundations",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "166ca96bc819db954b22ffa07bdaa17f81a93834f5471ba91cfba186463ee09c",
+    "en": {
+      "title": "Predict Stock Prices Using RNN: Part 1",
+      "summary": "This TensorFlow tutorial uses stock-price sequences to demonstrate recurrent-network training. It covers preparing windows of time-series data and building a prediction loop, with implementation as the central goal.",
+      "points": [
+        "Sequence preparation and target alignment are central to the example.",
+        "The author explicitly distinguishes an RNN demonstration from solving stock prediction."
+      ]
+    },
+    "th": {
+      "title": "ฝึก RNN กับอนุกรมเวลา ตอนที่ 1",
+      "summary": "บทสอน TensorFlow นี้ใช้อนุกรมราคาหุ้นเป็นตัวอย่างการฝึก recurrent network ครอบคลุมการแบ่งข้อมูลเป็นหน้าต่างเวลาและสร้างวงจรทำนาย โดยมีจุดประสงค์หลักเพื่อสาธิตการเขียนและฝึกโมเดล",
+      "points": [
+        "การเตรียมลำดับและจัดตำแหน่งข้อมูลเป้าหมายเป็นส่วนสำคัญของตัวอย่าง",
+        "ผู้เขียนแยกชัดว่าการสาธิต RNN ไม่ได้เท่ากับแก้ปัญหาพยากรณ์หุ้นได้แล้ว"
+      ]
+    }
+  },
+  {
+    "slug": "2017-06-21-overview",
+    "url": "https://lilianweng.github.io/posts/2017-06-21-overview/",
+    "date": "2017-06-21",
+    "category": "Foundations",
+    "author": "Lilian Weng",
+    "checkedAt": "2026-12-23",
+    "sourceHash": "13d4879062c82bb59e095bfe864113792404ea474f36a1f161c60a7cb284f1bf",
+    "en": {
+      "title": "An Overview of Deep Learning for Curious People",
+      "summary": "This introductory overview connects deep learning's progress to data, computing power, and reusable model families. It introduces convolutional and recurrent networks, autoencoders, reinforcement learning, and generative adversarial models.",
+      "points": [
+        "Different model families encode assumptions suited to different kinds of data and tasks.",
+        "The article provides a historical starting point for following the more specialized surveys."
+      ]
+    },
+    "th": {
+      "title": "ภาพรวม Deep Learning สำหรับผู้เริ่มสนใจ",
+      "summary": "บทความเริ่มต้นเชื่อมความก้าวหน้าของ deep learning เข้ากับข้อมูล กำลังคำนวณ และตระกูลโมเดลที่นำมาใช้ซ้ำได้ แนะนำทั้ง convolutional network, recurrent network, autoencoder, reinforcement learning และโมเดลสร้างข้อมูลแบบแข่งขัน",
+      "points": [
+        "โมเดลแต่ละตระกูลมีข้อสมมติที่เหมาะกับข้อมูลและงานต่างกัน",
+        "บทความเป็นจุดเริ่มต้นตามบริบทของยุคก่อนอ่านบทสำรวจเฉพาะทางที่ตามมา"
+      ]
+    }
+  }
+]
