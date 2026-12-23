@@ -13,8 +13,8 @@ for(const width of [320,375,390,430]){
  await page.locator('#theme').tap();assert.equal(await page.locator('#theme').getAttribute('aria-pressed'),'true');await page.locator('#theme').tap();assert.equal(await page.locator('#theme').getAttribute('aria-pressed'),'false');
 }
 await page.locator('[data-tab="library"]').tap();
-await page.locator('#sourceFilter').selectOption('ielts12-reading');assert.equal(await page.locator('.wordcard').count(),96);
-await page.locator('#sourceFilter').selectOption('ielts12-listening');assert.equal(await page.locator('.wordcard').count(),80);
+await page.locator('#sourceFilter').selectOption('ielts12-reading');assert.equal(await page.locator('.wordcard').count(),48);assert.match(await page.locator('#libraryResults').textContent(),/96/);
+await page.locator('#sourceFilter').selectOption('ielts12-listening');assert.equal(await page.locator('.wordcard').count(),48);assert.match(await page.locator('#libraryResults').textContent(),/80/);
 await page.locator('#search').fill('Test 8');assert.equal(await page.locator('.wordcard').count(),20);
 await page.locator('#sourceFilter').selectOption('all');await page.locator('#search').fill('beautiful');
 // Published words use real, bundled UK/US audio directly from the tap.

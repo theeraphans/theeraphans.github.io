@@ -6,7 +6,7 @@ const root=new URL('./',import.meta.url),catalog=JSON.parse(await readFile(new U
 const run=(bin,args)=>new Promise((resolve,reject)=>{const proc=spawn(bin,args,{stdio:['ignore','ignore','pipe']});let error='';proc.stderr.on('data',chunk=>error+=chunk);proc.on('error',reject);proc.on('exit',code=>code===0?resolve():reject(Error(bin+': '+error)))});
 const jobs=[];for(const [accent,voice] of [['uk','Daniel (English (UK))'],['us','Samantha (English (US))']]){
  await mkdir(new URL('audio/'+accent+'/',root),{recursive:true});
- for(const {word} of catalog.words){if(!/^[a-z]+(?:[ '\-][a-z]+)*$/.test(word))throw Error('Invalid word');jobs.push({word,accent,voice})}
+ for(const {word,meaning} of catalog.words){if(!meaning?.trim())continue;if(!/^[a-z]+(?:[ '\-][a-z]+)*$/.test(word))throw Error('Invalid word');jobs.push({word,accent,voice})}
 }
 let index=0,completed=0;
 async function worker(){while(index<jobs.length){const {word,accent,voice}=jobs[index++],target=fileURLToPath(new URL('audio/'+accent+'/'+word.replaceAll(' ','-')+'.m4a',root));
