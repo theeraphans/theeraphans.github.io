@@ -203,7 +203,12 @@
         }
       ],
       "sourceUnit": 1,
-      "sourcePdfPage": 14
+      "sourcePdfPage": 14,
+      "explanation": {
+        "ideaTh": "ให้นึกว่าเรากำลังซูมดูเหตุการณ์ที่ยังอยู่ระหว่างดำเนิน ไม่จำเป็นต้องเกิดตรงวินาทีที่พูดเสมอไป เช่น อ่านหนังสือเล่มหนึ่งอยู่ช่วงนี้ แม้ตอนพูดจะไม่ได้ถือหนังสือก็ตาม",
+        "comparisonTh": "I'm reading a novel this week. = ช่วงนี้กำลังอ่านนิยาย เป็นกิจกรรมที่ยังดำเนินอยู่ ส่วน I read every night. = อ่านทุกคืน เป็นกิจวัตร",
+        "pitfallTh": "อย่าตัดสินจากคำว่า now อย่างเดียว ให้ถามว่าผู้พูดกำลังเล่ากิจวัตร หรือกำลังมองเหตุการณ์ระหว่างเกิด รูปปฏิเสธคือ am/is/are not + -ing ไม่เติม do"
+      }
     },
     {
       "id": 2,
@@ -286,7 +291,12 @@
         }
       ],
       "sourceUnit": 2,
-      "sourcePdfPage": 16
+      "sourcePdfPage": 16,
+      "explanation": {
+        "ideaTh": "ใช้เมื่อเรามองสิ่งนั้นเป็นกิจวัตร ข้อเท็จจริง หรือสภาพที่ค่อนข้างคงที่ ไม่ได้กำลังรายงานว่าเกิดขึ้นตอนนี้ เช่น บอกอาชีพหรือวิธีเดินทางประจำ",
+        "comparisonTh": "She works at a bank. = เธอทำงานธนาคาร เป็นข้อมูลอาชีพ ส่วน She's working late tonight. = คืนนี้เธอกำลังทำงานดึก เป็นสถานการณ์เฉพาะช่วง",
+        "pitfallTh": "He/she/it เติม -s ในประโยคบอกเล่า แต่เมื่อใช้ does แล้ว กริยาหลักกลับเป็นรูปเดิม: Does she work here? ไม่ใช่ Does she works here?"
+      }
     },
     {
       "id": 3,
@@ -369,7 +379,12 @@
         }
       ],
       "sourceUnit": 3,
-      "sourcePdfPage": 18
+      "sourcePdfPage": 18,
+      "explanation": {
+        "ideaTh": "ความต่างอยู่ที่มุมมองของผู้พูด: simple มองเป็นลักษณะปกติ ส่วน continuous มองเป็นเรื่องชั่วคราวหรือกำลังเปลี่ยนแปลง เหตุการณ์เดียวกันจึงเลือกเล่าต่างกันได้",
+        "comparisonTh": "I live with my parents. = บอกที่อยู่ตามปกติ ส่วน I'm living with my parents while my flat is repaired. = พักชั่วคราวระหว่างซ่อมห้อง",
+        "pitfallTh": "ไม่ได้แปลว่า simple ต้องถาวรตลอดชีวิต หรือ continuous ต้องสั้นไม่กี่นาที งานชั่วคราวหลายเดือนก็ใช้ continuous ได้ หากผู้พูดเน้นว่ามันเป็นช่วงหนึ่ง"
+      }
     },
     {
       "id": 4,
@@ -452,7 +467,12 @@
         }
       ],
       "sourceUnit": 4,
-      "sourcePdfPage": 20
+      "sourcePdfPage": 20,
+      "explanation": {
+        "ideaTh": "ก่อนเลือก -ing ให้ดูความหมายของกริยา กริยาที่บอกความรู้ ความเชื่อ ความเป็นเจ้าของ หรือความรู้สึกบางชนิด มักเล่าเป็นสภาพมากกว่ากิจกรรม แต่คำเดียวกันอาจเปลี่ยนรูปได้เมื่อความหมายเปลี่ยน",
+        "comparisonTh": "I think it's useful. = ฉันคิดว่ามันมีประโยชน์ เป็นความเห็น ส่วน I'm thinking about the offer. = กำลังพิจารณาข้อเสนอ เป็นกระบวนการที่กำลังทำ",
+        "pitfallTh": "อย่าจำว่า think ใช้ -ing ไม่ได้เด็ดขาด เช่นเดียวกับ have: I have a car. คือเป็นเจ้าของ แต่ I'm having lunch. คือกำลังกินอาหาร"
+      }
     },
     {
       "id": 5,
@@ -535,7 +555,12 @@
         }
       ],
       "sourceUnit": 5,
-      "sourcePdfPage": 22
+      "sourcePdfPage": 22,
+      "explanation": {
+        "ideaTh": "ผู้พูดวางเหตุการณ์ไว้ในอดีตที่จบแล้ว ใช้เล่าเหตุการณ์ครั้งเดียว กิจวัตรในอดีต หรือเล่าเรื่องเป็นลำดับได้ แม้จะไม่ใส่เวลาในประโยค หากบริบทบอกชัดว่าพูดถึงอดีต",
+        "comparisonTh": "I missed the bus yesterday. = พลาดรถเมื่อวาน ส่วน I miss that bus every Monday. = พลาดรถเป็นประจำ ประโยคแรกเล่าเหตุการณ์ที่จบแล้ว จึงใช้ missed",
+        "pitfallTh": "คำถามและปฏิเสธใช้ did + กริยารูปเดิม: Did you go? / I didn't go. แต่ be ใช้ was/were โดยตรง เช่น Were you tired?"
+      }
     },
     {
       "id": 6,
@@ -618,7 +643,12 @@
         }
       ],
       "sourceUnit": 6,
-      "sourcePdfPage": 24
+      "sourcePdfPage": 24,
+      "explanation": {
+        "ideaTh": "ใช้สร้างภาพพื้นหลังว่า ณ จุดหนึ่งในอดีต เราอยู่ระหว่างทำอะไร เหตุการณ์สั้นอีกอย่างอาจเข้ามาระหว่างนั้น หรือสองกิจกรรมอาจดำเนินคู่กัน",
+        "comparisonTh": "I was cooking when the phone rang. = ตอนโทรศัพท์ดัง ฉันอยู่ระหว่างทำอาหาร was cooking เป็นฉากหลัง ส่วน rang เป็นเหตุการณ์ที่เกิดเข้ามา",
+        "pitfallTh": "ประโยคนี้ไม่ได้ยืนยันว่าฉันหยุดทำอาหารหลังเสียงโทรศัพท์ อย่าแปลคำว่าแทรกว่าเกิดแล้วกิจกรรมเดิมต้องหยุดเสมอ และอย่าเลือก tense จาก when/while เพียงอย่างเดียว"
+      }
     },
     {
       "id": 7,
@@ -701,7 +731,12 @@
         }
       ],
       "sourceUnit": 7,
-      "sourcePdfPage": 26
+      "sourcePdfPage": 26,
+      "explanation": {
+        "ideaTh": "Present perfect เชื่อมเหตุการณ์ก่อนหน้านี้เข้ากับตอนนี้ ผู้พูดสนใจผลที่ยังเกี่ยวข้องในปัจจุบัน มากกว่าจะบอกว่าเกิดเมื่อใด โครงสร้าง have/has + V3 จึงไม่ใช่แค่คำแปลว่าเคย",
+        "comparisonTh": "I've lost my key. = ตอนนี้หากุญแจไม่เจอ จึงเข้าบ้านไม่ได้ ส่วน I lost my key yesterday. = เล่าเหตุการณ์เมื่อวาน ซึ่งไม่ได้บอกเองว่าตอนนี้ยังหาไม่เจอ",
+        "pitfallTh": "หากระบุเวลาอดีตที่จบชัด เช่น yesterday หรือ in 2020 โดยทั่วไปใช้ past simple อย่าเขียน I've lost it yesterday"
+      }
     },
     {
       "id": 8,
@@ -784,7 +819,12 @@
         }
       ],
       "sourceUnit": 8,
-      "sourcePdfPage": 28
+      "sourcePdfPage": 28,
+      "explanation": {
+        "ideaTh": "เมื่อนับประสบการณ์หรือความสำเร็จจนถึงตอนนี้ เรามองช่วงเวลาที่ยังเปิดอยู่ ไม่ได้เจาะเหตุการณ์ครั้งหนึ่งในวันที่แน่นอน ใช้ถามว่าในชีวิตจนถึงวันนี้เคยเกิดสิ่งนั้นไหมได้",
+        "comparisonTh": "Have you ever tried surfing? = เคยลองในชีวิตจนถึงตอนนี้ไหม ถ้าตอบ Yes แล้วเล่ารายละเอียดว่า I tried it in Phuket last year. จะเปลี่ยนเป็น past simple เพราะเจาะเวลาที่จบแล้ว",
+        "pitfallTh": "Been to มักใช้กับประสบการณ์ไปแล้วกลับมา ส่วน gone to มักสื่อว่าไปที่นั่นและยังไม่กลับ เช่น She's gone to the shop. ไม่ได้หมายถึงแค่เคยไปร้าน"
+      }
     },
     {
       "id": 9,
@@ -867,7 +907,12 @@
         }
       ],
       "sourceUnit": 9,
-      "sourcePdfPage": 30
+      "sourcePdfPage": 30,
+      "explanation": {
+        "ideaTh": "รูป have/has been + -ing ดึงความสนใจไปที่กิจกรรมและระยะเวลาจากอดีตมาถึงตอนนี้ กิจกรรมอาจยังทำต่อ หรือเพิ่งหยุดแต่ยังเห็นร่องรอยอยู่",
+        "comparisonTh": "I've been running, so I'm out of breath. = เพิ่งวิ่งมาเลยหอบอยู่ ไม่จำเป็นว่ากำลังวิ่งตอนพูด ส่วน I've run five kilometres. = เน้นผลว่าทำได้ระยะเท่าไร",
+        "pitfallTh": "เมื่อถาม How long มักใช้ continuous กับกิจกรรม แต่กริยาสภาพอย่าง know มักใช้ simple: I've known her for years. ไม่ใช่ I've been knowing her"
+      }
     },
     {
       "id": 10,
@@ -950,7 +995,12 @@
         }
       ],
       "sourceUnit": 10,
-      "sourcePdfPage": 32
+      "sourcePdfPage": 32,
+      "explanation": {
+        "ideaTh": "เลือก perfect simple เมื่ออยากชี้ผลสำเร็จหรือจำนวนที่ทำเสร็จ เลือก perfect continuous เมื่ออยากชี้ว่าทำกิจกรรมนั้นมานานหรือทำต่อเนื่อง สองรูปนี้ตอบคนละคำถาม",
+        "comparisonTh": "I've written three emails. = เสร็จแล้วกี่ฉบับ ส่วน I've been writing emails all morning. = ทำอะไรมาตลอดเช้า โดยไม่ได้บอกจำนวนที่เสร็จ",
+        "pitfallTh": "บางประโยคใช้ได้ทั้งสองแบบ เช่น I've lived / I've been living here for years. ความต่างคือจุดเน้น ไม่ควรฝืนว่าต้องมีคำตอบเดียวโดยไม่ดูบริบท"
+      }
     },
     {
       "id": 11,
@@ -1033,7 +1083,12 @@
         }
       ],
       "sourceUnit": 11,
-      "sourcePdfPage": 34
+      "sourcePdfPage": 34,
+      "explanation": {
+        "ideaTh": "ถ้าสภาพหรือกิจกรรมเริ่มในอดีตและยังเป็นอยู่ตอนนี้ ภาษาอังกฤษมักใช้ present perfect แม้ภาษาไทยจะพูดเหมือนปัจจุบัน เช่น รู้จักเขามาสิบปีแล้ว",
+        "comparisonTh": "How long have you known her? = รู้จักกันนานแค่ไหนจนถึงตอนนี้ ต่างจาก When did you meet her? = พบกันครั้งแรกเมื่อไร ซึ่งถามจุดเริ่มที่เกิดจบไปแล้ว",
+        "pitfallTh": "I've had this phone for two years. บอกว่ายังมีอยู่ อย่าใช้ I have this phone for two years เพื่อสื่อระยะเวลาถึงปัจจุบัน และใช้ known ไม่ใช่ been knowing"
+      }
     },
     {
       "id": 12,
@@ -1116,7 +1171,12 @@
         }
       ],
       "sourceUnit": 12,
-      "sourcePdfPage": 36
+      "sourcePdfPage": 36,
+      "explanation": {
+        "ideaTh": "For บอกความยาวของช่วงเวลา ส่วน since ชี้จุดที่เริ่ม หากถามความยาวใช้ How long ถ้าถามจุดเริ่มใช้ When จากนั้นเลือก tense ตามว่าสถานการณ์ยังต่อถึงตอนนี้หรือจบไปแล้ว",
+        "comparisonTh": "I've lived here for three years. = อยู่มาสามปีและยังอยู่ / I've lived here since 2023. = ชี้ปีที่เริ่ม / I lived there for three years. = เคยอยู่สามปีแต่เป็นช่วงที่จบแล้ว",
+        "pitfallTh": "For ไม่ใช่คำบอก present perfect เสมอไป ใช้กับอดีตหรืออนาคตก็ได้ เช่น I'll stay for two nights. ส่วน since ตามด้วยเวลาเริ่ม ไม่ใช่ความยาว: since Monday"
+      }
     },
     {
       "id": 13,
@@ -1199,7 +1259,12 @@
         }
       ],
       "sourceUnit": 13,
-      "sourcePdfPage": 38
+      "sourcePdfPage": 38,
+      "explanation": {
+        "ideaTh": "คำถามหลักคือเรากำลังมองย้อนจากปัจจุบัน หรือวางเหตุการณ์ลงในอดีตที่จบแล้ว Present perfect มักไม่เจาะว่าเกิดตอนไหน ส่วน past simple ใช้เมื่อถามหรือบอกเวลาของเหตุการณ์นั้น",
+        "comparisonTh": "Have you seen this film? = เคยดูจนถึงตอนนี้ไหม / When did you see it? = ดูเมื่อไร พอถามเวลาเจาะจง เราจึงใช้ did ไม่ใช่ have",
+        "pitfallTh": "ข่าวใหม่อาจเริ่มด้วย perfect แล้วเล่ารายละเอียดด้วย past: I've found a flat. I saw it yesterday. ไม่จำเป็นต้องใช้ tense เดิมตลอดบทสนทนา"
+      }
     },
     {
       "id": 14,
@@ -1282,7 +1347,12 @@
         }
       ],
       "sourceUnit": 14,
-      "sourcePdfPage": 40
+      "sourcePdfPage": 40,
+      "explanation": {
+        "ideaTh": "ช่วงเวลาอย่าง today หรือ this week อาจยังไม่จบ แต่ก็ไม่ได้บังคับให้ใช้ perfect เสมอไป ต้องดูด้วยว่าผู้พูดมองช่วงหรือโอกาสที่เกี่ยวข้องนั้นว่ายังเปิดอยู่หรือสิ้นสุดแล้ว",
+        "comparisonTh": "I've had two meetings today. = นับจนถึงตอนนี้ ส่วน I had two meetings this morning. เมื่อพูดตอนบ่าย = ช่วงเช้าจบแล้ว จึงเล่าเป็นอดีต",
+        "pitfallTh": "อย่าท่องว่า this morning ต้องเป็น perfect เช่นตอนบ่ายช่วงนั้นจบแล้ว ใช้ past ได้ และรูป past กับ already/just ก็พบได้ โดยเฉพาะภาษาอังกฤษอเมริกัน"
+      }
     },
     {
       "id": 15,
@@ -1365,7 +1435,12 @@
         }
       ],
       "sourceUnit": 15,
-      "sourcePdfPage": 42
+      "sourcePdfPage": 42,
+      "explanation": {
+        "ideaTh": "Past perfect คือการย้อนกลับไปก่อนจุดหนึ่งในอดีตอีกที เราตั้งกล้องไว้ที่อดีต แล้วบอกว่าเรื่องไหนเกิดก่อนหน้านั้น รูป had + V3 ช่วยให้ลำดับเวลาเห็นชัด",
+        "comparisonTh": "When I arrived, they had left. = เขาออกไปก่อนฉันมาถึง ส่วน When I arrived, they left. โดยทั่วไปเล่าว่าเขาออกไปเมื่อฉันมาถึง ลำดับและความหมายจึงต่างกัน",
+        "pitfallTh": "ไม่ต้องใช้ had กับทุกเหตุการณ์ที่เก่า ถ้าเล่าเรียงลำดับชัดอยู่แล้ว past simple ก็พอ เช่น I opened the door and walked in. ใช้ perfect เมื่อการย้อนเวลาก่อความหมายที่ต้องการ"
+      }
     },
     {
       "id": 16,
@@ -1448,7 +1523,12 @@
         }
       ],
       "sourceUnit": 16,
-      "sourcePdfPage": 44
+      "sourcePdfPage": 44,
+      "explanation": {
+        "ideaTh": "ใช้เมื่อยืนอยู่ที่จุดหนึ่งในอดีต แล้วมองกิจกรรมที่ดำเนินมาก่อนจุดนั้น เน้นระยะเวลาหรือสาเหตุที่อธิบายสภาพในอดีต ไม่ได้เชื่อมตรงถึงปัจจุบันเหมือน present perfect continuous",
+        "comparisonTh": "We had been waiting for an hour when the bus arrived. = ก่อนรถมา เรารอมาหนึ่งชั่วโมงแล้ว ต่างจาก We've been waiting for an hour. = มองจากตอนนี้และยังเกี่ยวกับตอนนี้",
+        "pitfallTh": "Had been + -ing เน้นกิจกรรม ส่วน had + V3 เน้นผล เช่น She had painted the wall. = ทาสำเร็จแล้ว กับ She had been painting. = ก่อนหน้านั้นทำกิจกรรมทาสีมา"
+      }
     },
     {
       "id": 17,
@@ -1531,7 +1611,12 @@
         }
       ],
       "sourceUnit": 17,
-      "sourcePdfPage": 46
+      "sourcePdfPage": 46,
+      "explanation": {
+        "ideaTh": "Have/have got ใช้บอกความเป็นเจ้าของ ความสัมพันธ์ หรือสภาพปัจจุบันได้ โดย have got พบบ่อยในภาษาพูด โดยเฉพาะอังกฤษ แต่ have ยังมีความหมายเป็นกิจกรรม เช่น กินอาหารหรืออาบน้ำ",
+        "comparisonTh": "I have a bike. และ I've got a bike. บอกว่ามีจักรยานเหมือนกัน ส่วน I'm having a shower. = กำลังอาบน้ำ เป็นกิจกรรมจึงใช้ continuous ได้",
+        "pitfallTh": "รูปคำถามเลือกให้เข้าชุด: Do you have a bike? หรือ Have you got a bike? อย่าผสมเป็น Do you have got...? เมื่อพูดว่าเคยมีในอดีต ใช้ had เช่น I had a bike as a child"
+      }
     },
     {
       "id": 18,
@@ -1614,7 +1699,12 @@
         }
       ],
       "sourceUnit": 18,
-      "sourcePdfPage": 48
+      "sourcePdfPage": 48,
+      "explanation": {
+        "ideaTh": "Used to + V1 ใช้บอกกิจวัตรหรือสภาพในอดีตที่ต่างจากตอนนี้ ผู้พูดต้องการชี้ความเปลี่ยนแปลง ไม่ใช่แค่บอกว่าเหตุการณ์หนึ่งเกิดไปแล้ว",
+        "comparisonTh": "I used to live near the sea. = เมื่อก่อนอยู่ใกล้ทะเล แต่ตอนนี้ไม่ได้อยู่แล้ว ส่วน I lived there in 2018. = บอกที่อยู่ในปีนั้น โดยไม่ได้เน้นเปรียบเทียบกับตอนนี้",
+        "pitfallTh": "อย่าสับสนกับ be used to + คำนาม/-ing ซึ่งแปลว่าคุ้นเคย: I'm used to driving. ไม่ใช่เคยขับ และคำถามใช้ Did you use to...? โดยไม่เติม -d หลัง use"
+      }
     },
     {
       "id": 19,
@@ -1697,7 +1787,12 @@
         }
       ],
       "sourceUnit": 19,
-      "sourcePdfPage": 50
+      "sourcePdfPage": 50,
+      "explanation": {
+        "ideaTh": "ภาษาอังกฤษใช้รูปปัจจุบันพูดถึงอนาคตได้ Continuous มักใช้กับนัดหมายหรือการจัดการที่ตกลงไว้ ส่วน simple ใช้กับตารางเวลา กำหนดการ หรือข้อเท็จจริงตามโปรแกรม",
+        "comparisonTh": "I'm meeting Jo at six. = นัดกับโจไว้แล้ว ส่วน The train leaves at six. = รถออกตามตาราง สองประโยคพูดถึงอนาคตเหมือนกัน แต่เหตุผลที่เลือก tense ต่างกัน",
+        "pitfallTh": "เพียงอยากทำบางอย่างยังไม่เท่ากับมีนัดหมาย ถ้ายังเป็นแค่แผนหรือความตั้งใจ going to อาจเหมาะกว่า และใส่เวลาอนาคตให้ชัดเมื่อบริบทอาจทำให้เข้าใจว่าเกิดตอนนี้"
+      }
     },
     {
       "id": 20,
@@ -1780,7 +1875,12 @@
         }
       ],
       "sourceUnit": 20,
-      "sourcePdfPage": 52
+      "sourcePdfPage": 52,
+      "explanation": {
+        "ideaTh": "Going to ใช้กับความตั้งใจที่มีอยู่ก่อนพูด หรือการคาดการณ์จากหลักฐานที่เห็นในปัจจุบัน จึงไม่ได้หมายถึงแค่อนาคตที่ใกล้เท่านั้น แผนปีหน้าก็ใช้ได้",
+        "comparisonTh": "I'm going to study abroad next year. = มีความตั้งใจไว้แล้ว / Look at those clouds. It's going to rain. = เห็นเมฆเป็นหลักฐาน ไม่ใช่แค่เดาจากความรู้สึก",
+        "pitfallTh": "รูปเต็มต้องมี be: I'm going to leave. ไม่ใช่ I going to leave. และ going to + กริยาแสดงอนาคต ต่างจาก I'm going to the station. ซึ่ง to ตามด้วยสถานที่"
+      }
     },
     {
       "id": 21,
@@ -1863,7 +1963,12 @@
         }
       ],
       "sourceUnit": 21,
-      "sourcePdfPage": 54
+      "sourcePdfPage": 54,
+      "explanation": {
+        "ideaTh": "Will ใช้ได้เมื่อผู้พูดตัดสินใจในขณะนั้น คาดการณ์ หรือแสดงความเต็มใจ มันไม่ใช่ปุ่มแปลงทุกประโยคให้เป็นอนาคต ต้องดูว่ากำลังตัดสินใจใหม่หรือเล่าแผนที่มีอยู่แล้ว",
+        "comparisonTh": "The phone is ringing. I'll answer it. = เพิ่งตัดสินใจรับสาย ส่วน I'm going to call Mum tonight. = มีแผนว่าจะโทรหาแม่อยู่ก่อนแล้ว",
+        "pitfallTh": "หลัง will ใช้กริยารูปเดิม: will go ไม่ใช่ will goes หรือ will to go คำย่อ I'll ใช้ได้กับการตัดสินใจและคำสัญญา แต่ไม่ได้แปลว่าทุกเหตุการณ์จะเกิดแน่นอน"
+      }
     },
     {
       "id": 22,
@@ -1946,7 +2051,12 @@
         }
       ],
       "sourceUnit": 22,
-      "sourcePdfPage": 56
+      "sourcePdfPage": 56,
+      "explanation": {
+        "ideaTh": "เมื่อเสนอช่วย ใช้ I'll... เพื่อแสดงว่าจะทำให้ หรือใช้ Shall I...? เพื่อถามว่าอยากให้ช่วยไหม ส่วน Shall we...? ใช้เสนอให้ทำบางอย่างร่วมกัน เหมาะกับการอ่านเจตนาของประโยคมากกว่าท่องคำแปล",
+        "comparisonTh": "I'll carry that bag. = ฉันยกให้นะ / Shall I carry that bag? = ให้ฉันช่วยยกไหม / Shall we leave? = เราไปกันเลยไหม แต่ละประโยคทำหน้าที่ต่างกัน",
+        "pitfallTh": "Shall I/we ในลักษณะนี้พบบ่อยในอังกฤษ ภาษาพูดอเมริกันอาจเลือก Should we...? หรือเสนอด้วย Let's... อย่าสับสนว่า Shall we...? เป็นเพียงคำถามว่าจะเกิดอะไรในอนาคต"
+      }
     },
     {
       "id": 23,
@@ -2029,7 +2139,12 @@
         }
       ],
       "sourceUnit": 23,
-      "sourcePdfPage": 58
+      "sourcePdfPage": 58,
+      "explanation": {
+        "ideaTh": "Will และ going to อาจพูดถึงเหตุการณ์เดียวกัน แต่ชี้วิธีคิดต่างกัน: will มักใช้เมื่อตัดสินใจตอนพูด ส่วน going to มักแสดงความตั้งใจเดิม ในการคาดการณ์ will อาจเป็นความเห็น ส่วน going to ชี้หลักฐานที่เห็น",
+        "comparisonTh": "ไม่มีขนมแล้ว: I'll buy some. = ตัดสินใจตอนรู้ข่าว แต่ I'm going to buy some after work. = ตั้งใจไว้ก่อน / That cyclist is going to fall! = เห็นกำลังเสียหลัก",
+        "pitfallTh": "ความต่างนี้เป็นแนวโน้มตามบริบท ไม่ใช่กฎว่ารูปหนึ่งใช้แทนอีกรูปไม่ได้เลย อย่าตัดสินจากคำว่า tomorrow อย่างเดียว เพราะใช้ได้ทั้งสองรูป"
+      }
     },
     {
       "id": 24,
@@ -2112,7 +2227,12 @@
         }
       ],
       "sourceUnit": 24,
-      "sourcePdfPage": 60
+      "sourcePdfPage": 60,
+      "explanation": {
+        "ideaTh": "Future continuous วาดภาพว่า ณ เวลาอนาคตหนึ่ง เราจะอยู่ระหว่างทำอะไร ส่วน future perfect มองย้อนหลังจากเส้นตายในอนาคตว่าเรื่องใดจะเสร็จก่อนถึงจุดนั้น",
+        "comparisonTh": "At eight, I'll be cooking. = ตอนสองทุ่มจะอยู่ระหว่างทำอาหาร / By eight, I'll have cooked dinner. = พอถึงสองทุ่ม อาหารจะทำเสร็จแล้ว จุดสนใจคือกำลังทำกับเสร็จทันจุดเวลา",
+        "pitfallTh": "By เน้นไม่ช้ากว่าจุดเวลานั้น ไม่ใช่เริ่มทำตอนนั้น รูป perfect ต้องเป็น will have + V3 ส่วน continuous เป็น will be + -ing ลองวาดเส้นเวลาแล้วถามว่ามองเหตุการณ์กลางทางหรือมองผลที่เสร็จแล้ว"
+      }
     },
     {
       "id": 25,
@@ -2195,7 +2315,12 @@
         }
       ],
       "sourceUnit": 25,
-      "sourcePdfPage": 62
+      "sourcePdfPage": 62,
+      "explanation": {
+        "ideaTh": "ในอนุประโยคบอกเวลาอนาคตหลัง when, until, as soon as หรือเงื่อนไขหลัง if โดยทั่วไปใช้ present simple แม้ความหมายจะเป็นอนาคต ส่วนประโยคหลักใช้ will ได้",
+        "comparisonTh": "I'll text you when I arrive. = ถึงแล้วจะส่งข้อความ บท when บอกเงื่อนไขเวลา ไม่ต้องใส่ will / If it rains, we'll stay home. = ถ้าฝนตกเราจะอยู่บ้าน",
+        "pitfallTh": "แยกจากคำถามที่ถามว่าอนาคตจะเกิดเมื่อไร: When will you arrive? ใช้ will ได้ เพราะเป็นคำถามหลัก ไม่ใช่อนุประโยคเวลา และ if ที่แปลว่า whether เช่น I don't know if he will come. ก็เป็นอีกหน้าที่หนึ่ง"
+      }
     },
     {
       "id": 26,

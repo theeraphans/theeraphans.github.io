@@ -7,10 +7,12 @@ const p=await browser.newPage({viewport:{width:390,height:844},isMobile:true,has
 const url=process.env.GRAMMAR_URL||new URL('./grammar.html',import.meta.url).href;
 await p.goto(url);
 assert.equal(await p.locator('.card').count(),145);
+assert.equal(await p.evaluate(()=>DATA.lessons.slice(0,25).every(l=>l.explanation&&['ideaTh','comparisonTh','pitfallTh'].every(k=>l.explanation[k].length>80))),true);
+await p.evaluate(()=>openLesson(7));assert.match(await p.locator('#lesson').innerText(),/I've lost my key/);assert.match(await p.locator('#lesson').innerText(),/How to think about it/);await p.evaluate(()=>catalog());
 assert.equal(await p.evaluate(()=>DATA.categories.length),16);
 assert.equal(await p.evaluate(()=>DATA.lessons.every(l=>l.questions.length===5)&&DATA.lessons.flatMap(l=>l.questions).every(q=>q.options.length===4&&new Set(q.options).size===4&&q.options.includes(q.answer)&&q.explanationTh&&!q.prompt.includes('[['))),true);
 assert.match(await p.locator('.card').first().innerText(),/5 practice questions/);
-await p.locator('#search').fill('145');assert.equal(await p.locator('.card').count(),1);await p.locator('.card').click();assert.match(await p.locator('#lesson h1').textContent(),/Phrasal/i);
+await p.locator('#search').fill('145');assert.equal(await p.locator('.card').count(),1);await p.locator('.card').click();await p.waitForFunction(()=>document.querySelector('#lesson h1')?.textContent.includes('Phrasal'));assert.match(await p.locator('#lesson h1').textContent(),/Phrasal/i);
 // A returning visitor keeps the original 2-question score and attempt count.
 const old={version:1,lessons:{1:{read:true,best:2,attempts:3,lastScore:1,lastStudied:'2026-12-22T00:00:00.000Z'}}};
 await p.evaluate(old=>localStorage.setItem('thai-grammar-progress-v1',JSON.stringify(old)),old);
